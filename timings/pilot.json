@@ -1,0 +1,119 @@
+{
+  "hashes": {
+    "5": "b0cfce0bb7091b33ea818ebb44b0038296f10ede17d682b2ead868b2a4f3a782",
+    "9": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+    "29": "ebd8947e16353d0192529490d474637dc5189e3274af88459b7476b90be3a835"
+  },
+  "rows": [
+    {
+      "id": "T01",
+      "baseline": 4399610,
+      "full": 4359356,
+      "noAdditionalDerivatives": 4363735,
+      "gain": 40254,
+      "derivativeGain": 4379,
+      "framing": 152,
+      "individual": [
+        {
+          "name": "T01_02.jpg",
+          "side": 0,
+          "payload": 2255548,
+          "gain": 27716,
+          "derivativeGain": 2805
+        },
+        {
+          "name": "T01_01.jpg",
+          "side": 2922,
+          "payload": 2100734,
+          "gain": 12538,
+          "derivativeGain": 1574
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "baseline": 8144038,
+      "full": 8052838,
+      "noAdditionalDerivatives": 8058601,
+      "gain": 91200,
+      "derivativeGain": 5763,
+      "framing": 152,
+      "individual": [
+        {
+          "name": "T04_01.jpg",
+          "side": 0,
+          "payload": 3984660,
+          "gain": 44908,
+          "derivativeGain": 2755
+        },
+        {
+          "name": "T04_02.jpg",
+          "side": 0,
+          "payload": 4068026,
+          "gain": 46292,
+          "derivativeGain": 3008
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "baseline": 3010751,
+      "full": 2983717,
+      "noAdditionalDerivatives": 2989019,
+      "gain": 27034,
+      "derivativeGain": 5302,
+      "framing": 152,
+      "individual": [
+        {
+          "name": "T07_01.jpg",
+          "side": 0,
+          "payload": 1480759,
+          "gain": 11799,
+          "derivativeGain": 3263
+        },
+        {
+          "name": "T07_02.jpg",
+          "side": 0,
+          "payload": 1502806,
+          "gain": 15235,
+          "derivativeGain": 2039
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "baseline": 6773766,
+      "full": 6705403,
+      "noAdditionalDerivatives": 6708982,
+      "gain": 68363,
+      "derivativeGain": 3579,
+      "framing": 152,
+      "individual": [
+        {
+          "name": "T09_02.jpg",
+          "side": 0,
+          "payload": 3573113,
+          "gain": 42042,
+          "derivativeGain": 2275
+        },
+        {
+          "name": "T09_01.jpg",
+          "side": 14599,
+          "payload": 3117539,
+          "gain": 26321,
+          "derivativeGain": 1304
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "baseline": 22328165,
+    "full": 22101314,
+    "noAdditionalDerivatives": 22120337,
+    "gain": 226851,
+    "derivativeGain": 19023,
+    "framing": 608,
+    "percent": 1.0159858635942542,
+    "derivativePercent": 0.08599778565760549
+  }
+}

@@ -1,0 +1,1555 @@
+{
+  "summary": {
+    "retrievedUTC": "2026-12-14T00:09:46.955Z",
+    "latest": "v0.9.16",
+    "releasePublished": "2026-12-11T21:38:18Z",
+    "releaseURL": "https://github.com/YadeWira/PJA/releases/tag/v0.9.16",
+    "head": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+    "numTags": 36,
+    "taggedPascal": 36,
+    "taggedV7": 28,
+    "absent": 8,
+    "errors": []
+  },
+  "sources": [
+    {
+      "key": "idiff",
+      "repo": "DDDCai/VLDB-2027-ImageDelta",
+      "revision": "d0d692ef7e23a3b3cc0045ffbfd16c28c56ae55f",
+      "path": "src/diff/diff_compass.c",
+      "url": "https://github.com/DDDCai/VLDB-2027-ImageDelta/blob/d0d692ef7e23a3b3cc0045ffbfd16c28c56ae55f/src/diff/diff_compass.c",
+      "http": 200,
+      "sha256": "c1dc672ead8e1ca7934614941a3a2b53c091ed077aa52b367b64d5e8e31277a4",
+      "lines": 207,
+      "locators": {
+        "imageDelta": [
+          11,
+          26,
+          167
+        ]
+      }
+    },
+    {
+      "key": "irest",
+      "repo": "DDDCai/VLDB-2027-ImageDelta",
+      "revision": "d0d692ef7e23a3b3cc0045ffbfd16c28c56ae55f",
+      "path": "src/restore/restore_compass.c",
+      "url": "https://github.com/DDDCai/VLDB-2027-ImageDelta/blob/d0d692ef7e23a3b3cc0045ffbfd16c28c56ae55f/src/restore/restore_compass.c",
+      "http": 200,
+      "sha256": "73b2d5a9941cb57f53f2da39a9fe9d89d193961d906434187b1f03477246a695",
+      "lines": 191,
+      "locators": {
+        "imageDelta": [
+          7,
+          27,
+          187
+        ]
+      }
+    },
+    {
+      "key": "icomp",
+      "repo": "DDDCai/VLDB-2027-ImageDelta",
+      "revision": "d0d692ef7e23a3b3cc0045ffbfd16c28c56ae55f",
+      "path": "src/compress/compress_adaptive.c",
+      "url": "https://github.com/DDDCai/VLDB-2027-ImageDelta/blob/d0d692ef7e23a3b3cc0045ffbfd16c28c56ae55f/src/compress/compress_adaptive.c",
+      "http": 200,
+      "sha256": "e176fb4e6bb1c5bd01ce2d54d0b5f007a9b87abef2f13a17d5326c2cc2425104",
+      "lines": 299,
+      "locators": {
+        "imageDelta": [
+          41,
+          295
+        ]
+      }
+    },
+    {
+      "key": "igd",
+      "repo": "DDDCai/imDedup_plus",
+      "revision": "d1a7ea74bf56c4924a8d0dda327614ad1a9e62df",
+      "path": "idelta.c",
+      "url": "https://github.com/DDDCai/imDedup_plus/blob/d1a7ea74bf56c4924a8d0dda327614ad1a9e62df/idelta.c",
+      "http": 200,
+      "sha256": "eee3323351d2d9754a744dc1045f77dd27b63e8b103f6ee8fd05c714c480b792",
+      "lines": 1174,
+      "locators": {}
+    },
+    {
+      "key": "pja001",
+      "repo": "YadeWira/PJA",
+      "revision": "0776d32152785101e8a5046d6ba2da608db3d365",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/0776d32152785101e8a5046d6ba2da608db3d365/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ],
+        "signTerms": [
+          136,
+          137,
+          138,
+          250
+        ]
+      }
+    },
+    {
+      "key": "pja010",
+      "repo": "YadeWira/PJA",
+      "revision": "3d2676eb2a5449b48db677429a5293472b9da55d",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/3d2676eb2a5449b48db677429a5293472b9da55d/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ],
+        "directHalf": [
+          27
+        ],
+        "signTerms": [
+          311,
+          312,
+          313,
+          352,
+          433,
+          434,
+          437,
+          439,
+          442,
+          443,
+          447,
+          502,
+          521,
+          522,
+          524,
+          527
+        ]
+      }
+    },
+    {
+      "key": "pja916",
+      "repo": "YadeWira/PJA",
+      "revision": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/f73091dd138ad446ab3b0b1d9b14e93975505d6e/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ],
+        "directHalf": [
+          27
+        ],
+        "signTerms": [
+          311,
+          312,
+          313,
+          353,
+          434,
+          435,
+          438,
+          440,
+          443,
+          444,
+          448,
+          503,
+          522,
+          523,
+          525,
+          528
+        ]
+      }
+    },
+    {
+      "key": "lep",
+      "repo": "dropbox/lepton",
+      "revision": "f34c7f42d2e0d688239cb880648dc152713c4eae",
+      "path": "src/vp8/model/model.hh",
+      "url": "https://github.com/dropbox/lepton/blob/f34c7f42d2e0d688239cb880648dc152713c4eae/src/vp8/model/model.hh",
+      "http": 200,
+      "sha256": "ae9a6f20627e774030416458f06fa7e507fbbb6638e2511d42a3b2625c3014d6",
+      "lines": 1142,
+      "locators": {
+        "signTerms": [
+          124,
+          127,
+          141,
+          1061,
+          1062,
+          1104,
+          1112,
+          1121
+        ],
+        "projection": [
+          409,
+          411,
+          414,
+          424,
+          432,
+          442,
+          928,
+          974,
+          998,
+          1000,
+          1013,
+          1015,
+          1029,
+          1033,
+          1066,
+          1067
+        ]
+      }
+    },
+    {
+      "key": "rust",
+      "repo": "microsoft/lepton_jpeg_rust",
+      "revision": "ce9584042c4c23abd40e71af21f74992458b29d2",
+      "path": "lib/src/structs/model.rs",
+      "url": "https://github.com/microsoft/lepton_jpeg_rust/blob/ce9584042c4c23abd40e71af21f74992458b29d2/lib/src/structs/model.rs",
+      "http": 200,
+      "sha256": "3280d7fc9c93b18e0e99395b9c26b51d385dff7c4043fd44512d2ff9ed6603dd",
+      "lines": 732,
+      "locators": {
+        "signTerms": [
+          117,
+          161,
+          194,
+          200,
+          203,
+          217,
+          224,
+          227,
+          260,
+          263,
+          368,
+          369,
+          370,
+          373,
+          471,
+          472,
+          473,
+          477,
+          478,
+          580,
+          585,
+          588,
+          602,
+          608,
+          611,
+          634,
+          635,
+          638
+        ]
+      }
+    },
+    {
+      "key": "rustprob",
+      "repo": "microsoft/lepton_jpeg_rust",
+      "revision": "ce9584042c4c23abd40e71af21f74992458b29d2",
+      "path": "lib/src/structs/probability_tables.rs",
+      "url": "https://github.com/microsoft/lepton_jpeg_rust/blob/ce9584042c4c23abd40e71af21f74992458b29d2/lib/src/structs/probability_tables.rs",
+      "http": 200,
+      "sha256": "e2b31cc43c253b098536b5d294901eeecbe79b76727d2e471ac9f9735847439d",
+      "lines": 346,
+      "locators": {
+        "projection": [
+          158
+        ]
+      }
+    },
+    {
+      "key": "brunsli",
+      "repo": "google/brunsli",
+      "revision": "c18b9625ef045b0b89ebb4439ae2339e2160df71",
+      "path": "c/enc/brunsli_encode.cc",
+      "url": "https://github.com/google/brunsli/blob/c18b9625ef045b0b89ebb4439ae2339e2160df71/c/enc/brunsli_encode.cc",
+      "http": 200,
+      "sha256": "809601683fcf64825c2e088f2b41ccb9460533b403a2dd46988558688108e19c",
+      "lines": 1640,
+      "locators": {
+        "signTerms": [
+          1186,
+          1187,
+          1201,
+          1202,
+          1223,
+          1314,
+          1329,
+          1330,
+          1335,
+          1341,
+          1348,
+          1352,
+          1354,
+          1355,
+          1356,
+          1357,
+          1383
+        ],
+        "projection": [
+          1339,
+          1346
+        ]
+      }
+    },
+    {
+      "key": "paq",
+      "repo": "hxim/paq8px",
+      "revision": "a6e1bf1e1dca7964573fdca1c8d41814b3237521",
+      "path": "src/model/JpegModel.cpp",
+      "url": "https://github.com/hxim/paq8px/blob/a6e1bf1e1dca7964573fdca1c8d41814b3237521/src/model/JpegModel.cpp",
+      "http": 200,
+      "sha256": "0baf017d1df727ef5d696018070a3da5562635f02f72016301511a06859c37f6",
+      "lines": 1779,
+      "locators": {
+        "signTerms": [
+          1210,
+          1230,
+          1245,
+          1609,
+          1651,
+          1653,
+          1758
+        ],
+        "projection": [
+          306,
+          309,
+          311,
+          312,
+          324,
+          337,
+          365,
+          370,
+          385,
+          419,
+          428,
+          430,
+          436,
+          438,
+          450,
+          489,
+          1332,
+          1341,
+          1342,
+          1343,
+          1366,
+          1463,
+          1470,
+          1476
+        ]
+      }
+    },
+    {
+      "key": "pack",
+      "repo": "packjpg/packJPG",
+      "revision": "584297f3d46ddf8d95f84405332330f49c2ad36d",
+      "path": "source/pjg_codec.cpp",
+      "url": "https://github.com/packjpg/packJPG/blob/584297f3d46ddf8d95f84405332330f49c2ad36d/source/pjg_codec.cpp",
+      "http": 200,
+      "sha256": "7f50488c95c734aff05fb08ba7303b4dceffb0138e2cd5cf0d877802790836d7",
+      "lines": 1507,
+      "locators": {
+        "signTerms": [
+          431,
+          469,
+          484,
+          490,
+          493,
+          513,
+          548,
+          549,
+          550,
+          551,
+          554,
+          564,
+          578,
+          655,
+          656,
+          666,
+          789,
+          822,
+          838,
+          844,
+          847,
+          867,
+          897,
+          898,
+          899,
+          900,
+          904,
+          914,
+          928,
+          999,
+          1000,
+          1011
+        ]
+      }
+    },
+    {
+      "key": "paqh",
+      "repo": "hxim/paq8px",
+      "revision": "a6e1bf1e1dca7964573fdca1c8d41814b3237521",
+      "path": "src/model/JpegModel.hpp",
+      "url": "https://github.com/hxim/paq8px/blob/a6e1bf1e1dca7964573fdca1c8d41814b3237521/src/model/JpegModel.hpp",
+      "http": 200,
+      "sha256": "bc01b6a2fb3206c6f347c6c763834f43489c279e2627060566eaa87498b2f9f5",
+      "lines": 485,
+      "locators": {
+        "signTerms": [
+          332,
+          381
+        ],
+        "projection": [
+          257,
+          275,
+          387,
+          396,
+          406
+        ]
+      }
+    },
+    {
+      "key": "pja0008",
+      "repo": "YadeWira/PJA",
+      "revision": "v0.0.8",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/v0.0.8/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ],
+        "signTerms": [
+          136,
+          137,
+          138,
+          250
+        ]
+      }
+    },
+    {
+      "key": "pja916c",
+      "repo": "YadeWira/PJA",
+      "revision": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+      "path": "pas/pjav7c.c",
+      "url": "https://github.com/YadeWira/PJA/blob/f73091dd138ad446ab3b0b1d9b14e93975505d6e/pas/pjav7c.c",
+      "http": 200,
+      "sha256": "f64cb77eec32c7fc0d17d1a89a53fc3650e165079f84029c773bbb420cf24b89",
+      "lines": 587,
+      "locators": {
+        "signTerms": [
+          49,
+          230
+        ]
+      }
+    },
+    {
+      "key": "pja916i",
+      "repo": "YadeWira/PJA",
+      "revision": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/f73091dd138ad446ab3b0b1d9b14e93975505d6e/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ],
+        "signTerms": [
+          136,
+          137,
+          138,
+          250
+        ]
+      }
+    },
+    {
+      "key": "pja916model",
+      "repo": "YadeWira/PJA",
+      "revision": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+      "path": "pas/pjamodel.pas",
+      "url": "https://github.com/YadeWira/PJA/blob/f73091dd138ad446ab3b0b1d9b14e93975505d6e/pas/pjamodel.pas",
+      "http": 200,
+      "sha256": "9026b9989aa9879e3b2bb7ee1291a0e209d3391b3502c5847c0cfd2e2cba4383",
+      "lines": 2374,
+      "locators": {
+        "signTerms": [
+          12,
+          305,
+          872,
+          886,
+          918,
+          1178,
+          1179,
+          1287,
+          1657,
+          1659,
+          1735,
+          1737,
+          1971,
+          2052,
+          2262
+        ]
+      }
+    },
+    {
+      "key": "pja916jpeg",
+      "repo": "YadeWira/PJA",
+      "revision": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+      "path": "pas/pjajpeg.pas",
+      "url": "https://github.com/YadeWira/PJA/blob/f73091dd138ad446ab3b0b1d9b14e93975505d6e/pas/pjajpeg.pas",
+      "http": 200,
+      "sha256": "f78ca652d48816b6744cc5f7babebc27582c48d854c6f47ad83e97dcafb8c161",
+      "lines": 2850,
+      "locators": {
+        "signTerms": [
+          814,
+          1316,
+          1322,
+          1323,
+          1335,
+          1336,
+          1345,
+          1378,
+          1440,
+          1471,
+          1474,
+          1516
+        ]
+      }
+    },
+    {
+      "key": "v0.9.16",
+      "repo": "YadeWira/PJA",
+      "revision": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/f73091dd138ad446ab3b0b1d9b14e93975505d6e/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.16",
+      "repo": "YadeWira/PJA",
+      "revision": "f73091dd138ad446ab3b0b1d9b14e93975505d6e",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/f73091dd138ad446ab3b0b1d9b14e93975505d6e/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.15",
+      "repo": "YadeWira/PJA",
+      "revision": "354981d80fb11251b32a82259e32fad41bd5fb23",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/354981d80fb11251b32a82259e32fad41bd5fb23/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.15",
+      "repo": "YadeWira/PJA",
+      "revision": "354981d80fb11251b32a82259e32fad41bd5fb23",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/354981d80fb11251b32a82259e32fad41bd5fb23/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.14",
+      "repo": "YadeWira/PJA",
+      "revision": "997971dad59ec0b66f338b5e829dfe881cb66ce3",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/997971dad59ec0b66f338b5e829dfe881cb66ce3/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.14",
+      "repo": "YadeWira/PJA",
+      "revision": "997971dad59ec0b66f338b5e829dfe881cb66ce3",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/997971dad59ec0b66f338b5e829dfe881cb66ce3/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.13",
+      "repo": "YadeWira/PJA",
+      "revision": "978faeb04a9650093e0e61e2bb7ee3806df68b9d",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/978faeb04a9650093e0e61e2bb7ee3806df68b9d/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.13",
+      "repo": "YadeWira/PJA",
+      "revision": "978faeb04a9650093e0e61e2bb7ee3806df68b9d",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/978faeb04a9650093e0e61e2bb7ee3806df68b9d/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.12",
+      "repo": "YadeWira/PJA",
+      "revision": "9b4f04af5946c92cd78cce51ef136b4b3a541411",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/9b4f04af5946c92cd78cce51ef136b4b3a541411/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.12",
+      "repo": "YadeWira/PJA",
+      "revision": "9b4f04af5946c92cd78cce51ef136b4b3a541411",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/9b4f04af5946c92cd78cce51ef136b4b3a541411/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.11",
+      "repo": "YadeWira/PJA",
+      "revision": "ae5270c91b8891527bebc7907f005bd60f05d672",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/ae5270c91b8891527bebc7907f005bd60f05d672/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.11",
+      "repo": "YadeWira/PJA",
+      "revision": "ae5270c91b8891527bebc7907f005bd60f05d672",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/ae5270c91b8891527bebc7907f005bd60f05d672/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.10",
+      "repo": "YadeWira/PJA",
+      "revision": "68f25f8f04a45ed84806eeb25369db87c3ab1ec6",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/68f25f8f04a45ed84806eeb25369db87c3ab1ec6/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.10",
+      "repo": "YadeWira/PJA",
+      "revision": "68f25f8f04a45ed84806eeb25369db87c3ab1ec6",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/68f25f8f04a45ed84806eeb25369db87c3ab1ec6/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.9",
+      "repo": "YadeWira/PJA",
+      "revision": "62bf00c6bdb76fab7769554da65d61d6e6abee60",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/62bf00c6bdb76fab7769554da65d61d6e6abee60/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.9",
+      "repo": "YadeWira/PJA",
+      "revision": "62bf00c6bdb76fab7769554da65d61d6e6abee60",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/62bf00c6bdb76fab7769554da65d61d6e6abee60/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.8",
+      "repo": "YadeWira/PJA",
+      "revision": "e89a500a718c633d6eee123e750b513fec50b8a2",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/e89a500a718c633d6eee123e750b513fec50b8a2/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.8",
+      "repo": "YadeWira/PJA",
+      "revision": "e89a500a718c633d6eee123e750b513fec50b8a2",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/e89a500a718c633d6eee123e750b513fec50b8a2/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.7",
+      "repo": "YadeWira/PJA",
+      "revision": "0f01f289b10d27386085ce7cd7694d4e51ea10d2",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/0f01f289b10d27386085ce7cd7694d4e51ea10d2/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.7",
+      "repo": "YadeWira/PJA",
+      "revision": "0f01f289b10d27386085ce7cd7694d4e51ea10d2",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/0f01f289b10d27386085ce7cd7694d4e51ea10d2/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.6",
+      "repo": "YadeWira/PJA",
+      "revision": "f207fe348e1379930e5e512f909ed75bf0d1f6ad",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/f207fe348e1379930e5e512f909ed75bf0d1f6ad/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.6",
+      "repo": "YadeWira/PJA",
+      "revision": "f207fe348e1379930e5e512f909ed75bf0d1f6ad",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/f207fe348e1379930e5e512f909ed75bf0d1f6ad/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.5",
+      "repo": "YadeWira/PJA",
+      "revision": "97b95981349437efe98184a3a9f07bff605eedcc",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/97b95981349437efe98184a3a9f07bff605eedcc/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.5",
+      "repo": "YadeWira/PJA",
+      "revision": "97b95981349437efe98184a3a9f07bff605eedcc",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/97b95981349437efe98184a3a9f07bff605eedcc/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.9.0",
+      "repo": "YadeWira/PJA",
+      "revision": "cb166528e8cb254731d3ea0988a771510bcffc63",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/cb166528e8cb254731d3ea0988a771510bcffc63/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.9.0",
+      "repo": "YadeWira/PJA",
+      "revision": "cb166528e8cb254731d3ea0988a771510bcffc63",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/cb166528e8cb254731d3ea0988a771510bcffc63/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.8.0",
+      "repo": "YadeWira/PJA",
+      "revision": "ea9ca81f418c18aae818207a0bc755210049c71f",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/ea9ca81f418c18aae818207a0bc755210049c71f/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.8.0",
+      "repo": "YadeWira/PJA",
+      "revision": "ea9ca81f418c18aae818207a0bc755210049c71f",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/ea9ca81f418c18aae818207a0bc755210049c71f/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.7.0",
+      "repo": "YadeWira/PJA",
+      "revision": "b38e02cfa749eb76dcdf1b2ba74f99b9b5f68620",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/b38e02cfa749eb76dcdf1b2ba74f99b9b5f68620/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.7.0",
+      "repo": "YadeWira/PJA",
+      "revision": "b38e02cfa749eb76dcdf1b2ba74f99b9b5f68620",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/b38e02cfa749eb76dcdf1b2ba74f99b9b5f68620/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.6.4",
+      "repo": "YadeWira/PJA",
+      "revision": "c435ec8008d78013a244673e065d9274b134e7c1",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/c435ec8008d78013a244673e065d9274b134e7c1/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.6.4",
+      "repo": "YadeWira/PJA",
+      "revision": "c435ec8008d78013a244673e065d9274b134e7c1",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/c435ec8008d78013a244673e065d9274b134e7c1/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.6.3",
+      "repo": "YadeWira/PJA",
+      "revision": "fdcfbc9ad23c45c3e92ff04fa2ae77eaca9a872b",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/fdcfbc9ad23c45c3e92ff04fa2ae77eaca9a872b/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.6.3",
+      "repo": "YadeWira/PJA",
+      "revision": "fdcfbc9ad23c45c3e92ff04fa2ae77eaca9a872b",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/fdcfbc9ad23c45c3e92ff04fa2ae77eaca9a872b/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.6.2",
+      "repo": "YadeWira/PJA",
+      "revision": "113e1b635151298ed6748898272975a4e56dd89c",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/113e1b635151298ed6748898272975a4e56dd89c/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.6.2",
+      "repo": "YadeWira/PJA",
+      "revision": "113e1b635151298ed6748898272975a4e56dd89c",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/113e1b635151298ed6748898272975a4e56dd89c/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.6.1",
+      "repo": "YadeWira/PJA",
+      "revision": "3488d96a816b45c4422ebb8390e986486ba93359",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/3488d96a816b45c4422ebb8390e986486ba93359/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.6.1",
+      "repo": "YadeWira/PJA",
+      "revision": "3488d96a816b45c4422ebb8390e986486ba93359",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/3488d96a816b45c4422ebb8390e986486ba93359/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f",
+      "lines": 558,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.6.0",
+      "repo": "YadeWira/PJA",
+      "revision": "85692534bb1b74fc8ca09faa37c79af15399ee0c",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/85692534bb1b74fc8ca09faa37c79af15399ee0c/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.6.0",
+      "repo": "YadeWira/PJA",
+      "revision": "85692534bb1b74fc8ca09faa37c79af15399ee0c",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/85692534bb1b74fc8ca09faa37c79af15399ee0c/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.5.3",
+      "repo": "YadeWira/PJA",
+      "revision": "d536935554bb285c875d9d9c197c603ac9796bdb",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/d536935554bb285c875d9d9c197c603ac9796bdb/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.5.3",
+      "repo": "YadeWira/PJA",
+      "revision": "d536935554bb285c875d9d9c197c603ac9796bdb",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/d536935554bb285c875d9d9c197c603ac9796bdb/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.5.2",
+      "repo": "YadeWira/PJA",
+      "revision": "2b75f9f7a6dff4c27e90bf185249c4312648ce1f",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/2b75f9f7a6dff4c27e90bf185249c4312648ce1f/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.5.2",
+      "repo": "YadeWira/PJA",
+      "revision": "2b75f9f7a6dff4c27e90bf185249c4312648ce1f",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/2b75f9f7a6dff4c27e90bf185249c4312648ce1f/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.5.1",
+      "repo": "YadeWira/PJA",
+      "revision": "b52504c3856fbefaf89a4a7dbde8aa0c8c9a96e7",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/b52504c3856fbefaf89a4a7dbde8aa0c8c9a96e7/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.5.1",
+      "repo": "YadeWira/PJA",
+      "revision": "b52504c3856fbefaf89a4a7dbde8aa0c8c9a96e7",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/b52504c3856fbefaf89a4a7dbde8aa0c8c9a96e7/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.5.0",
+      "repo": "YadeWira/PJA",
+      "revision": "08d9a05e4199e64b2a63f716154ad669fb507946",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/08d9a05e4199e64b2a63f716154ad669fb507946/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.5.0",
+      "repo": "YadeWira/PJA",
+      "revision": "08d9a05e4199e64b2a63f716154ad669fb507946",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/08d9a05e4199e64b2a63f716154ad669fb507946/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.4.0",
+      "repo": "YadeWira/PJA",
+      "revision": "2d984a0acdf17adef3c8bf7309b31078853955d8",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/2d984a0acdf17adef3c8bf7309b31078853955d8/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.4.0",
+      "repo": "YadeWira/PJA",
+      "revision": "2d984a0acdf17adef3c8bf7309b31078853955d8",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/2d984a0acdf17adef3c8bf7309b31078853955d8/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.3.0",
+      "repo": "YadeWira/PJA",
+      "revision": "bd8d594bc41db0f21c2f2d2d73c059d342295130",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/bd8d594bc41db0f21c2f2d2d73c059d342295130/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.3.0",
+      "repo": "YadeWira/PJA",
+      "revision": "bd8d594bc41db0f21c2f2d2d73c059d342295130",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/bd8d594bc41db0f21c2f2d2d73c059d342295130/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.2.0",
+      "repo": "YadeWira/PJA",
+      "revision": "0e0f5865d7d150cd136084ca08b50f0b22006a42",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/0e0f5865d7d150cd136084ca08b50f0b22006a42/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.2.0",
+      "repo": "YadeWira/PJA",
+      "revision": "0e0f5865d7d150cd136084ca08b50f0b22006a42",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/0e0f5865d7d150cd136084ca08b50f0b22006a42/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.1.0",
+      "repo": "YadeWira/PJA",
+      "revision": "3d2676eb2a5449b48db677429a5293472b9da55d",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/3d2676eb2a5449b48db677429a5293472b9da55d/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.1.0",
+      "repo": "YadeWira/PJA",
+      "revision": "3d2676eb2a5449b48db677429a5293472b9da55d",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://github.com/YadeWira/PJA/blob/3d2676eb2a5449b48db677429a5293472b9da55d/pas/pjav7c_loop.h",
+      "http": 200,
+      "sha256": "2c85b3a7caa89d3807f5353fd1a558ce3856b630ff2ef4065f177f8883680033",
+      "lines": 557,
+      "locators": {
+        "directInterior": [
+          313
+        ]
+      }
+    },
+    {
+      "key": "v0.0.8",
+      "repo": "YadeWira/PJA",
+      "revision": "11ec86ef5a2c5b5e580590eb95e7e8e4360df897",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/11ec86ef5a2c5b5e580590eb95e7e8e4360df897/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.8",
+      "repo": "YadeWira/PJA",
+      "revision": "11ec86ef5a2c5b5e580590eb95e7e8e4360df897",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/11ec86ef5a2c5b5e580590eb95e7e8e4360df897/pas/pjav7c_loop.h",
+      "http": 404
+    },
+    {
+      "key": "v0.0.7",
+      "repo": "YadeWira/PJA",
+      "revision": "5bc79cc7ef8f7e2557574c6114185c58cf1d6b9d",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/5bc79cc7ef8f7e2557574c6114185c58cf1d6b9d/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.7",
+      "repo": "YadeWira/PJA",
+      "revision": "5bc79cc7ef8f7e2557574c6114185c58cf1d6b9d",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/5bc79cc7ef8f7e2557574c6114185c58cf1d6b9d/pas/pjav7c_loop.h",
+      "http": 404
+    },
+    {
+      "key": "v0.0.6",
+      "repo": "YadeWira/PJA",
+      "revision": "12587b8c2a3870bfd26cae18e3b1a7a2c36217a0",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/12587b8c2a3870bfd26cae18e3b1a7a2c36217a0/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.6",
+      "repo": "YadeWira/PJA",
+      "revision": "12587b8c2a3870bfd26cae18e3b1a7a2c36217a0",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/12587b8c2a3870bfd26cae18e3b1a7a2c36217a0/pas/pjav7c_loop.h",
+      "http": 404
+    },
+    {
+      "key": "v0.0.5",
+      "repo": "YadeWira/PJA",
+      "revision": "321814f6b802ee7718f28566390e155eee911dbc",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/321814f6b802ee7718f28566390e155eee911dbc/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.5",
+      "repo": "YadeWira/PJA",
+      "revision": "321814f6b802ee7718f28566390e155eee911dbc",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/321814f6b802ee7718f28566390e155eee911dbc/pas/pjav7c_loop.h",
+      "http": 404
+    },
+    {
+      "key": "v0.0.4",
+      "repo": "YadeWira/PJA",
+      "revision": "ceae7c7a5bc46d2f1d676c589dd94eaa63aab253",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/ceae7c7a5bc46d2f1d676c589dd94eaa63aab253/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.4",
+      "repo": "YadeWira/PJA",
+      "revision": "ceae7c7a5bc46d2f1d676c589dd94eaa63aab253",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/ceae7c7a5bc46d2f1d676c589dd94eaa63aab253/pas/pjav7c_loop.h",
+      "http": 404
+    },
+    {
+      "key": "v0.0.3",
+      "repo": "YadeWira/PJA",
+      "revision": "a37d98e2d9fba9af75491a169147da1b1d82ebdb",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/a37d98e2d9fba9af75491a169147da1b1d82ebdb/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.3",
+      "repo": "YadeWira/PJA",
+      "revision": "a37d98e2d9fba9af75491a169147da1b1d82ebdb",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/a37d98e2d9fba9af75491a169147da1b1d82ebdb/pas/pjav7c_loop.h",
+      "http": 404
+    },
+    {
+      "key": "v0.0.2",
+      "repo": "YadeWira/PJA",
+      "revision": "0e1dafe2b3345c0132b0b72be83bd61b52f2a325",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/0e1dafe2b3345c0132b0b72be83bd61b52f2a325/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.2",
+      "repo": "YadeWira/PJA",
+      "revision": "0e1dafe2b3345c0132b0b72be83bd61b52f2a325",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/0e1dafe2b3345c0132b0b72be83bd61b52f2a325/pas/pjav7c_loop.h",
+      "http": 404
+    },
+    {
+      "key": "v0.0.1",
+      "repo": "YadeWira/PJA",
+      "revision": "0776d32152785101e8a5046d6ba2da608db3d365",
+      "path": "pas/pjacoef.inc",
+      "url": "https://github.com/YadeWira/PJA/blob/0776d32152785101e8a5046d6ba2da608db3d365/pas/pjacoef.inc",
+      "http": 200,
+      "sha256": "392649df1de0395e50222ea724a0b4e3c430549cb20ee8263fcab2d348210eca",
+      "lines": 361,
+      "locators": {
+        "neighborInterior": [
+          138
+        ]
+      }
+    },
+    {
+      "key": "v0.0.1",
+      "repo": "YadeWira/PJA",
+      "revision": "0776d32152785101e8a5046d6ba2da608db3d365",
+      "path": "pas/pjav7c_loop.h",
+      "url": "https://raw.githubusercontent.com/YadeWira/PJA/0776d32152785101e8a5046d6ba2da608db3d365/pas/pjav7c_loop.h",
+      "http": 404
+    }
+  ]
+}

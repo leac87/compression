@@ -1,0 +1,16 @@
+{
+ "webBatches": 88,
+ "webPhrases": 135,
+ "researchIndexBatches": 6,
+ "databaseQueries": 40,
+ "direct": 1553,
+ "seeds": 35,
+ "seedsResolved": 35,
+ "forwardRecords": 802,
+ "distinctForwardURLs": 664,
+ "totalRecords": 2355,
+ "later": 1,
+ "missingOrPartialDates": 557,
+ "normalizedTitles": 2003,
+ "ruleHits": 430
+}

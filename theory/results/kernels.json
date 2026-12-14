@@ -1,0 +1,47 @@
+{
+  "exportSHA256": "0BE3DC1D02408E6C72BEDE2FB865A1C0140CB5D8489D27491D522328511E416A",
+  "checks": [
+    {
+      "program": "leanchecker",
+      "binarySHA256": "51F6B4098BB0D5B4A4DE5C5F8501FAC0C53D7236137B3F32D56B7E2717D05853",
+      "code": 0,
+      "seconds": 1.12,
+      "message": "Lean default kernel accepts the solution"
+    },
+    {
+      "program": "leanchecker-paranoid",
+      "binarySHA256": "982581199B1B464B227D78EABCD3FF840AA365A15B264AFC9A87448EB2B46C37",
+      "code": 0,
+      "seconds": 0.98,
+      "message": "Lean default kernel accepts the solution"
+    },
+    {
+      "program": "nanoda_bin",
+      "binarySHA256": "A76BED8BC1091842EA7F85996464687CA3945EDC6F8194237BF6963503D2D31B",
+      "code": 0,
+      "seconds": 0.15,
+      "message": ""
+    },
+    {
+      "program": "con-leche",
+      "binarySHA256": "5DC6D10F2608E217464B92FBCF823DBFF3FC82F80F2610654DA5D0B5F58E8538",
+      "code": 0,
+      "seconds": 0.19,
+      "message": "con-leche: accepted 280 declarations (--verified)"
+    },
+    {
+      "program": "con-ron",
+      "binarySHA256": "D9CFDA21442DA3B5151DA9387CECF7AB64FF6A82CEDE8F6689A36AB92D204F74",
+      "code": 0,
+      "seconds": 0.21,
+      "message": "con-ron: accepted 280 declarations (--verified)"
+    },
+    {
+      "program": "lean4lean",
+      "binarySHA256": "FD62CBB629B07E0B6A41D1FCA2B3FCDFEB69EE6F69055EC891BB0842396011DF",
+      "code": 0,
+      "seconds": 0.21,
+      "message": "checked 280 declarations"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "denominator": 100000000,
+  "positive": {
+    "analyticLeaves": 128,
+    "representatives": 65,
+    "leaves": 6767,
+    "lowerNumerator": 10285359,
+    "upperNumerator": 10285360,
+    "witnessApprox": 0.10285359813131481,
+    "upperCheckApprox": 0.10285359979791359
+  },
+  "negativeMagnitude": {
+    "analyticLeaves": 59,
+    "dualWitnesses": 844,
+    "leaves": 938,
+    "lowerNumerator": 13421841,
+    "upperNumerator": 13421842,
+    "witnessApprox": 0.13421841057158876,
+    "upperCheckApprox": 0.13421841930170053
+  },
+  "deterministicNegative": [
+    {
+      "arm": 0,
+      "dualWitnesses": 39,
+      "leaves": 24,
+      "analyticLeaves": 0,
+      "witnessApprox": 0.13114926728841955,
+      "upperCheckApprox": 0.1289062500975433
+    },
+    {
+      "arm": 1,
+      "dualWitnesses": 193,
+      "leaves": 105,
+      "analyticLeaves": 2,
+      "witnessApprox": 0.13114926728841955,
+      "upperCheckApprox": 0.1311492691510647
+    },
+    {
+      "arm": 2,
+      "dualWitnesses": 35,
+      "leaves": 20,
+      "analyticLeaves": 0,
+      "witnessApprox": 0.13114926728841955,
+      "upperCheckApprox": 0.12890625
+    },
+    {
+      "arm": 3,
+      "dualWitnesses": 49,
+      "leaves": 33,
+      "analyticLeaves": 0,
+      "witnessApprox": 0.13114926728841955,
+      "upperCheckApprox": 0.13072141126549394
+    }
+  ]
+}

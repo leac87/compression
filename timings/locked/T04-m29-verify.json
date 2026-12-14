@@ -1,0 +1,33 @@
+{
+  "id": "T04",
+  "mode": 29,
+  "task": "verify",
+  "jobs": 1,
+  "appSha256": "ebd8947e16353d0192529490d474637dc5189e3274af88459b7476b90be3a835",
+  "appBytes": 5008724,
+  "archiveSha256": "e1f5a7be5c50be58988462ba6f30429ac8f82f2cce1bed6c16fc10fca58ff224",
+  "bytes": 8058601,
+  "baseline": 8144038,
+  "gain": 85437,
+  "enc": 42634,
+  "dec": 21384,
+  "verified": true,
+  "info": [
+    {
+      "name": "T04_01.jpg",
+      "side": 0,
+      "sha": "c78f415cb4b428e0fd88df97be23fbeda2da9bc4072d33121f7a6fd341a732d3",
+      "ref": 65535,
+      "now": 3987415,
+      "gain": 42153
+    },
+    {
+      "name": "T04_02.jpg",
+      "side": 0,
+      "sha": "1ef3370c8120fc06d1a7387cc2c9221492465578416421070eef9e302e53e6b7",
+      "ref": 65535,
+      "now": 4071034,
+      "gain": 43284
+    }
+  ]
+}

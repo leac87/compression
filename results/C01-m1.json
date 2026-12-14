@@ -1,0 +1,36 @@
+{
+  "id": "C01",
+  "split": "control",
+  "mode": 1,
+  "model": "5b801a212cc43774883883f35597c0fedb36834ac8f6b2ee6c8dbbc48d56e762",
+  "sha": "66959a90457fe64182c25d836948c30fea2a5e8d42b7d4a094dda5d1e3083414",
+  "oldSHA": "ad648e98f73cbb0065ea8e1917d10208b5d30c0be086ecaf003124445a8ed8b7",
+  "original": 6850704,
+  "independent": 5235776,
+  "prior": 5235928,
+  "now": 5226393,
+  "gain": 9535,
+  "enc": 3449,
+  "dec": 1853,
+  "verified": true,
+  "info": [
+    {
+      "name": "C01_01.jpg",
+      "sha": "377e245b1c6d92a79e9d45dce3c7fe6c22c477e597253c608741a4c26edbc7c1",
+      "ref": 65535,
+      "map": 0,
+      "was": 3129506,
+      "now": 3122819,
+      "gain": 6687
+    },
+    {
+      "name": "C01_02.jpg",
+      "sha": "cb7eff69c526732bb8209e5ba9322fdfc6eb4f4233eb336824acb16cbc64bb26",
+      "ref": 65535,
+      "map": 0,
+      "was": 2106270,
+      "now": 2103422,
+      "gain": 2848
+    }
+  ]
+}

@@ -1,0 +1,3578 @@
+{
+ "summary": {
+  "related": {
+   "known": 3641,
+   "ambiguous": 1204,
+   "caps": [
+    {
+     "k": 1,
+     "bytes": 559708,
+     "gap": 0,
+     "misses": 0,
+     "different": 0,
+     "roundedLoss": 0
+    },
+    {
+     "k": 2,
+     "bytes": 502422,
+     "gap": 0,
+     "misses": 0,
+     "different": 1,
+     "roundedLoss": 1
+    },
+    {
+     "k": 3,
+     "bytes": 470650,
+     "gap": 0,
+     "misses": 0,
+     "different": 2,
+     "roundedLoss": 2
+    },
+    {
+     "k": 4,
+     "bytes": 447465,
+     "gap": 1,
+     "misses": 1,
+     "different": 3,
+     "roundedLoss": 2
+    },
+    {
+     "k": 5,
+     "bytes": 430593,
+     "gap": 1,
+     "misses": 1,
+     "different": 3,
+     "roundedLoss": 2
+    },
+    {
+     "k": 6,
+     "bytes": 419277,
+     "gap": 1,
+     "misses": 1,
+     "different": 4,
+     "roundedLoss": 2
+    },
+    {
+     "k": 7,
+     "bytes": 409494,
+     "gap": 1,
+     "misses": 1,
+     "different": 4,
+     "roundedLoss": 2
+    },
+    {
+     "k": 8,
+     "bytes": 400969,
+     "gap": 1,
+     "misses": 1,
+     "different": 3,
+     "roundedLoss": 2
+    }
+   ]
+  },
+  "all": {
+   "known": 4015,
+   "ambiguous": 1340,
+   "caps": [
+    {
+     "k": 1,
+     "bytes": 591402,
+     "gap": 0,
+     "misses": 0,
+     "different": 0,
+     "roundedLoss": 0
+    },
+    {
+     "k": 2,
+     "bytes": 534116,
+     "gap": 0,
+     "misses": 0,
+     "different": 1,
+     "roundedLoss": 1
+    },
+    {
+     "k": 3,
+     "bytes": 502344,
+     "gap": 0,
+     "misses": 0,
+     "different": 2,
+     "roundedLoss": 2
+    },
+    {
+     "k": 4,
+     "bytes": 479159,
+     "gap": 1,
+     "misses": 1,
+     "different": 3,
+     "roundedLoss": 2
+    },
+    {
+     "k": 5,
+     "bytes": 462287,
+     "gap": 1,
+     "misses": 1,
+     "different": 3,
+     "roundedLoss": 2
+    },
+    {
+     "k": 6,
+     "bytes": 450971,
+     "gap": 1,
+     "misses": 1,
+     "different": 4,
+     "roundedLoss": 2
+    },
+    {
+     "k": 7,
+     "bytes": 441188,
+     "gap": 1,
+     "misses": 1,
+     "different": 4,
+     "roundedLoss": 2
+    },
+    {
+     "k": 8,
+     "bytes": 432663,
+     "gap": 1,
+     "misses": 1,
+     "different": 3,
+     "roundedLoss": 2
+    }
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": "T01_02",
+   "group": "test",
+   "known": 190,
+   "ambiguous": 65,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 20201,
+     "exact": [
+      255
+     ],
+     "actual": 20201,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 15908,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 15908,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      3,
+      116,
+      136
+     ],
+     "ideal_bytes": 13541,
+     "exact": [
+      3,
+      116,
+      136
+     ],
+     "actual": 13541,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "ideal_bytes": 11805,
+     "exact": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "actual": 11805,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 10430,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 10430,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      48,
+      128
+     ],
+     "ideal_bytes": 9631,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      48,
+      128
+     ],
+     "actual": 9631,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 8941,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "actual": 8941,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 8251,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 8251,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T04_02",
+   "group": "test",
+   "known": 189,
+   "ambiguous": 66,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 28822,
+     "exact": [
+      255
+     ],
+     "actual": 28822,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 28591,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 28591,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 28452,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 28452,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      46,
+      80,
+      128
+     ],
+     "ideal_bytes": 28354,
+     "exact": [
+      1,
+      46,
+      80,
+      128
+     ],
+     "actual": 28354,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 28309,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 28309,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      48,
+      128
+     ],
+     "ideal_bytes": 28270,
+     "exact": [
+      1,
+      34,
+      68,
+      8,
+      16,
+      128
+     ],
+     "actual": 28270,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "ideal_bytes": 28240,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "actual": 28240,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 28213,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 28213,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T05_02",
+   "group": "test",
+   "known": 185,
+   "ambiguous": 70,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 14890,
+     "exact": [
+      255
+     ],
+     "actual": 14890,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      127,
+      128
+     ],
+     "ideal_bytes": 14881,
+     "exact": [
+      127,
+      128
+     ],
+     "actual": 14881,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 14875,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 14875,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      10,
+      116,
+      128
+     ],
+     "ideal_bytes": 14875,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 14875,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      116,
+      128
+     ],
+     "ideal_bytes": 14875,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 14875,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      10,
+      116,
+      128
+     ],
+     "ideal_bytes": 14875,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 14875,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      10,
+      116,
+      128
+     ],
+     "ideal_bytes": 14875,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 14875,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      10,
+      116,
+      128
+     ],
+     "ideal_bytes": 14875,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 14875,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    }
+   ]
+  },
+  {
+   "id": "T07_02",
+   "group": "test",
+   "known": 188,
+   "ambiguous": 67,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 7969,
+     "exact": [
+      255
+     ],
+     "actual": 7969,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      1,
+      254
+     ],
+     "ideal_bytes": 7771,
+     "exact": [
+      21,
+      234
+     ],
+     "actual": 7771,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      1,
+      62,
+      192
+     ],
+     "ideal_bytes": 7741,
+     "exact": [
+      1,
+      62,
+      192
+     ],
+     "actual": 7741,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      22,
+      104,
+      128
+     ],
+     "ideal_bytes": 7742,
+     "exact": [
+      1,
+      62,
+      192
+     ],
+     "actual": 7741,
+     "lost": 1,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      22,
+      104,
+      128
+     ],
+     "ideal_bytes": 7742,
+     "exact": [
+      1,
+      62,
+      192
+     ],
+     "actual": 7741,
+     "lost": 1,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      22,
+      104,
+      128
+     ],
+     "ideal_bytes": 7742,
+     "exact": [
+      1,
+      62,
+      192
+     ],
+     "actual": 7741,
+     "lost": 1,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      22,
+      104,
+      128
+     ],
+     "ideal_bytes": 7742,
+     "exact": [
+      1,
+      62,
+      192
+     ],
+     "actual": 7741,
+     "lost": 1,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      22,
+      104,
+      128
+     ],
+     "ideal_bytes": 7742,
+     "exact": [
+      1,
+      62,
+      192
+     ],
+     "actual": 7741,
+     "lost": 1,
+     "midpoint_lost": 0,
+     "different": true
+    }
+   ]
+  },
+  {
+   "id": "T08_02",
+   "group": "test",
+   "known": 185,
+   "ambiguous": 70,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 18950,
+     "exact": [
+      255
+     ],
+     "actual": 18950,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 16114,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 16114,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14478,
+     "exact": [
+      17,
+      46,
+      192
+     ],
+     "actual": 14478,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "ideal_bytes": 13273,
+     "exact": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "actual": 13273,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 12419,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 12419,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 11840,
+     "exact": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "actual": 11840,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      12,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 11397,
+     "exact": [
+      1,
+      2,
+      12,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 11397,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 10972,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 10972,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T09_02",
+   "group": "test",
+   "known": 200,
+   "ambiguous": 55,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 23860,
+     "exact": [
+      255
+     ],
+     "actual": 23860,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      85,
+      170
+     ],
+     "ideal_bytes": 21744,
+     "exact": [
+      85,
+      170
+     ],
+     "actual": 21744,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      7,
+      136,
+      112
+     ],
+     "ideal_bytes": 20396,
+     "exact": [
+      7,
+      136,
+      112
+     ],
+     "actual": 20396,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      5,
+      10,
+      80,
+      160
+     ],
+     "ideal_bytes": 19349,
+     "exact": [
+      5,
+      10,
+      80,
+      160
+     ],
+     "actual": 19349,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 18448,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 18448,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      34,
+      68,
+      8,
+      16,
+      128
+     ],
+     "ideal_bytes": 17866,
+     "exact": [
+      1,
+      34,
+      68,
+      8,
+      16,
+      128
+     ],
+     "actual": 17866,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "ideal_bytes": 17321,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "actual": 17321,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 16791,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 16791,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T12_02",
+   "group": "test",
+   "known": 186,
+   "ambiguous": 69,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 26953,
+     "exact": [
+      255
+     ],
+     "actual": 26953,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 26931,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 26931,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 26931,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 26931,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 26931,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 26931,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 26931,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 26931,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 26931,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 26931,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 26931,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 26931,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 26931,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 26931,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T12_03",
+   "group": "test",
+   "known": 187,
+   "ambiguous": 68,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 30799,
+     "exact": [
+      255
+     ],
+     "actual": 30799,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 26422,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 26422,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      3,
+      84,
+      168
+     ],
+     "ideal_bytes": 24051,
+     "exact": [
+      3,
+      84,
+      168
+     ],
+     "actual": 24051,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      5,
+      10,
+      80,
+      160
+     ],
+     "ideal_bytes": 22189,
+     "exact": [
+      5,
+      10,
+      80,
+      160
+     ],
+     "actual": 22189,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 20626,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 20626,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      48,
+      128
+     ],
+     "ideal_bytes": 19681,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      48,
+      128
+     ],
+     "actual": 19681,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "ideal_bytes": 18892,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "actual": 18892,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 18107,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 18107,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T12_04",
+   "group": "test",
+   "known": 188,
+   "ambiguous": 67,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 25847,
+     "exact": [
+      255
+     ],
+     "actual": 25847,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 22609,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 22609,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      3,
+      84,
+      168
+     ],
+     "ideal_bytes": 20789,
+     "exact": [
+      3,
+      84,
+      168
+     ],
+     "actual": 20789,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      14,
+      80,
+      160
+     ],
+     "ideal_bytes": 19435,
+     "exact": [
+      1,
+      14,
+      80,
+      160
+     ],
+     "actual": 19435,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "ideal_bytes": 18394,
+     "exact": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "actual": 18394,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      34,
+      12,
+      16,
+      64,
+      128
+     ],
+     "ideal_bytes": 17749,
+     "exact": [
+      1,
+      34,
+      12,
+      16,
+      64,
+      128
+     ],
+     "actual": 17749,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      12,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 17206,
+     "exact": [
+      1,
+      2,
+      12,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 17206,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 16680,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 16680,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T17_02",
+   "group": "test",
+   "known": 194,
+   "ambiguous": 61,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 20342,
+     "exact": [
+      255
+     ],
+     "actual": 20342,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 18785,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 18785,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      3,
+      116,
+      136
+     ],
+     "ideal_bytes": 17958,
+     "exact": [
+      3,
+      116,
+      136
+     ],
+     "actual": 17958,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "ideal_bytes": 17331,
+     "exact": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "actual": 17331,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 16972,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 16972,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 16743,
+     "exact": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "actual": 16743,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 16558,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      48,
+      64,
+      128
+     ],
+     "actual": 16558,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 16381,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 16381,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "T19_02",
+   "group": "test",
+   "known": 186,
+   "ambiguous": 69,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 14288,
+     "exact": [
+      255
+     ],
+     "actual": 14288,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      63,
+      192
+     ],
+     "ideal_bytes": 14253,
+     "exact": [
+      63,
+      192
+     ],
+     "actual": 14253,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14243,
+     "exact": [
+      17,
+      110,
+      128
+     ],
+     "actual": 14243,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14243,
+     "exact": [
+      17,
+      110,
+      128
+     ],
+     "actual": 14243,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14243,
+     "exact": [
+      17,
+      110,
+      128
+     ],
+     "actual": 14243,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14243,
+     "exact": [
+      17,
+      110,
+      128
+     ],
+     "actual": 14243,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14243,
+     "exact": [
+      17,
+      110,
+      128
+     ],
+     "actual": 14243,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14243,
+     "exact": [
+      17,
+      110,
+      128
+     ],
+     "actual": 14243,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    }
+   ]
+  },
+  {
+   "id": "T20_02",
+   "group": "test",
+   "known": 186,
+   "ambiguous": 69,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 17757,
+     "exact": [
+      255
+     ],
+     "actual": 17757,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      129,
+      126
+     ],
+     "ideal_bytes": 17749,
+     "exact": [
+      129,
+      126
+     ],
+     "actual": 17749,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 17748,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 17748,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 17748,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 17748,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 17748,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 17748,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 17748,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 17748,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 17748,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 17748,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 17748,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 17748,
+     "lost": 0,
+     "midpoint_lost": 1,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "C01_02",
+   "group": "control",
+   "known": 185,
+   "ambiguous": 70,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 16252,
+     "exact": [
+      255
+     ],
+     "actual": 16252,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "C02_02",
+   "group": "control",
+   "known": 189,
+   "ambiguous": 66,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15442,
+     "exact": [
+      255
+     ],
+     "actual": 15442,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "X02_02",
+   "group": "transfer",
+   "known": 196,
+   "ambiguous": 59,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 14961,
+     "exact": [
+      255
+     ],
+     "actual": 14961,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 13403,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 13403,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 12497,
+     "exact": [
+      17,
+      46,
+      192
+     ],
+     "actual": 12497,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "ideal_bytes": 11775,
+     "exact": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "actual": 11775,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 11290,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 11290,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 10987,
+     "exact": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "actual": 10987,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 10746,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      48,
+      64,
+      128
+     ],
+     "actual": 10746,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 10506,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 10506,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "X03_02",
+   "group": "transfer",
+   "known": 198,
+   "ambiguous": 57,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 36883,
+     "exact": [
+      255
+     ],
+     "actual": 36883,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 34017,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 34017,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 32964,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 32964,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "ideal_bytes": 32390,
+     "exact": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "actual": 32390,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      14,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 32215,
+     "exact": [
+      1,
+      14,
+      48,
+      64,
+      128
+     ],
+     "actual": 32215,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 32047,
+     "exact": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "actual": 32047,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      36,
+      8,
+      16,
+      64,
+      128
+     ],
+     "ideal_bytes": 31930,
+     "exact": [
+      1,
+      2,
+      36,
+      8,
+      16,
+      64,
+      128
+     ],
+     "actual": 31930,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 31854,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 31854,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "X04_02",
+   "group": "transfer",
+   "known": 192,
+   "ambiguous": 63,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 75869,
+     "exact": [
+      255
+     ],
+     "actual": 75869,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 53596,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 53596,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      7,
+      136,
+      112
+     ],
+     "ideal_bytes": 40812,
+     "exact": [
+      21,
+      42,
+      192
+     ],
+     "actual": 40812,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": true
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      5,
+      10,
+      80,
+      160
+     ],
+     "ideal_bytes": 31545,
+     "exact": [
+      5,
+      10,
+      80,
+      160
+     ],
+     "actual": 31545,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "ideal_bytes": 24376,
+     "exact": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "actual": 24376,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 19234,
+     "exact": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "actual": 19234,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      36,
+      8,
+      16,
+      64,
+      128
+     ],
+     "ideal_bytes": 14621,
+     "exact": [
+      1,
+      2,
+      36,
+      8,
+      16,
+      64,
+      128
+     ],
+     "actual": 14621,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 11102,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 11102,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "X05_02",
+   "group": "transfer",
+   "known": 203,
+   "ambiguous": 52,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 13939,
+     "exact": [
+      255
+     ],
+     "actual": 13939,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      55,
+      200
+     ],
+     "ideal_bytes": 13222,
+     "exact": [
+      55,
+      200
+     ],
+     "actual": 13222,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 12752,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 12752,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "ideal_bytes": 12528,
+     "exact": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "actual": 12528,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 12385,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 12385,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      34,
+      68,
+      8,
+      16,
+      128
+     ],
+     "ideal_bytes": 12283,
+     "exact": [
+      1,
+      34,
+      68,
+      8,
+      16,
+      128
+     ],
+     "actual": 12283,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "ideal_bytes": 12207,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "actual": 12207,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 12136,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 12136,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "X06_02",
+   "group": "transfer",
+   "known": 193,
+   "ambiguous": 62,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 130018,
+     "exact": [
+      255
+     ],
+     "actual": 130018,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 125938,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 125938,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      3,
+      116,
+      136
+     ],
+     "ideal_bytes": 123470,
+     "exact": [
+      3,
+      116,
+      136
+     ],
+     "actual": 123470,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "ideal_bytes": 121378,
+     "exact": [
+      1,
+      14,
+      112,
+      128
+     ],
+     "actual": 121378,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "ideal_bytes": 119960,
+     "exact": [
+      1,
+      10,
+      68,
+      48,
+      128
+     ],
+     "actual": 119960,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "ideal_bytes": 119038,
+     "exact": [
+      1,
+      2,
+      12,
+      48,
+      64,
+      128
+     ],
+     "actual": 119038,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      12,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 118239,
+     "exact": [
+      1,
+      2,
+      12,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 118239,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 117450,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 117450,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "X07_02",
+   "group": "transfer",
+   "known": 193,
+   "ambiguous": 62,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 21550,
+     "exact": [
+      255
+     ],
+     "actual": 21550,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      51,
+      204
+     ],
+     "ideal_bytes": 17258,
+     "exact": [
+      51,
+      204
+     ],
+     "actual": 17258,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      17,
+      46,
+      192
+     ],
+     "ideal_bytes": 14989,
+     "exact": [
+      17,
+      46,
+      192
+     ],
+     "actual": 14989,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "ideal_bytes": 13294,
+     "exact": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "actual": 13294,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "ideal_bytes": 12285,
+     "exact": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "actual": 12285,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      34,
+      12,
+      16,
+      64,
+      128
+     ],
+     "ideal_bytes": 11668,
+     "exact": [
+      1,
+      34,
+      12,
+      16,
+      64,
+      128
+     ],
+     "actual": 11668,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      34,
+      4,
+      8,
+      16,
+      64,
+      128
+     ],
+     "ideal_bytes": 11166,
+     "exact": [
+      1,
+      34,
+      4,
+      8,
+      16,
+      64,
+      128
+     ],
+     "actual": 11166,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 10687,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 10687,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  },
+  {
+   "id": "X08_02",
+   "group": "transfer",
+   "known": 202,
+   "ambiguous": 53,
+   "caps": [
+    {
+     "cap": 1,
+     "ideal": [
+      255
+     ],
+     "ideal_bytes": 15810,
+     "exact": [
+      255
+     ],
+     "actual": 15810,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 2,
+     "ideal": [
+      23,
+      232
+     ],
+     "ideal_bytes": 13230,
+     "exact": [
+      23,
+      232
+     ],
+     "actual": 13230,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 3,
+     "ideal": [
+      1,
+      126,
+      128
+     ],
+     "ideal_bytes": 11963,
+     "exact": [
+      1,
+      126,
+      128
+     ],
+     "actual": 11963,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 4,
+     "ideal": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "ideal_bytes": 11281,
+     "exact": [
+      1,
+      42,
+      84,
+      128
+     ],
+     "actual": 11281,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 5,
+     "ideal": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "ideal_bytes": 10946,
+     "exact": [
+      1,
+      34,
+      12,
+      80,
+      128
+     ],
+     "actual": 10946,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 6,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      48,
+      128
+     ],
+     "ideal_bytes": 10702,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      48,
+      128
+     ],
+     "actual": 10702,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 7,
+     "ideal": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "ideal_bytes": 10492,
+     "exact": [
+      1,
+      2,
+      68,
+      8,
+      16,
+      32,
+      128
+     ],
+     "actual": 10492,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    },
+    {
+     "cap": 8,
+     "ideal": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "ideal_bytes": 10301,
+     "exact": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+     ],
+     "actual": 10301,
+     "lost": 0,
+     "midpoint_lost": 0,
+     "different": false
+    }
+   ]
+  }
+ ]
+}

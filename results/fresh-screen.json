@@ -1,0 +1,50 @@
+[
+  {
+    "id": "F01",
+    "exclude": false,
+    "sha": "19c952b5093dfd4ef25356538f4571ae174ed46e5482b65df97babed9d53635c",
+    "tail": 0
+  },
+  {
+    "id": "F02",
+    "exclude": false,
+    "sha": "86cd5e25979a9146c998a2fffe6e43ac7306a5af145213a16bb55642eb1a75d1",
+    "tail": 0
+  },
+  {
+    "id": "F03",
+    "exclude": false,
+    "sha": "47717bf9c586d99aca8775edbb6d5b201ca42d48a630081d695744efcc54e79c",
+    "tail": 0
+  },
+  {
+    "id": "F04",
+    "exclude": true,
+    "sha": "97b550f25403210aa88ef8b6d7d3e84347c60b92f9d2b511e0489f5cb926fa5e",
+    "tail": 2720351
+  },
+  {
+    "id": "F05",
+    "exclude": true,
+    "sha": "12d993a4e0279cfdb56e23c77acadb7945f9e7de81950972597d79a1bf03366b",
+    "tail": 2764522
+  },
+  {
+    "id": "F06",
+    "exclude": false,
+    "sha": "b06fab5531e203092b6eab1762257201ced456b8a2109d0a6f15772872349a21",
+    "tail": 18962
+  },
+  {
+    "id": "F07",
+    "exclude": false,
+    "sha": "5404d6db5e8049b1b1feb9df0e6b80f445697e79bfc570798efbf5a6430a3e5c",
+    "tail": 57697
+  },
+  {
+    "id": "F08",
+    "exclude": false,
+    "sha": "5f08bac2d7b02af252373b4fb6beda0862fa6c88a8c64e420097c01a3935f1ce",
+    "tail": 0
+  }
+]

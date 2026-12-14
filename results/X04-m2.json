@@ -1,0 +1,36 @@
+{
+  "id": "X04",
+  "split": "transfer",
+  "mode": 2,
+  "model": "229d751e5e4ecd20cf21602c1071be0c494e456d0a7f14d3a8113715e918c7d3",
+  "sha": "5ee1f121fc9b894ade9e607c5e860180ecb5e2c529e5cd086bf49fe475ce4c7a",
+  "oldSHA": "fe4cfff34c2079c274451cc9343bed8c352dfad0ce1982bb6c48eb4a833eeb1b",
+  "original": 14489133,
+  "independent": 10053468,
+  "prior": 8896308,
+  "now": 8867998,
+  "gain": 28310,
+  "enc": 15894,
+  "dec": 10116,
+  "verified": true,
+  "info": [
+    {
+      "name": "X04_02.jpg",
+      "sha": "7354adab4e609d20e49647a62073f42cc3dd1f7bd1aced460882484ad44207e7",
+      "ref": 65535,
+      "map": 0,
+      "was": 4986295,
+      "now": 4960200,
+      "gain": 26095
+    },
+    {
+      "name": "X04_01.jpg",
+      "sha": "e7917928df7130a725d3a810802ee70108167c7a9b39f28c78e623869d6d9266",
+      "ref": 0,
+      "map": 13011,
+      "was": 3896850,
+      "now": 3894635,
+      "gain": 2215
+    }
+  ]
+}

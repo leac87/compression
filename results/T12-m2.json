@@ -1,0 +1,54 @@
+{
+  "id": "T12",
+  "split": "test",
+  "mode": 2,
+  "model": "229d751e5e4ecd20cf21602c1071be0c494e456d0a7f14d3a8113715e918c7d3",
+  "sha": "5db07240076eefbf6e6f808227ea020fea73db91f6cd9e5dc2919f91e48cecd1",
+  "oldSHA": "169e8552ed65d7bbf456cc67d6189e6ad1eb884e4900749ed98aefdd8cb99a08",
+  "original": 17475091,
+  "independent": 13582458,
+  "prior": 13343279,
+  "now": 13282874,
+  "gain": 60405,
+  "enc": 25153,
+  "dec": 13761,
+  "verified": true,
+  "info": [
+    {
+      "name": "T12_01.jpg",
+      "sha": "ffea7c2f9ad892b2f8c1d4b8bc330f4e066579644d786c75f5097e5601b4c89e",
+      "ref": 65535,
+      "map": 0,
+      "was": 3141039,
+      "now": 3127257,
+      "gain": 13782
+    },
+    {
+      "name": "T12_03.jpg",
+      "sha": "24db27854845a18141478f0ff24bcf4acc16c96c1e89b1c7348795a0ffbc1bf1",
+      "ref": 65535,
+      "map": 0,
+      "was": 3407289,
+      "now": 3389690,
+      "gain": 17599
+    },
+    {
+      "name": "T12_02.jpg",
+      "sha": "0ed065f7e380ede440079a182a304e32dbe8909efe47037b306ae50fadc675dd",
+      "ref": 1,
+      "map": 5026,
+      "was": 3455516,
+      "now": 3440742,
+      "gain": 14774
+    },
+    {
+      "name": "T12_04.jpg",
+      "sha": "2eb9a8a7e03089946bebc2d54625c3401d9edf4b42e37074ab6c858a869b2ec7",
+      "ref": 1,
+      "map": 5741,
+      "was": 3328408,
+      "now": 3314158,
+      "gain": 14250
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Changes to the Lepton Rust port
+
+The vendored Rust library derives from [Microsoft's 0.5.9 source at ce958404](https://github.com/microsoft/lepton_jpeg_rust/tree/ce9584042c4c23abd40e71af21f74992458b29d2) under Apache 2.0. Its [license](third_party/lepton/LICENSE.txt) and [notices](third_party/lepton/NOTICE.txt) accompany it. Library and package metadata are retained. Upstream tests requiring separate photograph assets, other projects and executables are outside the distribution.
+
+The local additions are the album test client, a collection module, its mix module, displacement and mesh code. Changes in enabled_features.rs and lib.rs expose collection features. The Lepton encoder, decoder and VPX boolean reader and writer contain hooks for the earlier optional context experiments. These predate the new sign coder. RPJA uses the field and project subcommands of the client. The PJA-based codec produces the entropy payloads.
+
+The encoder transmits any necessary quantizer differences and an MS2 displacement mesh. The projector decodes an earlier JPEG, interpolates the displacement at the component sample centers, resamples by integer cubic interpolation with replicated boundaries, transforms each block and emits signed values scaled by eight relative to the target quantization step. The temporary projected coefficients are regenerated at decode time. Only the side packet and the reference index are stored.

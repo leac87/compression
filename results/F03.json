@@ -1,0 +1,80 @@
+{
+  "id": "F03",
+  "camera": "SM-G991B",
+  "verified": true,
+  "sha": "47717bf9c586d99aca8775edbb6d5b201ca42d48a630081d695744efcc54e79c",
+  "size": 2988732,
+  "pja": 2230208,
+  "results": [
+    {
+      "mode": 0,
+      "enc": 1732,
+      "dec": 1079,
+      "payload": 2230208,
+      "size": 2230303,
+      "sha": "15fb7d87159973102a3fa371848a06974d01f546d373f0c258fba947dfd05c1f",
+      "model": "d857aac6d56604dc85e1d515ece5614e705915b2ea3cb45b068d9c8c6cf5da6e",
+      "gain": 0
+    },
+    {
+      "mode": 1,
+      "enc": 1906,
+      "dec": 1156,
+      "payload": 2225467,
+      "size": 2225562,
+      "sha": "58dd24528d2acdebc342909b7e294ef80aa7079f9a385753bb8b58a402fd24ef",
+      "model": "5b801a212cc43774883883f35597c0fedb36834ac8f6b2ee6c8dbbc48d56e762",
+      "gain": 4741
+    },
+    {
+      "mode": 3,
+      "enc": 2944,
+      "dec": 1472,
+      "payload": 2222371,
+      "size": 2222466,
+      "sha": "1ceafe69387345a423e1f21724a2b344e0050600f6064ff738f7f0ee422bdb64",
+      "model": "b21313947dd26aa7d682ade4eb02909c2ef5f1353c387edd550fb3aedc008be0",
+      "gain": 7837
+    },
+    {
+      "mode": 5,
+      "enc": 4482,
+      "dec": 2371,
+      "payload": 2220237,
+      "size": 2220332,
+      "sha": "6777314dd10c6d65e86f6a3c98eec95893b24a159951c418a4d1e6a2a2a96551",
+      "model": "b0cfce0bb7091b33ea818ebb44b0038296f10ede17d682b2ead868b2a4f3a782",
+      "gain": 9971
+    },
+    {
+      "mode": 6,
+      "enc": 3541,
+      "dec": 1758,
+      "payload": 2221541,
+      "size": 2221636,
+      "sha": "ff00294f255b20404bc123b5f4c468de5fa5bff2a824018209e82f225d6f1644",
+      "model": "de7eb00575243146f197fd6fc723a16b05babad49a227a20ee5fa2ce25ca34a0",
+      "gain": 8667
+    },
+    {
+      "mode": 2,
+      "enc": 2317,
+      "dec": 1200,
+      "payload": 2223832,
+      "size": 2223927,
+      "sha": "0995ae2f5f13b3563164ac8e1d401a754d878cc8ed2f9ccb494f352f609805f8",
+      "model": "229d751e5e4ecd20cf21602c1071be0c494e456d0a7f14d3a8113715e918c7d3",
+      "gain": 6376
+    },
+    {
+      "mode": 8,
+      "enc": 2103,
+      "dec": 1152,
+      "payload": 2225405,
+      "size": 2225500,
+      "sha": "ecd999b1ba93aa19ef4a0bbecc5dc262698b6b77e9ae77197b5a8e4b2c41203a",
+      "model": "b37d2625ac53212fcb2e3e8b694899ac044e5e4a54ac1440675dae82dafbb80b",
+      "gain": 4803
+    }
+  ]
+}

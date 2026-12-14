@@ -1,0 +1,80 @@
+{
+  "id": "F07",
+  "camera": "Galaxy S24",
+  "verified": true,
+  "sha": "5404d6db5e8049b1b1feb9df0e6b80f445697e79bfc570798efbf5a6430a3e5c",
+  "size": 4218337,
+  "pja": 3317495,
+  "results": [
+    {
+      "mode": 0,
+      "enc": 2191,
+      "dec": 1208,
+      "payload": 3317495,
+      "size": 3317590,
+      "sha": "88eaf94359f8173338fee920cd04b731800108bb9533f3a05640502fd4a66f69",
+      "model": "d857aac6d56604dc85e1d515ece5614e705915b2ea3cb45b068d9c8c6cf5da6e",
+      "gain": 0
+    },
+    {
+      "mode": 1,
+      "enc": 2626,
+      "dec": 1384,
+      "payload": 3307016,
+      "size": 3307111,
+      "sha": "e059d41b4f16cb27b9a354417e6f44754e8d3a33c18af4d699f8a00b6aa9e122",
+      "model": "5b801a212cc43774883883f35597c0fedb36834ac8f6b2ee6c8dbbc48d56e762",
+      "gain": 10479
+    },
+    {
+      "mode": 3,
+      "enc": 5027,
+      "dec": 2507,
+      "payload": 3301257,
+      "size": 3301352,
+      "sha": "2e342abeaa158682e0ff0259550f626b43451f5fcbca330d06acc0de06b106ce",
+      "model": "b21313947dd26aa7d682ade4eb02909c2ef5f1353c387edd550fb3aedc008be0",
+      "gain": 16238
+    },
+    {
+      "mode": 5,
+      "enc": 7296,
+      "dec": 3736,
+      "payload": 3299908,
+      "size": 3300003,
+      "sha": "e73b0e0cd11b2e59b5c8531f46f2049c27447dfdfcf78fdfe0ef2d353066eaea",
+      "model": "b0cfce0bb7091b33ea818ebb44b0038296f10ede17d682b2ead868b2a4f3a782",
+      "gain": 17587
+    },
+    {
+      "mode": 6,
+      "enc": 5719,
+      "dec": 2984,
+      "payload": 3303635,
+      "size": 3303730,
+      "sha": "cad843d0bf84c807e700ee5076c379b443a051c2a15f725c99e7e6f56ce25c74",
+      "model": "de7eb00575243146f197fd6fc723a16b05babad49a227a20ee5fa2ce25ca34a0",
+      "gain": 13860
+    },
+    {
+      "mode": 2,
+      "enc": 3780,
+      "dec": 1971,
+      "payload": 3303842,
+      "size": 3303937,
+      "sha": "eac3e5812c694ffc68f3a283e724a0563a4e49564af229d2bb8669278534807d",
+      "model": "229d751e5e4ecd20cf21602c1071be0c494e456d0a7f14d3a8113715e918c7d3",
+      "gain": 13653
+    },
+    {
+      "mode": 8,
+      "enc": 3761,
+      "dec": 1958,
+      "payload": 3306505,
+      "size": 3306600,
+      "sha": "7f0010ed52e5be749d9b234f22628cd47136b172d8e657246ccc4a2a0e9b9812",
+      "model": "b37d2625ac53212fcb2e3e8b694899ac044e5e4a54ac1440675dae82dafbb80b",
+      "gain": 10990
+    }
+  ]
+}

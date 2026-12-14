@@ -1,0 +1,1248 @@
+{
+  "summary": {
+    "all": {
+      "pairs": 21,
+      "exhaustiveStreams": 5355,
+      "totals": [
+        {
+          "cap": 1,
+          "bytes": 591402,
+          "visited": 21,
+          "streams": 21
+        },
+        {
+          "cap": 2,
+          "bytes": 534116,
+          "visited": 42,
+          "streams": 63
+        },
+        {
+          "cap": 3,
+          "bytes": 502344,
+          "visited": 64,
+          "streams": 123
+        },
+        {
+          "cap": 4,
+          "bytes": 479159,
+          "visited": 85,
+          "streams": 183
+        },
+        {
+          "cap": 5,
+          "bytes": 462287,
+          "visited": 100,
+          "streams": 230
+        },
+        {
+          "cap": 6,
+          "bytes": 450971,
+          "visited": 115,
+          "streams": 269
+        },
+        {
+          "cap": 7,
+          "bytes": 441188,
+          "visited": 130,
+          "streams": 300
+        },
+        {
+          "cap": 8,
+          "bytes": 432663,
+          "visited": 144,
+          "streams": 326
+        }
+      ]
+    },
+    "related": {
+      "pairs": 19,
+      "exhaustiveStreams": 4845,
+      "totals": [
+        {
+          "cap": 1,
+          "bytes": 559708,
+          "visited": 19,
+          "streams": 19
+        },
+        {
+          "cap": 2,
+          "bytes": 502422,
+          "visited": 40,
+          "streams": 61
+        },
+        {
+          "cap": 3,
+          "bytes": 470650,
+          "visited": 62,
+          "streams": 121
+        },
+        {
+          "cap": 4,
+          "bytes": 447465,
+          "visited": 83,
+          "streams": 181
+        },
+        {
+          "cap": 5,
+          "bytes": 430593,
+          "visited": 98,
+          "streams": 228
+        },
+        {
+          "cap": 6,
+          "bytes": 419277,
+          "visited": 113,
+          "streams": 267
+        },
+        {
+          "cap": 7,
+          "bytes": 409494,
+          "visited": 128,
+          "streams": 298
+        },
+        {
+          "cap": 8,
+          "bytes": 400969,
+          "visited": 142,
+          "streams": 324
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "id": "T01_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 20201,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15908,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 13541,
+          "index": 3113,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 11805,
+          "index": 3654,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 10430,
+          "index": 3855,
+          "streams": 13,
+          "tested": 5
+        },
+        {
+          "bytes": 9631,
+          "index": 4023,
+          "streams": 15,
+          "tested": 6
+        },
+        {
+          "bytes": 8941,
+          "index": 4025,
+          "streams": 19,
+          "tested": 8
+        },
+        {
+          "bytes": 8251,
+          "index": 4139,
+          "streams": 19,
+          "tested": 9
+        }
+      ]
+    },
+    {
+      "id": "T04_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 28822,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 28591,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 28452,
+          "index": 3466,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 28354,
+          "index": 3646,
+          "streams": 8,
+          "tested": 4
+        },
+        {
+          "bytes": 28309,
+          "index": 3855,
+          "streams": 11,
+          "tested": 5
+        },
+        {
+          "bytes": 28270,
+          "index": 3703,
+          "streams": 15,
+          "tested": 7
+        },
+        {
+          "bytes": 28240,
+          "index": 4025,
+          "streams": 16,
+          "tested": 8
+        },
+        {
+          "bytes": 28213,
+          "index": 4139,
+          "streams": 18,
+          "tested": 9
+        }
+      ]
+    },
+    {
+      "id": "T05_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 14890,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 14881,
+          "index": 877,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 14875,
+          "index": 3466,
+          "streams": 5,
+          "tested": 3
+        },
+        {
+          "bytes": 14875,
+          "index": 3466,
+          "streams": 9,
+          "tested": 5
+        },
+        {
+          "bytes": 14875,
+          "index": 3466,
+          "streams": 9,
+          "tested": 5
+        },
+        {
+          "bytes": 14875,
+          "index": 3466,
+          "streams": 9,
+          "tested": 5
+        },
+        {
+          "bytes": 14875,
+          "index": 3466,
+          "streams": 9,
+          "tested": 5
+        },
+        {
+          "bytes": 14875,
+          "index": 3466,
+          "streams": 9,
+          "tested": 5
+        }
+      ]
+    },
+    {
+      "id": "T07_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 7969,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 7771,
+          "index": 2176,
+          "streams": 7,
+          "tested": 4
+        },
+        {
+          "bytes": 7741,
+          "index": 3617,
+          "streams": 11,
+          "tested": 6
+        },
+        {
+          "bytes": 7741,
+          "index": 3617,
+          "streams": 19,
+          "tested": 11
+        },
+        {
+          "bytes": 7741,
+          "index": 3617,
+          "streams": 19,
+          "tested": 11
+        },
+        {
+          "bytes": 7741,
+          "index": 3617,
+          "streams": 19,
+          "tested": 11
+        },
+        {
+          "bytes": 7741,
+          "index": 3617,
+          "streams": 19,
+          "tested": 11
+        },
+        {
+          "bytes": 7741,
+          "index": 3617,
+          "streams": 19,
+          "tested": 11
+        }
+      ]
+    },
+    {
+      "id": "T08_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 18950,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16114,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 14478,
+          "index": 2369,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 13273,
+          "index": 3823,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 12419,
+          "index": 3855,
+          "streams": 13,
+          "tested": 5
+        },
+        {
+          "bytes": 11840,
+          "index": 4082,
+          "streams": 16,
+          "tested": 6
+        },
+        {
+          "bytes": 11397,
+          "index": 4087,
+          "streams": 18,
+          "tested": 7
+        },
+        {
+          "bytes": 10972,
+          "index": 4139,
+          "streams": 20,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "T09_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 23860,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 21744,
+          "index": 1060,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 20396,
+          "index": 2815,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 19349,
+          "index": 2999,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 18448,
+          "index": 3855,
+          "streams": 14,
+          "tested": 5
+        },
+        {
+          "bytes": 17866,
+          "index": 3703,
+          "streams": 17,
+          "tested": 6
+        },
+        {
+          "bytes": 17321,
+          "index": 4025,
+          "streams": 19,
+          "tested": 7
+        },
+        {
+          "bytes": 16791,
+          "index": 4139,
+          "streams": 21,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "T12_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 26953,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 26931,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 26931,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 26931,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 26931,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 26931,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 26931,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 26931,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        }
+      ]
+    },
+    {
+      "id": "T12_03",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 30799,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 26422,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 24051,
+          "index": 3124,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 22189,
+          "index": 2999,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 20626,
+          "index": 3855,
+          "streams": 14,
+          "tested": 5
+        },
+        {
+          "bytes": 19681,
+          "index": 4023,
+          "streams": 16,
+          "tested": 6
+        },
+        {
+          "bytes": 18892,
+          "index": 4025,
+          "streams": 18,
+          "tested": 7
+        },
+        {
+          "bytes": 18107,
+          "index": 4139,
+          "streams": 20,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "T12_04",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 25847,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 22609,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 20789,
+          "index": 3124,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 19435,
+          "index": 3824,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 18394,
+          "index": 3713,
+          "streams": 16,
+          "tested": 6
+        },
+        {
+          "bytes": 17749,
+          "index": 3715,
+          "streams": 18,
+          "tested": 7
+        },
+        {
+          "bytes": 17206,
+          "index": 4087,
+          "streams": 20,
+          "tested": 8
+        },
+        {
+          "bytes": 16680,
+          "index": 4139,
+          "streams": 22,
+          "tested": 9
+        }
+      ]
+    },
+    {
+      "id": "T17_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 20342,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 18785,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 17958,
+          "index": 3113,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 17331,
+          "index": 3823,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 16972,
+          "index": 3855,
+          "streams": 13,
+          "tested": 5
+        },
+        {
+          "bytes": 16743,
+          "index": 4082,
+          "streams": 16,
+          "tested": 6
+        },
+        {
+          "bytes": 16558,
+          "index": 4134,
+          "streams": 18,
+          "tested": 7
+        },
+        {
+          "bytes": 16381,
+          "index": 4139,
+          "streams": 20,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "T19_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 14288,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 14253,
+          "index": 1551,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 14243,
+          "index": 2332,
+          "streams": 7,
+          "tested": 4
+        },
+        {
+          "bytes": 14243,
+          "index": 2332,
+          "streams": 7,
+          "tested": 4
+        },
+        {
+          "bytes": 14243,
+          "index": 2332,
+          "streams": 7,
+          "tested": 4
+        },
+        {
+          "bytes": 14243,
+          "index": 2332,
+          "streams": 7,
+          "tested": 4
+        },
+        {
+          "bytes": 14243,
+          "index": 2332,
+          "streams": 7,
+          "tested": 4
+        },
+        {
+          "bytes": 14243,
+          "index": 2332,
+          "streams": 7,
+          "tested": 4
+        }
+      ]
+    },
+    {
+      "id": "T20_02",
+      "split": "test",
+      "records": [
+        {
+          "bytes": 17757,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 17749,
+          "index": 674,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 17748,
+          "index": 3466,
+          "streams": 5,
+          "tested": 3
+        },
+        {
+          "bytes": 17748,
+          "index": 3466,
+          "streams": 5,
+          "tested": 3
+        },
+        {
+          "bytes": 17748,
+          "index": 3466,
+          "streams": 5,
+          "tested": 3
+        },
+        {
+          "bytes": 17748,
+          "index": 3466,
+          "streams": 5,
+          "tested": 3
+        },
+        {
+          "bytes": 17748,
+          "index": 3466,
+          "streams": 5,
+          "tested": 3
+        },
+        {
+          "bytes": 17748,
+          "index": 3466,
+          "streams": 5,
+          "tested": 3
+        }
+      ]
+    },
+    {
+      "id": "C01_02",
+      "split": "control",
+      "records": [
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 16252,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        }
+      ]
+    },
+    {
+      "id": "C02_02",
+      "split": "control",
+      "records": [
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 15442,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        }
+      ]
+    },
+    {
+      "id": "X02_02",
+      "split": "transfer",
+      "records": [
+        {
+          "bytes": 14961,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 13403,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 12497,
+          "index": 2369,
+          "streams": 9,
+          "tested": 4
+        },
+        {
+          "bytes": 11775,
+          "index": 3823,
+          "streams": 13,
+          "tested": 5
+        },
+        {
+          "bytes": 11290,
+          "index": 3855,
+          "streams": 16,
+          "tested": 6
+        },
+        {
+          "bytes": 10987,
+          "index": 4082,
+          "streams": 19,
+          "tested": 7
+        },
+        {
+          "bytes": 10746,
+          "index": 4134,
+          "streams": 21,
+          "tested": 8
+        },
+        {
+          "bytes": 10506,
+          "index": 4139,
+          "streams": 23,
+          "tested": 9
+        }
+      ]
+    },
+    {
+      "id": "X03_02",
+      "split": "transfer",
+      "records": [
+        {
+          "bytes": 36883,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 34017,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 32964,
+          "index": 3466,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 32390,
+          "index": 3823,
+          "streams": 8,
+          "tested": 4
+        },
+        {
+          "bytes": 32215,
+          "index": 3827,
+          "streams": 10,
+          "tested": 5
+        },
+        {
+          "bytes": 32047,
+          "index": 4082,
+          "streams": 12,
+          "tested": 6
+        },
+        {
+          "bytes": 31930,
+          "index": 4052,
+          "streams": 15,
+          "tested": 7
+        },
+        {
+          "bytes": 31854,
+          "index": 4139,
+          "streams": 17,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "X04_02",
+      "split": "transfer",
+      "records": [
+        {
+          "bytes": 75869,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 53596,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 40812,
+          "index": 2201,
+          "streams": 9,
+          "tested": 4
+        },
+        {
+          "bytes": 31545,
+          "index": 2999,
+          "streams": 13,
+          "tested": 5
+        },
+        {
+          "bytes": 24376,
+          "index": 3713,
+          "streams": 17,
+          "tested": 6
+        },
+        {
+          "bytes": 19234,
+          "index": 4082,
+          "streams": 20,
+          "tested": 7
+        },
+        {
+          "bytes": 14621,
+          "index": 4052,
+          "streams": 23,
+          "tested": 8
+        },
+        {
+          "bytes": 11102,
+          "index": 4139,
+          "streams": 25,
+          "tested": 9
+        }
+      ]
+    },
+    {
+      "id": "X05_02",
+      "split": "transfer",
+      "records": [
+        {
+          "bytes": 13939,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 13222,
+          "index": 1578,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 12752,
+          "index": 3466,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 12528,
+          "index": 3654,
+          "streams": 8,
+          "tested": 4
+        },
+        {
+          "bytes": 12385,
+          "index": 3855,
+          "streams": 11,
+          "tested": 5
+        },
+        {
+          "bytes": 12283,
+          "index": 3703,
+          "streams": 14,
+          "tested": 6
+        },
+        {
+          "bytes": 12207,
+          "index": 4025,
+          "streams": 16,
+          "tested": 7
+        },
+        {
+          "bytes": 12136,
+          "index": 4139,
+          "streams": 18,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "X06_02",
+      "split": "transfer",
+      "records": [
+        {
+          "bytes": 130018,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 125938,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 123470,
+          "index": 3113,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 121378,
+          "index": 3823,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 119960,
+          "index": 3855,
+          "streams": 13,
+          "tested": 5
+        },
+        {
+          "bytes": 119038,
+          "index": 4082,
+          "streams": 16,
+          "tested": 6
+        },
+        {
+          "bytes": 118239,
+          "index": 4087,
+          "streams": 18,
+          "tested": 7
+        },
+        {
+          "bytes": 117450,
+          "index": 4139,
+          "streams": 20,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "X07_02",
+      "split": "transfer",
+      "records": [
+        {
+          "bytes": 21550,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 17258,
+          "index": 1598,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 14989,
+          "index": 2369,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 13294,
+          "index": 3654,
+          "streams": 10,
+          "tested": 4
+        },
+        {
+          "bytes": 12285,
+          "index": 3713,
+          "streams": 13,
+          "tested": 5
+        },
+        {
+          "bytes": 11668,
+          "index": 3715,
+          "streams": 15,
+          "tested": 6
+        },
+        {
+          "bytes": 11166,
+          "index": 3730,
+          "streams": 17,
+          "tested": 7
+        },
+        {
+          "bytes": 10687,
+          "index": 4139,
+          "streams": 19,
+          "tested": 8
+        }
+      ]
+    },
+    {
+      "id": "X08_02",
+      "split": "transfer",
+      "records": [
+        {
+          "bytes": 15810,
+          "index": 0,
+          "streams": 1,
+          "tested": 1
+        },
+        {
+          "bytes": 13230,
+          "index": 2161,
+          "streams": 3,
+          "tested": 2
+        },
+        {
+          "bytes": 11963,
+          "index": 3466,
+          "streams": 6,
+          "tested": 3
+        },
+        {
+          "bytes": 11281,
+          "index": 3654,
+          "streams": 8,
+          "tested": 4
+        },
+        {
+          "bytes": 10946,
+          "index": 3713,
+          "streams": 11,
+          "tested": 5
+        },
+        {
+          "bytes": 10702,
+          "index": 4023,
+          "streams": 15,
+          "tested": 6
+        },
+        {
+          "bytes": 10492,
+          "index": 4025,
+          "streams": 17,
+          "tested": 7
+        },
+        {
+          "bytes": 10301,
+          "index": 4139,
+          "streams": 19,
+          "tested": 8
+        }
+      ]
+    }
+  ]
+}

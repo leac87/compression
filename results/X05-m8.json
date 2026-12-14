@@ -1,0 +1,36 @@
+{
+  "id": "X05",
+  "split": "transfer",
+  "mode": 8,
+  "model": "b37d2625ac53212fcb2e3e8b694899ac044e5e4a54ac1440675dae82dafbb80b",
+  "sha": "253fd5a9377795463ae21eaafcd11c18e8ffa06b513474b412eac76d509780e6",
+  "oldSHA": "94af91daf486ebcb9470a35cd75dcc1cde220124d9c065d25d24bdf170692581",
+  "original": 8658936,
+  "independent": 6735293,
+  "prior": 6704790,
+  "now": 6687825,
+  "gain": 16965,
+  "enc": 11659,
+  "dec": 6501,
+  "verified": true,
+  "info": [
+    {
+      "name": "X05_01.jpg",
+      "sha": "d6836eda80391099bbd883f2913b1c2b35360f8335962529d010b20d0524a3c4",
+      "ref": 65535,
+      "map": 0,
+      "was": 3079028,
+      "now": 3072811,
+      "gain": 6217
+    },
+    {
+      "name": "X05_02.jpg",
+      "sha": "8e219917badb841794aed7a63ba1a2f4875a1922291798e23c97a889597e7328",
+      "ref": 0,
+      "map": 7180,
+      "was": 3618430,
+      "now": 3607682,
+      "gain": 10748
+    }
+  ]
+}

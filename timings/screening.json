@@ -1,0 +1,191 @@
+{
+  "note": "Development-only chronology. Each row gives just the first independent member per group without archive framing. A null complete total indicates encode-only screening. Release mode 9 uses the mode 19 design. These numbers do not measure generalization.",
+  "groups": [
+    "T01",
+    "T04",
+    "T07",
+    "T09"
+  ],
+  "rows": [
+    {
+      "developmentID": 5,
+      "title": "Existing reference engine",
+      "rootBytes": 11420545,
+      "gainAgainst5": 0,
+      "allGroupsReplayed": true,
+      "completeArchiveBytes": 22328165,
+      "build": "b0cfce0bb7091b33ea818ebb44b0038296f10ede17d682b2ead868b2a4f3a782",
+      "firstMemberBytes": [
+        2283264,
+        4029568,
+        1492558,
+        3615155
+      ]
+    },
+    {
+      "developmentID": 10,
+      "title": "One-dimensional seam responses",
+      "rootBytes": 11340256,
+      "gainAgainst5": 80289,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "2b5b626b96c8055ba276900d3552962681168e0904b719cba67cecc93652517e",
+      "firstMemberBytes": [
+        2267209,
+        4000144,
+        1485671,
+        3587232
+      ]
+    },
+    {
+      "developmentID": 11,
+      "title": "Axis sign correction",
+      "rootBytes": 11319260,
+      "gainAgainst5": 101285,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "e89ffe799def99e64754593fe3d5b7892244e2862b3f7491e4a7bdb2463e9ed9",
+      "firstMemberBytes": [
+        2261065,
+        3994175,
+        1482833,
+        3581187
+      ]
+    },
+    {
+      "developmentID": 12,
+      "title": "Mixed responses and reciprocal learning table",
+      "rootBytes": 11314991,
+      "gainAgainst5": 105554,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "b61bff470456ea92f3220362363968b4879e90c1c3d717da3ea18426e2e1640d",
+      "firstMemberBytes": [
+        2259735,
+        3992951,
+        1482485,
+        3579820
+      ]
+    },
+    {
+      "developmentID": 13,
+      "title": "Nonlinear tangential synthesis",
+      "rootBytes": 11308761,
+      "gainAgainst5": 111784,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "27cc0ba40bc5e0dd71e79e7c183f8654e2087037f73c537fe156c325645f1b82",
+      "firstMemberBytes": [
+        2258260,
+        3990380,
+        1482450,
+        3577671
+      ]
+    },
+    {
+      "developmentID": 14,
+      "title": "Equivalent AVX2 spatial accumulation and cached sign pool",
+      "rootBytes": 11308761,
+      "gainAgainst5": 111784,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "1324c9300564558cc7e63f91dc503bca7058c3bd0d33a57a952d7cf802b01cbc",
+      "firstMemberBytes": [
+        2258260,
+        3990380,
+        1482450,
+        3577671
+      ]
+    },
+    {
+      "developmentID": 15,
+      "title": "Higher precision with slower updates",
+      "rootBytes": 11315198,
+      "gainAgainst5": 105347,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "88aafd472db48f2ce19d807267c592d93a2be9fc33e766097b6af6782a737700",
+      "firstMemberBytes": [
+        2260715,
+        3991458,
+        1483519,
+        3579506
+      ]
+    },
+    {
+      "developmentID": 16,
+      "title": "Faster high-precision updates",
+      "rootBytes": 11301694,
+      "gainAgainst5": 118851,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "d0a1410c92b3c74a0672cf3a59ccb6626cc171cdacb7fccd1ad5265385ce33dd",
+      "firstMemberBytes": [
+        2256934,
+        3987295,
+        1482079,
+        3575386
+      ]
+    },
+    {
+      "developmentID": 17,
+      "title": "Energy and axis conditioning",
+      "rootBytes": 11299122,
+      "gainAgainst5": 121423,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "603b54b706dcafda115fae2c310e23d34bc7b720218e79557c95d577a0d9abeb",
+      "firstMemberBytes": [
+        2256295,
+        3986373,
+        1481881,
+        3574573
+      ]
+    },
+    {
+      "developmentID": 18,
+      "title": "DC residual sign calibration",
+      "rootBytes": 11294340,
+      "gainAgainst5": 126205,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "b920983fd720ea8abf57179d5d2e8d09ad9a0ddfc8f36e41f15d6101eeaa2a55",
+      "firstMemberBytes": [
+        2255666,
+        3984717,
+        1480788,
+        3573169
+      ]
+    },
+    {
+      "developmentID": 19,
+      "title": "Information-weighted update and projected-reference correction, selected for release as 9",
+      "rootBytes": 11294080,
+      "gainAgainst5": 126465,
+      "allGroupsReplayed": true,
+      "completeArchiveBytes": 22101314,
+      "build": "a1d68a88730533a21dd804c6d3d4dc7032e49f8c5b0cfc3065d67a364479bd57",
+      "firstMemberBytes": [
+        2255548,
+        3984660,
+        1480759,
+        3573113
+      ]
+    },
+    {
+      "developmentID": 20,
+      "title": "Exploratory chroma interior extension, excluded",
+      "rootBytes": 11290383,
+      "gainAgainst5": 130162,
+      "allGroupsReplayed": false,
+      "completeArchiveBytes": null,
+      "build": "eb76d81d2f34bc346e050013eadac0a30b0c4442ba287125762bb02bc318c6ab",
+      "firstMemberBytes": [
+        2254726,
+        3983021,
+        1480737,
+        3571899
+      ]
+    }
+  ]
+}

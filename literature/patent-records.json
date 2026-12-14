@@ -1,0 +1,980 @@
+{
+  "retrievedUTC": "2026-12-14T00:09:46.984Z",
+  "records": [
+    {
+      "publication": "GB2602246A",
+      "url": "https://patents.google.com/patent/GB2602246A/en",
+      "http": 200,
+      "title": "Lossless JPEG recompression method",
+      "publicationDate": "2022-06-29",
+      "reportedPriorityDate": "2020-10-22",
+      "family": "73727085",
+      "inventors": [
+        "Erlend Jensen Rune",
+        "Berg Stene Sindre"
+      ],
+      "originalAssignee": [
+        "Memoscale AS"
+      ]
+    },
+    {
+      "publication": "EP4107955A1",
+      "url": "https://patents.google.com/patent/EP4107955A1/en",
+      "http": 200,
+      "title": "Improved entropy coding of sign map for transform coefficients",
+      "publicationDate": "2022-12-28",
+      "reportedPriorityDate": "2021-04-16",
+      "family": "83558170",
+      "inventors": [
+        "Madhu PERINGASSERY KRISHNAN",
+        "Xin Zhao",
+        "Shan Liu"
+      ],
+      "originalAssignee": [
+        "Tencent America LLC"
+      ]
+    },
+    {
+      "publication": "WO2019185980A1",
+      "url": "https://patents.google.com/patent/WO2019185980A1/en",
+      "http": 200,
+      "title": "Transform sign compression in video encoding and decoding",
+      "publicationDate": "2019-10-03",
+      "reportedPriorityDate": "2018-03-27",
+      "family": "68062295",
+      "inventors": [
+        "Jani Lainema"
+      ],
+      "originalAssignee": [
+        "Nokia Technologies Oy"
+      ]
+    },
+    {
+      "publication": "US11223849B2",
+      "url": "https://patents.google.com/patent/US11223849B2/en",
+      "http": 200,
+      "title": "Transform sign compression in video encoding and decoding",
+      "publicationDate": "2022-01-11",
+      "reportedPriorityDate": "2018-03-27",
+      "family": "68062295",
+      "inventors": [
+        "Jani Lainema"
+      ],
+      "originalAssignee": [
+        "Nokia Technologies Oy"
+      ]
+    },
+    {
+      "publication": "US20150341652A1",
+      "url": "https://patents.google.com/patent/US20150341652A1/en",
+      "http": 200,
+      "title": "Re-encoding image sets using frequency-domain differences",
+      "publicationDate": "2015-11-26",
+      "reportedPriorityDate": "2014-05-22",
+      "family": "54553234",
+      "inventors": [
+        "Xiaoyan Sun",
+        "Feng Wu",
+        "Hao Wu"
+      ],
+      "originalAssignee": [
+        "Microsoft Corp"
+      ]
+    },
+    {
+      "publication": "EP3146719A1",
+      "url": "https://patents.google.com/patent/EP3146719A1/en",
+      "http": 200,
+      "title": "Re-encoding image sets using frequency-domain differences",
+      "publicationDate": "2017-03-29",
+      "reportedPriorityDate": "2014-05-22",
+      "family": "54553234",
+      "inventors": [
+        "Xiaoyan Sun",
+        "Feng Wu",
+        "Hao Wu"
+      ],
+      "originalAssignee": [
+        "Microsoft Technology Licensing LLC"
+      ]
+    },
+    {
+      "publication": "CN121619432A",
+      "url": "https://patents.google.com/patent/CN121619432A/en",
+      "http": 200,
+      "title": "Image recompression method and device, electronic equipment and storage medium",
+      "publicationDate": "2026-03-06",
+      "reportedPriorityDate": "2025-11-22",
+      "family": "98918485",
+      "inventors": [
+        "胡文华",
+        "陈龙"
+      ],
+      "originalAssignee": [
+        "Wuhan University of Technology"
+      ]
+    },
+    {
+      "publication": "CN117857794A",
+      "url": "https://patents.google.com/patent/CN117857794A/en",
+      "http": 200,
+      "title": "JPEG lossless recompression method for similar images based on block search and variable bit residual",
+      "publicationDate": "2024-04-09",
+      "reportedPriorityDate": "2024-01-11",
+      "family": "90541558",
+      "inventors": [
+        "马展",
+        "沙宏伟",
+        "陆明"
+      ],
+      "originalAssignee": [
+        "Nanjing University"
+      ]
+    },
+    {
+      "publication": "US20200382797A1",
+      "url": "https://patents.google.com/patent/US20200382797A1/en",
+      "http": 200,
+      "title": "Lossless compression of digital images using prior image context",
+      "publicationDate": "2020-12-03",
+      "reportedPriorityDate": "2016-09-15",
+      "family": "59296462",
+      "inventors": [
+        "Daniel Horn",
+        "Ken Elkabany",
+        "Keith Winstein"
+      ],
+      "originalAssignee": [
+        "Dropbox Inc"
+      ]
+    },
+    {
+      "publication": "AU2021202035B2",
+      "url": "https://patents.google.com/patent/AU2021202035B2/en",
+      "http": 200,
+      "title": "Lossless compression and decompression of digital images using prior image context",
+      "publicationDate": "2022-06-02",
+      "reportedPriorityDate": "2016-09-15",
+      "family": "59296462",
+      "inventors": [
+        "Ken Elkabany",
+        "Daniel Horn",
+        "Keith Winstein"
+      ],
+      "originalAssignee": [
+        "Dropbox Inc"
+      ]
+    },
+    {
+      "publication": "US20260323019A1",
+      "url": "https://patents.google.com/patent/US20260323019A1/en",
+      "http": 200,
+      "title": "Boundary gradient minimization",
+      "publicationDate": "2026-10-15",
+      "reportedPriorityDate": "2025-02-08",
+      "family": "100857573",
+      "inventors": [
+        "Yifan Wang",
+        "Biao Wang",
+        "Lien-Fei CHEN",
+        "Shan Liu",
+        "Yonguk YOON",
+        "Roman CHERNYAK",
+        "Ziyue XIANG"
+      ],
+      "originalAssignee": [
+        "Tencent America LLC"
+      ]
+    },
+    {
+      "publication": "US20260292198A1",
+      "url": "https://patents.google.com/patent/US20260292198A1/en",
+      "http": 200,
+      "title": "Directional boundary continuity for video coding",
+      "publicationDate": "2026-09-24",
+      "reportedPriorityDate": "2025-03-20",
+      "family": "101375841",
+      "inventors": [
+        "Lien-Fei CHEN",
+        "Roman CHERNYAK",
+        "Biao Wang",
+        "Yonguk YOON",
+        "Ziyue XIANG",
+        "Yifan Wang",
+        "Shan Liu"
+      ],
+      "originalAssignee": [
+        "Tencent America LLC"
+      ]
+    },
+    {
+      "publication": "WO2026087534A1",
+      "url": "https://patents.google.com/patent/WO2026087534A1/en",
+      "http": 200,
+      "title": "Image and video coding and decoding",
+      "publicationDate": "2026-04-30",
+      "reportedPriorityDate": "2024-10-22",
+      "family": "93650600",
+      "inventors": [
+        "Guillaume Laroche",
+        "Patrice Onno",
+        "Maxime ROUSSELOT"
+      ],
+      "originalAssignee": [
+        "Canon Europe Ltd",
+        "Canon Inc"
+      ]
+    },
+    {
+      "publication": "US20250234008A1",
+      "url": "https://patents.google.com/patent/US20250234008A1/en",
+      "http": 200,
+      "title": "On Coefficient Value Prediction and Cost Definition",
+      "publicationDate": "2025-07-17",
+      "reportedPriorityDate": "2022-10-04",
+      "family": "90608644",
+      "inventors": [
+        "Mehdi Salehifar",
+        "Yuwen He",
+        "Kai Zhang",
+        "Li Zhang"
+      ],
+      "originalAssignee": [
+        "ByteDance Inc"
+      ]
+    },
+    {
+      "publication": "EP3738311A1",
+      "url": "https://patents.google.com/patent/EP3738311A1/en",
+      "http": 200,
+      "title": "Method and apparatus for residual sign prediction in transform domain",
+      "publicationDate": "2020-11-18",
+      "reportedPriorityDate": "2018-03-07",
+      "family": "62002704",
+      "inventors": [
+        "Alexander Alexandrovich KARABUTOV",
+        "Vasily Alexeevich RUFITSKIY",
+        "Alexey Konstantinovich FILIPPOV"
+      ],
+      "originalAssignee": [
+        "Huawei Technologies Co Ltd"
+      ]
+    },
+    {
+      "publication": "US20240298009A1",
+      "url": "https://patents.google.com/patent/US20240298009A1/en",
+      "http": 200,
+      "title": "Sign prediction for block-based video coding",
+      "publicationDate": "2024-09-05",
+      "reportedPriorityDate": "2021-08-17",
+      "family": "92544502",
+      "inventors": [
+        "Xiaoyu Xiu",
+        "Ning Yan",
+        "Yi-Wen Chen",
+        "Che-Wei KUO",
+        "Wei Chen",
+        "Hong-Jheng Jhu",
+        "Xianglin Wang",
+        "Bing Yu"
+      ],
+      "originalAssignee": [
+        "Beijing Dajia Internet Information Technology Co Ltd"
+      ]
+    },
+    {
+      "publication": "US20260019643A1",
+      "url": "https://patents.google.com/patent/US20260019643A1/en",
+      "http": 200,
+      "title": "Residual sign prediction of transform coefficients in video coding",
+      "publicationDate": "2026-01-15",
+      "reportedPriorityDate": "2021-09-29",
+      "family": "85706105",
+      "inventors": [
+        "Jie Chen",
+        "Mohammed Golam Sarwer",
+        "Yan Ye",
+        "Ru-Ling Liao",
+        "Xinwei Li"
+      ],
+      "originalAssignee": [
+        "Alibaba Innovation Private Ltd"
+      ]
+    },
+    {
+      "publication": "EP3560198B1",
+      "url": "https://patents.google.com/patent/EP3560198B1/en",
+      "http": 200,
+      "title": "Low-complexity sign prediction for video coding",
+      "publicationDate": "2021-04-14",
+      "reportedPriorityDate": "2016-12-21",
+      "family": "62557009",
+      "inventors": [
+        "Xin Zhao",
+        "Vadim Seregin",
+        "Li Zhang",
+        "Marta Karczewicz",
+        "Amir Said"
+      ],
+      "originalAssignee": [
+        "Qualcomm Inc"
+      ]
+    },
+    {
+      "publication": "US20260261677A1",
+      "url": "https://patents.google.com/patent/US20260261677A1/en",
+      "http": 200,
+      "title": "Entropy coding transform coefficient signs",
+      "publicationDate": "2026-09-03",
+      "reportedPriorityDate": "2021-12-09",
+      "family": "86729675",
+      "inventors": [
+        "Shih-Ta Hsiang"
+      ],
+      "originalAssignee": [
+        "MediaTek Inc"
+      ]
+    },
+    {
+      "publication": "WO2025209325A1",
+      "url": "https://patents.google.com/patent/WO2025209325A1/en",
+      "http": 200,
+      "title": "Method and apparatus for predicting signs of transform coefficients in image or video coding systems",
+      "publicationDate": "2025-10-09",
+      "reportedPriorityDate": "2024-04-01",
+      "family": "97266522",
+      "inventors": [
+        "Shih-Ta Hsiang"
+      ],
+      "originalAssignee": [
+        "MediaTek Inc"
+      ]
+    },
+    {
+      "publication": "EP4505714A1",
+      "url": "https://patents.google.com/patent/EP4505714A1/en",
+      "http": 200,
+      "title": "Systems and methods for frequency-dependent coefficient sign coding",
+      "publicationDate": "2025-02-12",
+      "reportedPriorityDate": "2022-04-04",
+      "family": "88192677",
+      "inventors": [
+        "Samruddhi Yashwant KAHU",
+        "Xin Zhao",
+        "Madhu PERINGASSERY KRISHNAN",
+        "Shan Liu"
+      ],
+      "originalAssignee": [
+        "Tencent America LLC"
+      ]
+    },
+    {
+      "publication": "EP3741123B1",
+      "url": "https://patents.google.com/patent/EP3741123B1/en",
+      "http": 200,
+      "title": "Signaling residual signs predicted in transform domain",
+      "publicationDate": "2025-12-03",
+      "reportedPriorityDate": "2018-03-07",
+      "family": "62002704",
+      "inventors": [
+        "Vasily Alexeevich RUFITSKIY",
+        "Alexey Konstantinovich FILIPPOV"
+      ],
+      "originalAssignee": [
+        "Huawei Technologies Co Ltd"
+      ]
+    },
+    {
+      "publication": "US20260361918A1",
+      "url": "https://patents.google.com/patent/US20260361918A1/en",
+      "http": 200,
+      "title": "Sign prediction of transform coefficients",
+      "publicationDate": "2026-11-12",
+      "reportedPriorityDate": "2023-04-21",
+      "family": "86387358",
+      "inventors": [
+        "Ya Chen",
+        "Edouard Francois",
+        "Franck Galpin",
+        "Karam NASER",
+        "Frank Bossen"
+      ],
+      "originalAssignee": [
+        "InterDigital CE Patent Holdings SAS"
+      ]
+    },
+    {
+      "publication": "CN118264810A",
+      "url": "https://patents.google.com/patent/CN118264810A/en",
+      "http": 200,
+      "title": "Symbol bit encoding method, apparatus, device, storage medium, and program product for transforming quantized coefficients",
+      "publicationDate": "2024-06-28",
+      "reportedPriorityDate": "2024-03-28",
+      "family": "91608950",
+      "inventors": [
+        "高敏",
+        "陈靖"
+      ],
+      "originalAssignee": [
+        "Shuhang Technology Beijing Co ltd"
+      ]
+    },
+    {
+      "publication": "CN121128161A",
+      "url": "https://patents.google.com/patent/CN121128161A/en",
+      "http": 200,
+      "title": "Sign prediction of transform coefficients",
+      "publicationDate": "2025-12-12",
+      "reportedPriorityDate": "2023-04-21",
+      "family": "86387358",
+      "inventors": [
+        "陈娅",
+        "E·弗朗索瓦",
+        "F·加尔平",
+        "K·纳赛尔",
+        "F·博森"
+      ],
+      "originalAssignee": [
+        "InterDigital CE Patent Holdings SAS"
+      ]
+    },
+    {
+      "publication": "CN117981319A",
+      "url": "https://patents.google.com/patent/CN117981319A/en",
+      "http": 200,
+      "title": "Symbol prediction for block-based video coding",
+      "publicationDate": "2024-05-03",
+      "reportedPriorityDate": "2021-09-15",
+      "family": "85603491",
+      "inventors": [
+        "王祥林",
+        "修晓宇",
+        "闫宁",
+        "陈漪纹",
+        "郭哲瑋",
+        "陈伟",
+        "朱弘正",
+        "于冰"
+      ],
+      "originalAssignee": [
+        "Beijing Dajia Internet Information Technology Co Ltd"
+      ]
+    },
+    {
+      "publication": "JP2024534458A",
+      "url": "https://patents.google.com/patent/JP2024534458A/en",
+      "http": 200,
+      "title": "Code Prediction for Block-Based Video Coding",
+      "publicationDate": "2024-09-20",
+      "reportedPriorityDate": "2021-09-15",
+      "family": "85603491",
+      "inventors": [
+        "シャンリン ワン",
+        "シャオユウ シュウ",
+        "ニン ヤン",
+        "イーウェン チェン",
+        "チェウェイ クオ",
+        "ウェイ チェン",
+        "ホンチェン チュウ",
+        "ビン ユ"
+      ],
+      "originalAssignee": [
+        "Beijing Dajia Internet Information Technology Co Ltd"
+      ]
+    },
+    {
+      "publication": "KR102419112B1",
+      "url": "https://patents.google.com/patent/KR102419112B1/en",
+      "http": 200,
+      "title": "Residual sign prediction method and apparatus in transform domain",
+      "publicationDate": "2022-07-07",
+      "reportedPriorityDate": "2018-03-07",
+      "family": "62002704",
+      "inventors": [
+        "알렉세이 콘스탄티노비치 필리포브",
+        "알렉산더 알렉산드로비치 카라부토브",
+        "바실리 알렉시비치 루피트스키이"
+      ],
+      "originalAssignee": [
+        "후아웨이 테크놀러지 컴퍼니 리미티드"
+      ]
+    },
+    {
+      "publication": "WO2023023039A1",
+      "url": "https://patents.google.com/patent/WO2023023039A1/en",
+      "http": 200,
+      "title": "Sign prediction for block-based video coding",
+      "publicationDate": "2023-02-23",
+      "reportedPriorityDate": "2021-08-17",
+      "family": "85240984",
+      "inventors": [
+        "Xiaoyu XIU",
+        "Ning Yan",
+        "Yi-Wen Chen",
+        "Che-Wei Kuo",
+        "Wei Chen",
+        "Hong-Jheng Jhu",
+        "Xianglin Wang",
+        "Bing Yu"
+      ],
+      "originalAssignee": [
+        "Beijing Dajia Internet Information Technology Co Ltd"
+      ]
+    },
+    {
+      "publication": "EP3183879A1",
+      "url": "https://patents.google.com/patent/EP3183879A1/en",
+      "http": 200,
+      "title": "Method for encoding a digital image, and associated decoding method, devices and computer programmes",
+      "publicationDate": "2017-06-28",
+      "reportedPriorityDate": "2014-06-27",
+      "family": "51519047",
+      "inventors": [
+        "Félix Henry"
+      ],
+      "originalAssignee": [
+        "Orange SA",
+        "B Com SAS"
+      ]
+    },
+    {
+      "publication": "US20160277736A1",
+      "url": "https://patents.google.com/patent/US20160277736A1/en",
+      "http": 200,
+      "title": "Method for encoding and decoding images, device for encoding and decoding images and corresponding computer programs",
+      "publicationDate": "2016-09-22",
+      "reportedPriorityDate": "2013-10-25",
+      "family": "49817045",
+      "inventors": [
+        "Félix Henry"
+      ],
+      "originalAssignee": [
+        "Orange SA"
+      ]
+    },
+    {
+      "publication": "EP1815398A2",
+      "url": "https://patents.google.com/patent/EP1815398A2/en",
+      "http": 200,
+      "title": "System and method for lossless compression of already compressed files",
+      "publicationDate": "2007-08-08",
+      "reportedPriorityDate": "2004-11-15",
+      "family": "36386342",
+      "inventors": [
+        "Yaakov Gringeler",
+        "Darryl Lovato"
+      ],
+      "originalAssignee": [
+        "Smith Micro Software Inc"
+      ]
+    },
+    {
+      "publication": "JP2019522908A",
+      "url": "https://patents.google.com/patent/JP2019522908A/en",
+      "http": 200,
+      "title": "Digital image recompression",
+      "publicationDate": "2019-08-15",
+      "reportedPriorityDate": "2016-09-15",
+      "family": "59296462",
+      "inventors": [
+        "ダニエル ホルン，",
+        "ダニエル ホルン，",
+        "ケン エルカバニー，",
+        "ケン エルカバニー，",
+        "ケイス ウィンステイン，",
+        "ケイス ウィンステイン，"
+      ],
+      "originalAssignee": [
+        "ドロップボックス， インコーポレイテッド",
+        "ドロップボックス， インコーポレイテッド"
+      ]
+    },
+    {
+      "publication": "EP4508851A1",
+      "url": "https://patents.google.com/patent/EP4508851A1/en",
+      "http": 200,
+      "title": "Sign prediction in video coding",
+      "publicationDate": "2025-02-19",
+      "reportedPriorityDate": "2022-04-12",
+      "family": "86328388",
+      "inventors": [
+        "Jay Nitin Shingala",
+        "Jeeva Raj ARUMUGAM",
+        "Manasi Mahendra REMANE",
+        "Ashwin Natesan",
+        "Taoran Lu",
+        "Fangjun PU",
+        "Peng Yin"
+      ],
+      "originalAssignee": [
+        "Dolby Laboratories Licensing Corp"
+      ]
+    },
+    {
+      "publication": "US20260156298A1",
+      "url": "https://patents.google.com/patent/US20260156298A1/en",
+      "http": 200,
+      "title": "Sign prediction for block-based video coding",
+      "publicationDate": "2026-06-04",
+      "reportedPriorityDate": "2021-09-15",
+      "family": "99956871",
+      "inventors": [
+        "Xiaoyu Xiu",
+        "Ning Yan",
+        "Yi-Wen Chen",
+        "Che-Wei KUO",
+        "Wei Chen",
+        "Hong-Jheng Jhu",
+        "Xianglin Wang",
+        "Bing Yu"
+      ],
+      "originalAssignee": [
+        "Beijing Dajia Internet Information Technology Co Ltd"
+      ]
+    },
+    {
+      "publication": "US20220353547A1",
+      "url": "https://patents.google.com/patent/US20220353547A1/en",
+      "http": 200,
+      "title": "Entropy coding of sign map for transform coefficients",
+      "publicationDate": "2022-11-03",
+      "reportedPriorityDate": "2021-04-16",
+      "family": "83558170",
+      "inventors": [
+        "Madhu PERINGASSERY KRISHNAN",
+        "Xin Zhao",
+        "Shan Liu"
+      ],
+      "originalAssignee": [
+        "Tencent America LLC"
+      ]
+    },
+    {
+      "publication": "US20220210414A1",
+      "url": "https://patents.google.com/patent/US20220210414A1/en",
+      "http": 200,
+      "title": "Residual coding for transform skipped blocks",
+      "publicationDate": "2022-06-30",
+      "reportedPriorityDate": "2019-08-20",
+      "family": "74659751",
+      "inventors": [
+        "Li Zhang",
+        "Kai Zhang",
+        "Jizheng Xu",
+        "Hongbin Liu",
+        "Yue Wang"
+      ],
+      "originalAssignee": [
+        "Beijing ByteDance Network Technology Co Ltd",
+        "ByteDance Inc"
+      ]
+    },
+    {
+      "publication": "WO2019172798A1",
+      "url": "https://patents.google.com/patent/WO2019172798A1/en",
+      "http": 200,
+      "title": "Method and apparatus for residual sign prediction in transform domain",
+      "publicationDate": "2019-09-12",
+      "reportedPriorityDate": "2018-03-07",
+      "family": "62002704",
+      "inventors": [
+        "Alexey Konstantinovich FILIPPOV",
+        "Alexander Alexandrovich KARABUTOV",
+        "Vasily Alexeevich RUFITSKIY"
+      ],
+      "originalAssignee": [
+        "Huawei Technologies Co Ltd"
+      ]
+    },
+    {
+      "publication": "WO2019172797A1",
+      "url": "https://patents.google.com/patent/WO2019172797A1/en",
+      "http": 200,
+      "title": "Method and apparatus for harmonizing multiple sign bit hiding and residual sign prediction",
+      "publicationDate": "2019-09-12",
+      "reportedPriorityDate": "2018-03-07",
+      "family": "62186507",
+      "inventors": [
+        "Alexey Konstantinovich FILIPPOV",
+        "Alexander Alexandrovich KARABUTOV",
+        "Vasily Alexeevich RUFITSKIY"
+      ],
+      "originalAssignee": [
+        "Huawei Technologies Co Ltd"
+      ]
+    },
+    {
+      "publication": "JP2009260747A",
+      "url": "https://patents.google.com/patent/JP2009260747A/en",
+      "http": 200,
+      "title": "Image encoding device, and control method thereof",
+      "publicationDate": "2009-11-05",
+      "reportedPriorityDate": "2008-04-17",
+      "family": "41387583",
+      "inventors": [
+        "Yuuki Matsumoto",
+        "友希 松本",
+        "Takeshi Yamazaki",
+        "健史 山崎"
+      ],
+      "originalAssignee": [
+        "Canon Inc"
+      ]
+    },
+    {
+      "publication": "US20250274583A1",
+      "url": "https://patents.google.com/patent/US20250274583A1/en",
+      "http": 200,
+      "title": "Residual coefficient sign prediction with adaptive cost function for intra prediction modes",
+      "publicationDate": "2025-08-28",
+      "reportedPriorityDate": "2022-04-11",
+      "family": "81389173",
+      "inventors": [
+        "Ya Chen",
+        "Karam NASER",
+        "Franck Galpin",
+        "Federico Lo Bianco"
+      ],
+      "originalAssignee": [
+        "InterDigital CE Patent Holdings SAS"
+      ]
+    },
+    {
+      "publication": "EP3056006B1",
+      "url": "https://patents.google.com/patent/EP3056006B1/en",
+      "http": 200,
+      "title": "Sign coding for blocks with transform skipped",
+      "publicationDate": "2020-12-02",
+      "reportedPriorityDate": "2013-10-11",
+      "family": "52809643",
+      "inventors": [
+        "Jing Wang",
+        "Dake He",
+        "Nan HU"
+      ],
+      "originalAssignee": [
+        "BlackBerry Ltd"
+      ]
+    },
+    {
+      "publication": "WO2019135930A1",
+      "url": "https://patents.google.com/patent/WO2019135930A1/en",
+      "http": 200,
+      "title": "Sign prediction in video coding",
+      "publicationDate": "2019-07-11",
+      "reportedPriorityDate": "2018-01-02",
+      "family": "67059011",
+      "inventors": [
+        "Yi-Wen Chen",
+        "Yung-Hsuan Chao",
+        "Wei-Jung Chien",
+        "Marta Karczewicz"
+      ],
+      "originalAssignee": [
+        "Qualcomm Inc"
+      ]
+    },
+    {
+      "publication": "US20210014509A1",
+      "url": "https://patents.google.com/patent/US20210014509A1/en",
+      "http": 200,
+      "title": "Signaling residual signs predicted in transform domain",
+      "publicationDate": "2021-01-14",
+      "reportedPriorityDate": "2018-03-07",
+      "family": "62002704",
+      "inventors": [
+        "Alexey Konstantinovich Filippov",
+        "Vasily Alexeevich Rufitskiy"
+      ],
+      "originalAssignee": [
+        "Huawei Technologies Co Ltd"
+      ]
+    },
+    {
+      "publication": "KR102492116B1",
+      "url": "https://patents.google.com/patent/KR102492116B1/en",
+      "http": 200,
+      "title": "Method and Apparatus for Reconciling Multiple Sign Bit Hiding and Residual Sign Prediction",
+      "publicationDate": "2023-01-26",
+      "reportedPriorityDate": "2018-03-07",
+      "family": "62186507",
+      "inventors": [
+        "알렉세이 콘스탄티노비치 필리포브",
+        "알렉산더 알렉산드로비치 카라부토브",
+        "바실리 알렉시비치 루피트스키이"
+      ],
+      "originalAssignee": [
+        "후아웨이 테크놀러지 컴퍼니 리미티드"
+      ]
+    },
+    {
+      "publication": "EP3750319A1",
+      "url": "https://patents.google.com/patent/EP3750319A1/en",
+      "http": 200,
+      "title": "Data encoding and decoding",
+      "publicationDate": "2020-12-16",
+      "reportedPriorityDate": "2018-02-05",
+      "family": "61730928",
+      "inventors": [
+        "Karl James Sharman",
+        "Magali Kimlee Miri Philippe"
+      ],
+      "originalAssignee": [
+        "Sony Europe Ltd",
+        "Sony Corp"
+      ]
+    },
+    {
+      "publication": "EP1922874A2",
+      "url": "https://patents.google.com/patent/EP1922874A2/en",
+      "http": 200,
+      "title": "Prediction of transform coefficients for image compression",
+      "publicationDate": "2008-05-21",
+      "reportedPriorityDate": "2005-08-12",
+      "family": "37742497",
+      "inventors": [
+        "Sridhar Srinivasan",
+        "Chengjie Tu"
+      ],
+      "originalAssignee": [
+        "Microsoft Corp"
+      ]
+    },
+    {
+      "publication": "EP4122196A1",
+      "url": "https://patents.google.com/patent/EP4122196A1/en",
+      "http": 200,
+      "title": "Neural network based coefficient sign prediction",
+      "publicationDate": "2023-01-25",
+      "reportedPriorityDate": "2020-10-15",
+      "family": "78768089",
+      "inventors": [
+        "Xin Zhao",
+        "Yixin DU",
+        "Liang Zhao",
+        "Madhu Peringassery Krishman",
+        "Shan Liu"
+      ],
+      "originalAssignee": [
+        "Tencent America LLC"
+      ]
+    },
+    {
+      "publication": "US20240195975A1",
+      "url": "https://patents.google.com/patent/US20240195975A1/en",
+      "http": 200,
+      "title": "Context modeling for sign and magnitude prediction",
+      "publicationDate": "2024-06-13",
+      "reportedPriorityDate": "2022-12-09",
+      "family": "89535858",
+      "inventors": [
+        "Alexey Konstantinovich Filippov",
+        "Vasily Alexeevich Rufitskiy",
+        "Esmael Hejazi Dinan"
+      ],
+      "originalAssignee": [
+        "Comcast Cable Communications LLC"
+      ]
+    },
+    {
+      "publication": "US20250039460A1",
+      "url": "https://patents.google.com/patent/US20250039460A1/en",
+      "http": 200,
+      "title": "Method and Apparatus for Sign Coding of Transform Coefficients in Video Coding System",
+      "publicationDate": "2025-01-30",
+      "reportedPriorityDate": "2021-12-09",
+      "family": "86729588",
+      "inventors": [
+        "Shih-Ta Hsiang"
+      ],
+      "originalAssignee": [
+        "MediaTek Inc"
+      ]
+    },
+    {
+      "publication": "US20250254325A1",
+      "url": "https://patents.google.com/patent/US20250254325A1/en",
+      "http": 200,
+      "title": "Sign prediction in video coding",
+      "publicationDate": "2025-08-07",
+      "reportedPriorityDate": "2022-04-12",
+      "family": "86328388",
+      "inventors": [
+        "Jay Nitin Shingala",
+        "Jeeva Raj Arumugam",
+        "Manasi Mahendra REMANE",
+        "Ashwin Natesan",
+        "Taoran Lu",
+        "Fangjun PU",
+        "Peng Yin"
+      ],
+      "originalAssignee": [
+        "Dolby Laboratories Licensing Corp"
+      ]
+    },
+    {
+      "publication": "WO2025199745A1",
+      "url": "https://patents.google.com/patent/WO2025199745A1/en",
+      "http": 200,
+      "title": "Continuity cost determination method, decoding method, apparatus and storage medium",
+      "publicationDate": "2025-10-02",
+      "reportedPriorityDate": "2024-03-26",
+      "family": "97219341",
+      "inventors": [
+        "王凡"
+      ],
+      "originalAssignee": [
+        "Guangdong Oppo Mobile Telecommunications Corp Ltd"
+      ]
+    },
+    {
+      "publication": "EP4445610A1",
+      "url": "https://patents.google.com/patent/EP4445610A1/en",
+      "http": 200,
+      "title": "Method and apparatus for sign coding of transform coefficients in video coding system",
+      "publicationDate": "2024-10-16",
+      "reportedPriorityDate": "2021-12-09",
+      "family": "86729588",
+      "inventors": [
+        "Shih-Ta Hsiang"
+      ],
+      "originalAssignee": [
+        "MediaTek Inc"
+      ]
+    },
+    {
+      "publication": "WO2018136128A1",
+      "url": "https://patents.google.com/patent/WO2018136128A1/en",
+      "http": 200,
+      "title": "Dc coefficient sign coding scheme",
+      "publicationDate": "2018-07-26",
+      "reportedPriorityDate": "2017-01-19",
+      "family": "61028162",
+      "inventors": [
+        "Yaowu Xu",
+        "Jingning Han",
+        "Ching-Han Chiang"
+      ],
+      "originalAssignee": [
+        "Google LLC"
+      ]
+    },
+    {
+      "publication": "US20200236350A1",
+      "url": "https://patents.google.com/patent/US20200236350A1/en",
+      "http": 200,
+      "title": "Dc coefficient sign coding scheme",
+      "publicationDate": "2020-07-23",
+      "reportedPriorityDate": "2017-01-19",
+      "family": "61028162",
+      "inventors": [
+        "Yaowu Xu",
+        "Jingning Han",
+        "Ching-Han Chiang"
+      ],
+      "originalAssignee": [
+        "Google LLC"
+      ]
+    }
+  ]
+}

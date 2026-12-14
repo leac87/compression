@@ -1,0 +1,3737 @@
+{
+  "summary": {
+    "test": {
+      "n": 12,
+      "packetChecks": 116,
+      "rules": {
+        "leading": 232029,
+        "fitted": 231848,
+        "center": 231855,
+        "majority": 232390
+      },
+      "budgets": [
+        {
+          "k": 1,
+          "misses": 0,
+          "extraBytes": 0,
+          "remaining": [
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "modelBytes": 250678,
+          "empBytes": 250678,
+          "capBytes": 250678,
+          "fixedBytes": 250678
+        },
+        {
+          "k": 2,
+          "misses": 6,
+          "extraBytes": 71,
+          "remaining": [
+            1536,
+            834,
+            669,
+            572,
+            549
+          ],
+          "modelBytes": 231848,
+          "empBytes": 231788,
+          "capBytes": 231758,
+          "fixedBytes": 231758
+        },
+        {
+          "k": 3,
+          "misses": 6,
+          "extraBytes": 133,
+          "remaining": [
+            13128,
+            7205,
+            5176,
+            2340,
+            1887
+          ],
+          "modelBytes": 221624,
+          "empBytes": 221227,
+          "capBytes": 221203,
+          "fixedBytes": 221204
+        },
+        {
+          "k": 4,
+          "misses": 6,
+          "extraBytes": 107,
+          "remaining": [
+            33540,
+            18172,
+            11432,
+            710,
+            423
+          ],
+          "modelBytes": 213814,
+          "empBytes": 213309,
+          "capBytes": 213274,
+          "fixedBytes": 213283
+        },
+        {
+          "k": 5,
+          "misses": 9,
+          "extraBytes": 144,
+          "remaining": [
+            46140,
+            24575,
+            13460,
+            54,
+            41
+          ],
+          "modelBytes": 207280,
+          "empBytes": 207176,
+          "capBytes": 207136,
+          "fixedBytes": 207168
+        },
+        {
+          "k": 6,
+          "misses": 9,
+          "extraBytes": 92,
+          "remaining": [
+            49332,
+            25715,
+            11800,
+            27,
+            21
+          ],
+          "modelBytes": 203410,
+          "empBytes": 203405,
+          "capBytes": 203318,
+          "fixedBytes": 203373
+        },
+        {
+          "k": 7,
+          "misses": 8,
+          "extraBytes": 120,
+          "remaining": [
+            49668,
+            25433,
+            9320,
+            13,
+            12
+          ],
+          "modelBytes": 200213,
+          "empBytes": 200197,
+          "capBytes": 200093,
+          "fixedBytes": 200178
+        },
+        {
+          "k": 8,
+          "misses": 5,
+          "extraBytes": 118,
+          "remaining": [
+            49680,
+            25019,
+            6885,
+            12,
+            12
+          ],
+          "modelBytes": 197051,
+          "empBytes": 197051,
+          "capBytes": 196933,
+          "fixedBytes": 197051
+        }
+      ]
+    },
+    "control": {
+      "n": 2,
+      "packetChecks": 21,
+      "rules": {
+        "leading": 31702,
+        "fitted": 31702,
+        "center": 31702,
+        "majority": 31700
+      },
+      "budgets": [
+        {
+          "k": 1,
+          "misses": 0,
+          "extraBytes": 0,
+          "remaining": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "modelBytes": 31694,
+          "empBytes": 31694,
+          "capBytes": 31694,
+          "fixedBytes": 31694
+        },
+        {
+          "k": 2,
+          "misses": 2,
+          "extraBytes": 8,
+          "remaining": [
+            256,
+            2,
+            2,
+            2,
+            2
+          ],
+          "modelBytes": 31702,
+          "empBytes": 31700,
+          "capBytes": 31694,
+          "fixedBytes": 31698
+        },
+        {
+          "k": 3,
+          "misses": 2,
+          "extraBytes": 19,
+          "remaining": [
+            2188,
+            3,
+            2,
+            2,
+            2
+          ],
+          "modelBytes": 31713,
+          "empBytes": 31708,
+          "capBytes": 31694,
+          "fixedBytes": 31708
+        },
+        {
+          "k": 4,
+          "misses": 2,
+          "extraBytes": 31,
+          "remaining": [
+            5590,
+            2,
+            2,
+            2,
+            2
+          ],
+          "modelBytes": 31725,
+          "empBytes": 31721,
+          "capBytes": 31694,
+          "fixedBytes": 31720
+        },
+        {
+          "k": 5,
+          "misses": 2,
+          "extraBytes": 43,
+          "remaining": [
+            7690,
+            3,
+            3,
+            2,
+            2
+          ],
+          "modelBytes": 31737,
+          "empBytes": 31735,
+          "capBytes": 31694,
+          "fixedBytes": 31732
+        },
+        {
+          "k": 6,
+          "misses": 2,
+          "extraBytes": 55,
+          "remaining": [
+            8222,
+            2,
+            2,
+            2,
+            2
+          ],
+          "modelBytes": 31749,
+          "empBytes": 31747,
+          "capBytes": 31694,
+          "fixedBytes": 31746
+        },
+        {
+          "k": 7,
+          "misses": 2,
+          "extraBytes": 69,
+          "remaining": [
+            8278,
+            4,
+            4,
+            2,
+            2
+          ],
+          "modelBytes": 31763,
+          "empBytes": 31762,
+          "capBytes": 31694,
+          "fixedBytes": 31760
+        },
+        {
+          "k": 8,
+          "misses": 2,
+          "extraBytes": 82,
+          "remaining": [
+            8280,
+            2,
+            2,
+            2,
+            2
+          ],
+          "modelBytes": 31776,
+          "empBytes": 31776,
+          "capBytes": 31694,
+          "fixedBytes": 31776
+        }
+      ]
+    },
+    "transfer": {
+      "n": 7,
+      "packetChecks": 64,
+      "rules": {
+        "leading": 270820,
+        "fitted": 270820,
+        "center": 271141,
+        "majority": 270884
+      },
+      "budgets": [
+        {
+          "k": 1,
+          "misses": 0,
+          "extraBytes": 0,
+          "remaining": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "modelBytes": 309030,
+          "empBytes": 309030,
+          "capBytes": 309030,
+          "fixedBytes": 309030
+        },
+        {
+          "k": 2,
+          "misses": 0,
+          "extraBytes": 0,
+          "remaining": [
+            896,
+            866,
+            514,
+            386,
+            350
+          ],
+          "modelBytes": 270820,
+          "empBytes": 270674,
+          "capBytes": 270664,
+          "fixedBytes": 270664
+        },
+        {
+          "k": 3,
+          "misses": 3,
+          "extraBytes": 341,
+          "remaining": [
+            7658,
+            7008,
+            4237,
+            2149,
+            1803
+          ],
+          "modelBytes": 250493,
+          "empBytes": 249465,
+          "capBytes": 249447,
+          "fixedBytes": 249447
+        },
+        {
+          "k": 4,
+          "misses": 1,
+          "extraBytes": 372,
+          "remaining": [
+            19565,
+            17347,
+            10159,
+            1691,
+            1345
+          ],
+          "modelBytes": 235071,
+          "empBytes": 234216,
+          "capBytes": 234191,
+          "fixedBytes": 234191
+        },
+        {
+          "k": 5,
+          "misses": 3,
+          "extraBytes": 56,
+          "remaining": [
+            26915,
+            23371,
+            12592,
+            253,
+            185
+          ],
+          "modelBytes": 223513,
+          "empBytes": 223502,
+          "capBytes": 223457,
+          "fixedBytes": 223457
+        },
+        {
+          "k": 6,
+          "misses": 3,
+          "extraBytes": 49,
+          "remaining": [
+            28777,
+            24306,
+            11899,
+            37,
+            25
+          ],
+          "modelBytes": 216008,
+          "empBytes": 215974,
+          "capBytes": 215959,
+          "fixedBytes": 215959
+        },
+        {
+          "k": 7,
+          "misses": 4,
+          "extraBytes": 65,
+          "remaining": [
+            28973,
+            23755,
+            10474,
+            12,
+            8
+          ],
+          "modelBytes": 209466,
+          "empBytes": 209408,
+          "capBytes": 209401,
+          "fixedBytes": 209401
+        },
+        {
+          "k": 8,
+          "misses": 0,
+          "extraBytes": 0,
+          "remaining": [
+            28980,
+            23048,
+            8993,
+            7,
+            7
+          ],
+          "modelBytes": 204036,
+          "empBytes": 204036,
+          "capBytes": 204036,
+          "fixedBytes": 204036
+        }
+      ]
+    },
+    "related": {
+      "n": 19,
+      "packetChecks": 180,
+      "rules": {
+        "leading": 502849,
+        "fitted": 502668,
+        "center": 502996,
+        "majority": 503274
+      },
+      "budgets": [
+        {
+          "k": 1,
+          "misses": 0,
+          "extraBytes": 0,
+          "remaining": [
+            19,
+            19,
+            19,
+            19,
+            19
+          ],
+          "modelBytes": 559708,
+          "empBytes": 559708,
+          "capBytes": 559708,
+          "fixedBytes": 559708
+        },
+        {
+          "k": 2,
+          "misses": 6,
+          "extraBytes": 71,
+          "remaining": [
+            2432,
+            1700,
+            1183,
+            958,
+            899
+          ],
+          "modelBytes": 502668,
+          "empBytes": 502462,
+          "capBytes": 502422,
+          "fixedBytes": 502422
+        },
+        {
+          "k": 3,
+          "misses": 9,
+          "extraBytes": 474,
+          "remaining": [
+            20786,
+            14213,
+            9413,
+            4489,
+            3690
+          ],
+          "modelBytes": 472117,
+          "empBytes": 470692,
+          "capBytes": 470650,
+          "fixedBytes": 470651
+        },
+        {
+          "k": 4,
+          "misses": 7,
+          "extraBytes": 479,
+          "remaining": [
+            53105,
+            35519,
+            21591,
+            2401,
+            1768
+          ],
+          "modelBytes": 448885,
+          "empBytes": 447525,
+          "capBytes": 447465,
+          "fixedBytes": 447474
+        },
+        {
+          "k": 5,
+          "misses": 12,
+          "extraBytes": 200,
+          "remaining": [
+            73055,
+            47946,
+            26052,
+            307,
+            226
+          ],
+          "modelBytes": 430793,
+          "empBytes": 430678,
+          "capBytes": 430593,
+          "fixedBytes": 430625
+        },
+        {
+          "k": 6,
+          "misses": 12,
+          "extraBytes": 141,
+          "remaining": [
+            78109,
+            50021,
+            23699,
+            64,
+            46
+          ],
+          "modelBytes": 419418,
+          "empBytes": 419379,
+          "capBytes": 419277,
+          "fixedBytes": 419332
+        },
+        {
+          "k": 7,
+          "misses": 12,
+          "extraBytes": 185,
+          "remaining": [
+            78641,
+            49188,
+            19794,
+            25,
+            20
+          ],
+          "modelBytes": 409679,
+          "empBytes": 409605,
+          "capBytes": 409494,
+          "fixedBytes": 409579
+        },
+        {
+          "k": 8,
+          "misses": 5,
+          "extraBytes": 118,
+          "remaining": [
+            78660,
+            48067,
+            15878,
+            19,
+            19
+          ],
+          "modelBytes": 401087,
+          "empBytes": 401087,
+          "capBytes": 400969,
+          "fixedBytes": 401087
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "T01_02",
+      "split": "test",
+      "M": 1.2471340005519977,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 20201,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 20201,
+          "empBytes": 20201,
+          "capBytes": 20201,
+          "fixedBytes": 20201
+        },
+        {
+          "k": 2,
+          "screenedBytes": 15908,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "win": 1598,
+          "emp": 1598,
+          "modelBytes": 15908,
+          "empBytes": 15908,
+          "capBytes": 15908,
+          "fixedBytes": 15908
+        },
+        {
+          "k": 3,
+          "screenedBytes": 13541,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            1094,
+            894,
+            840
+          ],
+          "win": 2201,
+          "emp": 3113,
+          "modelBytes": 13621,
+          "empBytes": 13541,
+          "capBytes": 13541,
+          "fixedBytes": 13541
+        },
+        {
+          "k": 4,
+          "screenedBytes": 11805,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            2639,
+            479,
+            312
+          ],
+          "win": 2999,
+          "emp": 3654,
+          "modelBytes": 11953,
+          "empBytes": 11805,
+          "capBytes": 11805,
+          "fixedBytes": 11805
+        },
+        {
+          "k": 5,
+          "screenedBytes": 10483,
+          "loss": 53,
+          "counts": [
+            3845,
+            3845,
+            3366,
+            30,
+            29
+          ],
+          "win": 3713,
+          "emp": 3855,
+          "modelBytes": 10483,
+          "empBytes": 10430,
+          "capBytes": 10430,
+          "fixedBytes": 10430
+        },
+        {
+          "k": 6,
+          "screenedBytes": 9641,
+          "loss": 10,
+          "counts": [
+            4111,
+            4111,
+            3331,
+            12,
+            10
+          ],
+          "win": 3703,
+          "emp": 3703,
+          "modelBytes": 9641,
+          "empBytes": 9641,
+          "capBytes": 9631,
+          "fixedBytes": 9631
+        },
+        {
+          "k": 7,
+          "screenedBytes": 8941,
+          "loss": 0,
+          "counts": [
+            4139,
+            4139,
+            3047,
+            1,
+            1
+          ],
+          "win": 4025,
+          "emp": 4025,
+          "modelBytes": 8941,
+          "empBytes": 8941,
+          "capBytes": 8941,
+          "fixedBytes": 8941
+        },
+        {
+          "k": 8,
+          "screenedBytes": 8251,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            2704,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 8251,
+          "empBytes": 8251,
+          "capBytes": 8251,
+          "fixedBytes": 8251
+        }
+      ]
+    },
+    {
+      "id": "T04_02",
+      "split": "test",
+      "M": 0.0020530529593190128,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 28822,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 28822,
+          "empBytes": 28822,
+          "capBytes": 28822,
+          "fixedBytes": 28822
+        },
+        {
+          "k": 2,
+          "screenedBytes": 28630,
+          "loss": 39,
+          "counts": [
+            128,
+            12,
+            3,
+            1,
+            1
+          ],
+          "win": 2483,
+          "emp": 2161,
+          "modelBytes": 28630,
+          "empBytes": 28591,
+          "capBytes": 28591,
+          "fixedBytes": 28591
+        },
+        {
+          "k": 3,
+          "screenedBytes": 28518,
+          "loss": 66,
+          "counts": [
+            1094,
+            68,
+            13,
+            2,
+            1
+          ],
+          "win": 2489,
+          "emp": 3113,
+          "modelBytes": 28518,
+          "empBytes": 28459,
+          "capBytes": 28452,
+          "fixedBytes": 28452
+        },
+        {
+          "k": 4,
+          "screenedBytes": 28418,
+          "loss": 64,
+          "counts": [
+            2795,
+            61,
+            5,
+            1,
+            1
+          ],
+          "win": 2999,
+          "emp": 3823,
+          "modelBytes": 28418,
+          "empBytes": 28355,
+          "capBytes": 28354,
+          "fixedBytes": 28354
+        },
+        {
+          "k": 5,
+          "screenedBytes": 28309,
+          "loss": 0,
+          "counts": [
+            3845,
+            89,
+            20,
+            1,
+            1
+          ],
+          "win": 3855,
+          "emp": 3855,
+          "modelBytes": 28309,
+          "empBytes": 28309,
+          "capBytes": 28309,
+          "fixedBytes": 28309
+        },
+        {
+          "k": 6,
+          "screenedBytes": 28273,
+          "loss": 3,
+          "counts": [
+            4111,
+            67,
+            23,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 4023,
+          "modelBytes": 28273,
+          "empBytes": 28270,
+          "capBytes": 28270,
+          "fixedBytes": 28270
+        },
+        {
+          "k": 7,
+          "screenedBytes": 28243,
+          "loss": 3,
+          "counts": [
+            4139,
+            29,
+            10,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 4025,
+          "modelBytes": 28243,
+          "empBytes": 28240,
+          "capBytes": 28240,
+          "fixedBytes": 28240
+        },
+        {
+          "k": 8,
+          "screenedBytes": 28213,
+          "loss": 0,
+          "counts": [
+            4140,
+            9,
+            1,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 28213,
+          "empBytes": 28213,
+          "capBytes": 28213,
+          "fixedBytes": 28213
+        }
+      ]
+    },
+    {
+      "id": "T05_02",
+      "split": "test",
+      "M": 0.000039647171724332964,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 14890,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 14890,
+          "empBytes": 14890,
+          "capBytes": 14890,
+          "fixedBytes": 14890
+        },
+        {
+          "k": 2,
+          "screenedBytes": 14883,
+          "loss": 2,
+          "counts": [
+            128,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 1060,
+          "emp": 2280,
+          "modelBytes": 14883,
+          "empBytes": 14882,
+          "capBytes": 14881,
+          "fixedBytes": 14881
+        },
+        {
+          "k": 3,
+          "screenedBytes": 14884,
+          "loss": 9,
+          "counts": [
+            1094,
+            6,
+            6,
+            1,
+            1
+          ],
+          "win": 1066,
+          "emp": 3466,
+          "modelBytes": 14884,
+          "empBytes": 14875,
+          "capBytes": 14875,
+          "fixedBytes": 14875
+        },
+        {
+          "k": 4,
+          "screenedBytes": 14883,
+          "loss": 8,
+          "counts": [
+            2795,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 2387,
+          "emp": 3654,
+          "modelBytes": 14883,
+          "empBytes": 14875,
+          "capBytes": 14875,
+          "fixedBytes": 14875
+        },
+        {
+          "k": 5,
+          "screenedBytes": 14884,
+          "loss": 9,
+          "counts": [
+            3845,
+            4,
+            2,
+            1,
+            1
+          ],
+          "win": 2388,
+          "emp": 3658,
+          "modelBytes": 14884,
+          "empBytes": 14881,
+          "capBytes": 14875,
+          "fixedBytes": 14880
+        },
+        {
+          "k": 6,
+          "screenedBytes": 14887,
+          "loss": 12,
+          "counts": [
+            4111,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 3703,
+          "emp": 3869,
+          "modelBytes": 14887,
+          "empBytes": 14886,
+          "capBytes": 14875,
+          "fixedBytes": 14885
+        },
+        {
+          "k": 7,
+          "screenedBytes": 14893,
+          "loss": 18,
+          "counts": [
+            4139,
+            2,
+            2,
+            1,
+            1
+          ],
+          "win": 4025,
+          "emp": 3884,
+          "modelBytes": 14893,
+          "empBytes": 14891,
+          "capBytes": 14875,
+          "fixedBytes": 14891
+        },
+        {
+          "k": 8,
+          "screenedBytes": 14898,
+          "loss": 23,
+          "counts": [
+            4140,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 14898,
+          "empBytes": 14898,
+          "capBytes": 14875,
+          "fixedBytes": 14898
+        }
+      ]
+    },
+    {
+      "id": "T07_02",
+      "split": "test",
+      "M": 0.008872129984137223,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 7969,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 7969,
+          "empBytes": 7969,
+          "capBytes": 7969,
+          "fixedBytes": 7969
+        },
+        {
+          "k": 2,
+          "screenedBytes": 7778,
+          "loss": 7,
+          "counts": [
+            128,
+            50,
+            8,
+            1,
+            1
+          ],
+          "win": 2161,
+          "emp": 3263,
+          "modelBytes": 7778,
+          "empBytes": 7771,
+          "capBytes": 7771,
+          "fixedBytes": 7771
+        },
+        {
+          "k": 3,
+          "screenedBytes": 7774,
+          "loss": 33,
+          "counts": [
+            1094,
+            559,
+            89,
+            4,
+            2
+          ],
+          "win": 2815,
+          "emp": 3617,
+          "modelBytes": 7775,
+          "empBytes": 7741,
+          "capBytes": 7741,
+          "fixedBytes": 7741
+        },
+        {
+          "k": 4,
+          "screenedBytes": 7747,
+          "loss": 6,
+          "counts": [
+            2795,
+            1335,
+            140,
+            2,
+            2
+          ],
+          "win": 3826,
+          "emp": 3756,
+          "modelBytes": 7747,
+          "empBytes": 7742,
+          "capBytes": 7741,
+          "fixedBytes": 7742
+        },
+        {
+          "k": 5,
+          "screenedBytes": 7753,
+          "loss": 12,
+          "counts": [
+            3845,
+            1434,
+            116,
+            1,
+            1
+          ],
+          "win": 3855,
+          "emp": 3763,
+          "modelBytes": 7753,
+          "empBytes": 7748,
+          "capBytes": 7741,
+          "fixedBytes": 7747
+        },
+        {
+          "k": 6,
+          "screenedBytes": 7757,
+          "loss": 16,
+          "counts": [
+            4111,
+            1111,
+            73,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 3934,
+          "modelBytes": 7757,
+          "empBytes": 7753,
+          "capBytes": 7741,
+          "fixedBytes": 7752
+        },
+        {
+          "k": 7,
+          "screenedBytes": 7760,
+          "loss": 19,
+          "counts": [
+            4139,
+            826,
+            42,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 3936,
+          "modelBytes": 7760,
+          "empBytes": 7759,
+          "capBytes": 7741,
+          "fixedBytes": 7758
+        },
+        {
+          "k": 8,
+          "screenedBytes": 7765,
+          "loss": 24,
+          "counts": [
+            4140,
+            583,
+            17,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 7765,
+          "empBytes": 7765,
+          "capBytes": 7741,
+          "fixedBytes": 7765
+        }
+      ]
+    },
+    {
+      "id": "T08_02",
+      "split": "test",
+      "M": 0.6864108737936745,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 18950,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 18950,
+          "empBytes": 18950,
+          "capBytes": 18950,
+          "fixedBytes": 18950
+        },
+        {
+          "k": 2,
+          "screenedBytes": 16114,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "win": 1598,
+          "emp": 1598,
+          "modelBytes": 16114,
+          "empBytes": 16114,
+          "capBytes": 16114,
+          "fixedBytes": 16114
+        },
+        {
+          "k": 3,
+          "screenedBytes": 14478,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            966,
+            443,
+            333
+          ],
+          "win": 2815,
+          "emp": 2369,
+          "modelBytes": 14545,
+          "empBytes": 14478,
+          "capBytes": 14478,
+          "fixedBytes": 14478
+        },
+        {
+          "k": 4,
+          "screenedBytes": 13273,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            2149,
+            82,
+            37
+          ],
+          "win": 2999,
+          "emp": 3823,
+          "modelBytes": 13408,
+          "empBytes": 13273,
+          "capBytes": 13273,
+          "fixedBytes": 13273
+        },
+        {
+          "k": 5,
+          "screenedBytes": 12422,
+          "loss": 3,
+          "counts": [
+            3845,
+            3845,
+            2606,
+            8,
+            2
+          ],
+          "win": 3713,
+          "emp": 3855,
+          "modelBytes": 12422,
+          "empBytes": 12419,
+          "capBytes": 12419,
+          "fixedBytes": 12419
+        },
+        {
+          "k": 6,
+          "screenedBytes": 11840,
+          "loss": 0,
+          "counts": [
+            4111,
+            4111,
+            2341,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 4082,
+          "modelBytes": 11840,
+          "empBytes": 11840,
+          "capBytes": 11840,
+          "fixedBytes": 11840
+        },
+        {
+          "k": 7,
+          "screenedBytes": 11397,
+          "loss": 0,
+          "counts": [
+            4139,
+            4139,
+            1879,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 4087,
+          "modelBytes": 11397,
+          "empBytes": 11397,
+          "capBytes": 11397,
+          "fixedBytes": 11397
+        },
+        {
+          "k": 8,
+          "screenedBytes": 10972,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            1394,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 10972,
+          "empBytes": 10972,
+          "capBytes": 10972,
+          "fixedBytes": 10972
+        }
+      ]
+    },
+    {
+      "id": "T09_02",
+      "split": "test",
+      "M": 0.29373921517560464,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 23860,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 23860,
+          "empBytes": 23860,
+          "capBytes": 23860,
+          "fixedBytes": 23860
+        },
+        {
+          "k": 2,
+          "screenedBytes": 21744,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            93,
+            65,
+            58
+          ],
+          "win": 1060,
+          "emp": 1060,
+          "modelBytes": 21744,
+          "empBytes": 21744,
+          "capBytes": 21744,
+          "fixedBytes": 21744
+        },
+        {
+          "k": 3,
+          "screenedBytes": 20396,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            679,
+            169,
+            116
+          ],
+          "win": 3124,
+          "emp": 2201,
+          "modelBytes": 20433,
+          "empBytes": 20407,
+          "capBytes": 20396,
+          "fixedBytes": 20396
+        },
+        {
+          "k": 4,
+          "screenedBytes": 19349,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            1345,
+            7,
+            3
+          ],
+          "win": 2999,
+          "emp": 2999,
+          "modelBytes": 19349,
+          "empBytes": 19349,
+          "capBytes": 19349,
+          "fixedBytes": 19349
+        },
+        {
+          "k": 5,
+          "screenedBytes": 18448,
+          "loss": 0,
+          "counts": [
+            3845,
+            3845,
+            1448,
+            1,
+            1
+          ],
+          "win": 3855,
+          "emp": 3855,
+          "modelBytes": 18448,
+          "empBytes": 18448,
+          "capBytes": 18448,
+          "fixedBytes": 18448
+        },
+        {
+          "k": 6,
+          "screenedBytes": 17872,
+          "loss": 6,
+          "counts": [
+            4111,
+            4111,
+            1089,
+            1,
+            1
+          ],
+          "win": 3715,
+          "emp": 3703,
+          "modelBytes": 17872,
+          "empBytes": 17866,
+          "capBytes": 17866,
+          "fixedBytes": 17866
+        },
+        {
+          "k": 7,
+          "screenedBytes": 17327,
+          "loss": 6,
+          "counts": [
+            4139,
+            4139,
+            644,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 4025,
+          "modelBytes": 17327,
+          "empBytes": 17321,
+          "capBytes": 17321,
+          "fixedBytes": 17321
+        },
+        {
+          "k": 8,
+          "screenedBytes": 16791,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            324,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 16791,
+          "empBytes": 16791,
+          "capBytes": 16791,
+          "fixedBytes": 16791
+        }
+      ]
+    },
+    {
+      "id": "T12_02",
+      "split": "test",
+      "M": 0.000018104935131324496,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 26953,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 26953,
+          "empBytes": 26953,
+          "capBytes": 26953,
+          "fixedBytes": 26953
+        },
+        {
+          "k": 2,
+          "screenedBytes": 26936,
+          "loss": 5,
+          "counts": [
+            128,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 1598,
+          "emp": 1578,
+          "modelBytes": 26936,
+          "empBytes": 26932,
+          "capBytes": 26931,
+          "fixedBytes": 26931
+        },
+        {
+          "k": 3,
+          "screenedBytes": 26937,
+          "loss": 6,
+          "counts": [
+            1094,
+            2,
+            1,
+            1,
+            1
+          ],
+          "win": 1604,
+          "emp": 2369,
+          "modelBytes": 26937,
+          "empBytes": 26933,
+          "capBytes": 26931,
+          "fixedBytes": 26932
+        },
+        {
+          "k": 4,
+          "screenedBytes": 26937,
+          "loss": 6,
+          "counts": [
+            2795,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 2387,
+          "emp": 3654,
+          "modelBytes": 26937,
+          "empBytes": 26934,
+          "capBytes": 26931,
+          "fixedBytes": 26934
+        },
+        {
+          "k": 5,
+          "screenedBytes": 26940,
+          "loss": 9,
+          "counts": [
+            3845,
+            2,
+            1,
+            1,
+            1
+          ],
+          "win": 2388,
+          "emp": 3658,
+          "modelBytes": 26940,
+          "empBytes": 26938,
+          "capBytes": 26931,
+          "fixedBytes": 26938
+        },
+        {
+          "k": 6,
+          "screenedBytes": 26944,
+          "loss": 13,
+          "counts": [
+            4111,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 3703,
+          "emp": 3832,
+          "modelBytes": 26944,
+          "empBytes": 26945,
+          "capBytes": 26931,
+          "fixedBytes": 26942
+        },
+        {
+          "k": 7,
+          "screenedBytes": 26948,
+          "loss": 17,
+          "counts": [
+            4139,
+            2,
+            2,
+            1,
+            1
+          ],
+          "win": 3730,
+          "emp": 3884,
+          "modelBytes": 26948,
+          "empBytes": 26950,
+          "capBytes": 26931,
+          "fixedBytes": 26948
+        },
+        {
+          "k": 8,
+          "screenedBytes": 26955,
+          "loss": 24,
+          "counts": [
+            4140,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 26955,
+          "empBytes": 26955,
+          "capBytes": 26931,
+          "fixedBytes": 26955
+        }
+      ]
+    },
+    {
+      "id": "T12_03",
+      "split": "test",
+      "M": 0.6433019158103532,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 30799,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 30799,
+          "empBytes": 30799,
+          "capBytes": 30799,
+          "fixedBytes": 30799
+        },
+        {
+          "k": 2,
+          "screenedBytes": 26422,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "win": 1598,
+          "emp": 1598,
+          "modelBytes": 26422,
+          "empBytes": 26422,
+          "capBytes": 26422,
+          "fixedBytes": 26422
+        },
+        {
+          "k": 3,
+          "screenedBytes": 24051,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            968,
+            462,
+            357
+          ],
+          "win": 2201,
+          "emp": 3124,
+          "modelBytes": 24068,
+          "empBytes": 24051,
+          "capBytes": 24051,
+          "fixedBytes": 24051
+        },
+        {
+          "k": 4,
+          "screenedBytes": 22189,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            2144,
+            93,
+            40
+          ],
+          "win": 2999,
+          "emp": 3851,
+          "modelBytes": 22189,
+          "empBytes": 22205,
+          "capBytes": 22189,
+          "fixedBytes": 22189
+        },
+        {
+          "k": 5,
+          "screenedBytes": 20655,
+          "loss": 29,
+          "counts": [
+            3845,
+            3845,
+            2536,
+            5,
+            1
+          ],
+          "win": 3713,
+          "emp": 3855,
+          "modelBytes": 20655,
+          "empBytes": 20626,
+          "capBytes": 20626,
+          "fixedBytes": 20626
+        },
+        {
+          "k": 6,
+          "screenedBytes": 19681,
+          "loss": 0,
+          "counts": [
+            4111,
+            4111,
+            2230,
+            2,
+            1
+          ],
+          "win": 4023,
+          "emp": 4023,
+          "modelBytes": 19681,
+          "empBytes": 19681,
+          "capBytes": 19681,
+          "fixedBytes": 19681
+        },
+        {
+          "k": 7,
+          "screenedBytes": 18892,
+          "loss": 0,
+          "counts": [
+            4139,
+            4139,
+            1734,
+            1,
+            1
+          ],
+          "win": 4025,
+          "emp": 4134,
+          "modelBytes": 18892,
+          "empBytes": 18896,
+          "capBytes": 18892,
+          "fixedBytes": 18892
+        },
+        {
+          "k": 8,
+          "screenedBytes": 18107,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            1185,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 18107,
+          "empBytes": 18107,
+          "capBytes": 18107,
+          "fixedBytes": 18107
+        }
+      ]
+    },
+    {
+      "id": "T12_04",
+      "split": "test",
+      "M": 0.5116338754254524,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 25847,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 25847,
+          "empBytes": 25847,
+          "capBytes": 25847,
+          "fixedBytes": 25847
+        },
+        {
+          "k": 2,
+          "screenedBytes": 22609,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            120,
+            89,
+            83
+          ],
+          "win": 1598,
+          "emp": 2483,
+          "modelBytes": 22609,
+          "empBytes": 22635,
+          "capBytes": 22609,
+          "fixedBytes": 22609
+        },
+        {
+          "k": 3,
+          "screenedBytes": 20789,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            828,
+            292,
+            208
+          ],
+          "win": 2396,
+          "emp": 3124,
+          "modelBytes": 20825,
+          "empBytes": 20789,
+          "capBytes": 20789,
+          "fixedBytes": 20789
+        },
+        {
+          "k": 4,
+          "screenedBytes": 19435,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            1875,
+            33,
+            15
+          ],
+          "win": 2999,
+          "emp": 3851,
+          "modelBytes": 19486,
+          "empBytes": 19440,
+          "capBytes": 19435,
+          "fixedBytes": 19435
+        },
+        {
+          "k": 5,
+          "screenedBytes": 18395,
+          "loss": 1,
+          "counts": [
+            3845,
+            3845,
+            2219,
+            2,
+            1
+          ],
+          "win": 3855,
+          "emp": 3855,
+          "modelBytes": 18395,
+          "empBytes": 18395,
+          "capBytes": 18394,
+          "fixedBytes": 18394
+        },
+        {
+          "k": 6,
+          "screenedBytes": 17753,
+          "loss": 4,
+          "counts": [
+            4111,
+            4111,
+            1891,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 3703,
+          "modelBytes": 17753,
+          "empBytes": 17760,
+          "capBytes": 17749,
+          "fixedBytes": 17749
+        },
+        {
+          "k": 7,
+          "screenedBytes": 17227,
+          "loss": 21,
+          "counts": [
+            4139,
+            4139,
+            1418,
+            1,
+            1
+          ],
+          "win": 4134,
+          "emp": 4025,
+          "modelBytes": 17227,
+          "empBytes": 17217,
+          "capBytes": 17206,
+          "fixedBytes": 17206
+        },
+        {
+          "k": 8,
+          "screenedBytes": 16680,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            950,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 16680,
+          "empBytes": 16680,
+          "capBytes": 16680,
+          "fixedBytes": 16680
+        }
+      ]
+    },
+    {
+      "id": "T17_02",
+      "split": "test",
+      "M": 0.18993307393322234,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 20342,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 20342,
+          "empBytes": 20342,
+          "capBytes": 20342,
+          "fixedBytes": 20342
+        },
+        {
+          "k": 2,
+          "screenedBytes": 18785,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            57,
+            28,
+            18
+          ],
+          "win": 2161,
+          "emp": 1598,
+          "modelBytes": 18804,
+          "empBytes": 18785,
+          "capBytes": 18785,
+          "fixedBytes": 18785
+        },
+        {
+          "k": 3,
+          "screenedBytes": 17958,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            529,
+            70,
+            26
+          ],
+          "win": 3124,
+          "emp": 3113,
+          "modelBytes": 18008,
+          "empBytes": 17958,
+          "capBytes": 17958,
+          "fixedBytes": 17958
+        },
+        {
+          "k": 4,
+          "screenedBytes": 17331,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            1131,
+            9,
+            9
+          ],
+          "win": 2999,
+          "emp": 3823,
+          "modelBytes": 17430,
+          "empBytes": 17331,
+          "capBytes": 17331,
+          "fixedBytes": 17331
+        },
+        {
+          "k": 5,
+          "screenedBytes": 16972,
+          "loss": 0,
+          "counts": [
+            3845,
+            3809,
+            1140,
+            2,
+            1
+          ],
+          "win": 3855,
+          "emp": 3855,
+          "modelBytes": 16972,
+          "empBytes": 16972,
+          "capBytes": 16972,
+          "fixedBytes": 16972
+        },
+        {
+          "k": 6,
+          "screenedBytes": 16743,
+          "loss": 0,
+          "counts": [
+            4111,
+            3974,
+            816,
+            4,
+            1
+          ],
+          "win": 4082,
+          "emp": 4023,
+          "modelBytes": 16743,
+          "empBytes": 16746,
+          "capBytes": 16743,
+          "fixedBytes": 16743
+        },
+        {
+          "k": 7,
+          "screenedBytes": 16558,
+          "loss": 0,
+          "counts": [
+            4139,
+            3873,
+            536,
+            2,
+            1
+          ],
+          "win": 4134,
+          "emp": 4134,
+          "modelBytes": 16558,
+          "empBytes": 16558,
+          "capBytes": 16558,
+          "fixedBytes": 16558
+        },
+        {
+          "k": 8,
+          "screenedBytes": 16381,
+          "loss": 0,
+          "counts": [
+            4140,
+            3723,
+            306,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 16381,
+          "empBytes": 16381,
+          "capBytes": 16381,
+          "fixedBytes": 16381
+        }
+      ]
+    },
+    {
+      "id": "T19_02",
+      "split": "test",
+      "M": 0.0001439648097141255,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 14288,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 14288,
+          "empBytes": 14288,
+          "capBytes": 14288,
+          "fixedBytes": 14288
+        },
+        {
+          "k": 2,
+          "screenedBytes": 14261,
+          "loss": 8,
+          "counts": [
+            128,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 1598,
+          "emp": 1551,
+          "modelBytes": 14261,
+          "empBytes": 14253,
+          "capBytes": 14253,
+          "fixedBytes": 14253
+        },
+        {
+          "k": 3,
+          "screenedBytes": 14250,
+          "loss": 7,
+          "counts": [
+            1094,
+            4,
+            2,
+            1,
+            1
+          ],
+          "win": 1606,
+          "emp": 3617,
+          "modelBytes": 14250,
+          "empBytes": 14245,
+          "capBytes": 14243,
+          "fixedBytes": 14243
+        },
+        {
+          "k": 4,
+          "screenedBytes": 14251,
+          "loss": 8,
+          "counts": [
+            2795,
+            3,
+            1,
+            1,
+            1
+          ],
+          "win": 3204,
+          "emp": 3858,
+          "modelBytes": 14251,
+          "empBytes": 14246,
+          "capBytes": 14243,
+          "fixedBytes": 14244
+        },
+        {
+          "k": 5,
+          "screenedBytes": 14252,
+          "loss": 9,
+          "counts": [
+            3845,
+            9,
+            4,
+            1,
+            1
+          ],
+          "win": 3205,
+          "emp": 3878,
+          "modelBytes": 14252,
+          "empBytes": 14251,
+          "capBytes": 14243,
+          "fixedBytes": 14247
+        },
+        {
+          "k": 6,
+          "screenedBytes": 14253,
+          "loss": 10,
+          "counts": [
+            4111,
+            4,
+            3,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 3879,
+          "modelBytes": 14253,
+          "empBytes": 14252,
+          "capBytes": 14243,
+          "fixedBytes": 14250
+        },
+        {
+          "k": 7,
+          "screenedBytes": 14256,
+          "loss": 13,
+          "counts": [
+            4139,
+            4,
+            4,
+            1,
+            1
+          ],
+          "win": 4134,
+          "emp": 4134,
+          "modelBytes": 14256,
+          "empBytes": 14256,
+          "capBytes": 14243,
+          "fixedBytes": 14255
+        },
+        {
+          "k": 8,
+          "screenedBytes": 14260,
+          "loss": 17,
+          "counts": [
+            4140,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 14260,
+          "empBytes": 14260,
+          "capBytes": 14243,
+          "fixedBytes": 14260
+        }
+      ]
+    },
+    {
+      "id": "T20_02",
+      "split": "test",
+      "M": 0.000004611528043652058,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 17757,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 17757,
+          "empBytes": 17757,
+          "capBytes": 17757,
+          "fixedBytes": 17757
+        },
+        {
+          "k": 2,
+          "screenedBytes": 17759,
+          "loss": 10,
+          "counts": [
+            128,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 1060,
+          "emp": 877,
+          "modelBytes": 17759,
+          "empBytes": 17751,
+          "capBytes": 17749,
+          "fixedBytes": 17749
+        },
+        {
+          "k": 3,
+          "screenedBytes": 17760,
+          "loss": 12,
+          "counts": [
+            1094,
+            2,
+            1,
+            1,
+            1
+          ],
+          "win": 1068,
+          "emp": 2332,
+          "modelBytes": 17760,
+          "empBytes": 17750,
+          "capBytes": 17748,
+          "fixedBytes": 17748
+        },
+        {
+          "k": 4,
+          "screenedBytes": 17763,
+          "loss": 15,
+          "counts": [
+            2795,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 2999,
+          "emp": 2370,
+          "modelBytes": 17763,
+          "empBytes": 17754,
+          "capBytes": 17748,
+          "fixedBytes": 17752
+        },
+        {
+          "k": 5,
+          "screenedBytes": 17767,
+          "loss": 19,
+          "counts": [
+            3845,
+            3,
+            2,
+            1,
+            1
+          ],
+          "win": 3876,
+          "emp": 3628,
+          "modelBytes": 17767,
+          "empBytes": 17759,
+          "capBytes": 17748,
+          "fixedBytes": 17758
+        },
+        {
+          "k": 6,
+          "screenedBytes": 17766,
+          "loss": 18,
+          "counts": [
+            4111,
+            2,
+            1,
+            1,
+            1
+          ],
+          "win": 3877,
+          "emp": 3765,
+          "modelBytes": 17766,
+          "empBytes": 17765,
+          "capBytes": 17748,
+          "fixedBytes": 17764
+        },
+        {
+          "k": 7,
+          "screenedBytes": 17771,
+          "loss": 23,
+          "counts": [
+            4139,
+            2,
+            2,
+            1,
+            1
+          ],
+          "win": 4132,
+          "emp": 3936,
+          "modelBytes": 17771,
+          "empBytes": 17771,
+          "capBytes": 17748,
+          "fixedBytes": 17771
+        },
+        {
+          "k": 8,
+          "screenedBytes": 17778,
+          "loss": 30,
+          "counts": [
+            4140,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 17778,
+          "empBytes": 17778,
+          "capBytes": 17748,
+          "fixedBytes": 17778
+        }
+      ]
+    },
+    {
+      "id": "C01_02",
+      "split": "control",
+      "M": 0.0000010508087322502746,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 16252,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 16252,
+          "empBytes": 16252,
+          "capBytes": 16252,
+          "fixedBytes": 16252
+        },
+        {
+          "k": 2,
+          "screenedBytes": 16257,
+          "loss": 5,
+          "counts": [
+            128,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 1060,
+          "emp": 1060,
+          "modelBytes": 16257,
+          "empBytes": 16257,
+          "capBytes": 16252,
+          "fixedBytes": 16255
+        },
+        {
+          "k": 3,
+          "screenedBytes": 16262,
+          "loss": 10,
+          "counts": [
+            1094,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 1068,
+          "emp": 3325,
+          "modelBytes": 16262,
+          "empBytes": 16261,
+          "capBytes": 16252,
+          "fixedBytes": 16261
+        },
+        {
+          "k": 4,
+          "screenedBytes": 16268,
+          "loss": 16,
+          "counts": [
+            2795,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 2999,
+          "emp": 3955,
+          "modelBytes": 16268,
+          "empBytes": 16267,
+          "capBytes": 16252,
+          "fixedBytes": 16267
+        },
+        {
+          "k": 5,
+          "screenedBytes": 16275,
+          "loss": 23,
+          "counts": [
+            3845,
+            2,
+            2,
+            1,
+            1
+          ],
+          "win": 3000,
+          "emp": 3956,
+          "modelBytes": 16275,
+          "empBytes": 16274,
+          "capBytes": 16252,
+          "fixedBytes": 16273
+        },
+        {
+          "k": 6,
+          "screenedBytes": 16281,
+          "loss": 29,
+          "counts": [
+            4111,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 3877,
+          "emp": 4037,
+          "modelBytes": 16281,
+          "empBytes": 16280,
+          "capBytes": 16252,
+          "fixedBytes": 16280
+        },
+        {
+          "k": 7,
+          "screenedBytes": 16288,
+          "loss": 36,
+          "counts": [
+            4139,
+            2,
+            2,
+            1,
+            1
+          ],
+          "win": 4132,
+          "emp": 4087,
+          "modelBytes": 16288,
+          "empBytes": 16288,
+          "capBytes": 16252,
+          "fixedBytes": 16287
+        },
+        {
+          "k": 8,
+          "screenedBytes": 16295,
+          "loss": 43,
+          "counts": [
+            4140,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 16295,
+          "empBytes": 16295,
+          "capBytes": 16252,
+          "fixedBytes": 16295
+        }
+      ]
+    },
+    {
+      "id": "C02_02",
+      "split": "control",
+      "M": 0.0000018484784563010948,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 15442,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 15442,
+          "empBytes": 15442,
+          "capBytes": 15442,
+          "fixedBytes": 15442
+        },
+        {
+          "k": 2,
+          "screenedBytes": 15445,
+          "loss": 3,
+          "counts": [
+            128,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 1598,
+          "emp": 1578,
+          "modelBytes": 15445,
+          "empBytes": 15443,
+          "capBytes": 15442,
+          "fixedBytes": 15443
+        },
+        {
+          "k": 3,
+          "screenedBytes": 15451,
+          "loss": 9,
+          "counts": [
+            1094,
+            2,
+            1,
+            1,
+            1
+          ],
+          "win": 3068,
+          "emp": 3466,
+          "modelBytes": 15451,
+          "empBytes": 15447,
+          "capBytes": 15442,
+          "fixedBytes": 15447
+        },
+        {
+          "k": 4,
+          "screenedBytes": 15457,
+          "loss": 15,
+          "counts": [
+            2795,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 3204,
+          "emp": 3823,
+          "modelBytes": 15457,
+          "empBytes": 15454,
+          "capBytes": 15442,
+          "fixedBytes": 15453
+        },
+        {
+          "k": 5,
+          "screenedBytes": 15462,
+          "loss": 20,
+          "counts": [
+            3845,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4081,
+          "emp": 3800,
+          "modelBytes": 15462,
+          "empBytes": 15461,
+          "capBytes": 15442,
+          "fixedBytes": 15459
+        },
+        {
+          "k": 6,
+          "screenedBytes": 15468,
+          "loss": 26,
+          "counts": [
+            4111,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 3815,
+          "modelBytes": 15468,
+          "empBytes": 15467,
+          "capBytes": 15442,
+          "fixedBytes": 15466
+        },
+        {
+          "k": 7,
+          "screenedBytes": 15475,
+          "loss": 33,
+          "counts": [
+            4139,
+            2,
+            2,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 3817,
+          "modelBytes": 15475,
+          "empBytes": 15474,
+          "capBytes": 15442,
+          "fixedBytes": 15473
+        },
+        {
+          "k": 8,
+          "screenedBytes": 15481,
+          "loss": 39,
+          "counts": [
+            4140,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 15481,
+          "empBytes": 15481,
+          "capBytes": 15442,
+          "fixedBytes": 15481
+        }
+      ]
+    },
+    {
+      "id": "X02_02",
+      "split": "transfer",
+      "M": 0.3508137538772944,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 14961,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 14961,
+          "empBytes": 14961,
+          "capBytes": 14961,
+          "fixedBytes": 14961
+        },
+        {
+          "k": 2,
+          "screenedBytes": 13403,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            78,
+            55,
+            48
+          ],
+          "win": 2161,
+          "emp": 2483,
+          "modelBytes": 13436,
+          "empBytes": 13405,
+          "capBytes": 13403,
+          "fixedBytes": 13403
+        },
+        {
+          "k": 3,
+          "screenedBytes": 12497,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            671,
+            173,
+            113
+          ],
+          "win": 2815,
+          "emp": 2815,
+          "modelBytes": 12515,
+          "empBytes": 12515,
+          "capBytes": 12497,
+          "fixedBytes": 12497
+        },
+        {
+          "k": 4,
+          "screenedBytes": 11775,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            1597,
+            19,
+            12
+          ],
+          "win": 2999,
+          "emp": 3823,
+          "modelBytes": 11873,
+          "empBytes": 11775,
+          "capBytes": 11775,
+          "fixedBytes": 11775
+        },
+        {
+          "k": 5,
+          "screenedBytes": 11290,
+          "loss": 0,
+          "counts": [
+            3845,
+            3845,
+            1793,
+            1,
+            1
+          ],
+          "win": 3855,
+          "emp": 3855,
+          "modelBytes": 11290,
+          "empBytes": 11290,
+          "capBytes": 11290,
+          "fixedBytes": 11290
+        },
+        {
+          "k": 6,
+          "screenedBytes": 10987,
+          "loss": 0,
+          "counts": [
+            4111,
+            4111,
+            1419,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 4082,
+          "modelBytes": 10987,
+          "empBytes": 10987,
+          "capBytes": 10987,
+          "fixedBytes": 10987
+        },
+        {
+          "k": 7,
+          "screenedBytes": 10746,
+          "loss": 0,
+          "counts": [
+            4139,
+            4139,
+            978,
+            1,
+            1
+          ],
+          "win": 4134,
+          "emp": 4134,
+          "modelBytes": 10746,
+          "empBytes": 10746,
+          "capBytes": 10746,
+          "fixedBytes": 10746
+        },
+        {
+          "k": 8,
+          "screenedBytes": 10506,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            623,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 10506,
+          "empBytes": 10506,
+          "capBytes": 10506,
+          "fixedBytes": 10506
+        }
+      ]
+    },
+    {
+      "id": "X03_02",
+      "split": "transfer",
+      "M": 0.10719458795926129,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 36883,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 36883,
+          "empBytes": 36883,
+          "capBytes": 36883,
+          "fixedBytes": 36883
+        },
+        {
+          "k": 2,
+          "screenedBytes": 34017,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            38,
+            12,
+            4
+          ],
+          "win": 2161,
+          "emp": 2161,
+          "modelBytes": 34017,
+          "empBytes": 34017,
+          "capBytes": 34017,
+          "fixedBytes": 34017
+        },
+        {
+          "k": 3,
+          "screenedBytes": 33184,
+          "loss": 220,
+          "counts": [
+            1094,
+            991,
+            381,
+            25,
+            8
+          ],
+          "win": 2396,
+          "emp": 3466,
+          "modelBytes": 33245,
+          "empBytes": 32964,
+          "capBytes": 32964,
+          "fixedBytes": 32964
+        },
+        {
+          "k": 4,
+          "screenedBytes": 32390,
+          "loss": 0,
+          "counts": [
+            2795,
+            2311,
+            816,
+            9,
+            9
+          ],
+          "win": 2999,
+          "emp": 3823,
+          "modelBytes": 32616,
+          "empBytes": 32390,
+          "capBytes": 32390,
+          "fixedBytes": 32390
+        },
+        {
+          "k": 5,
+          "screenedBytes": 32232,
+          "loss": 17,
+          "counts": [
+            3845,
+            3060,
+            793,
+            1,
+            1
+          ],
+          "win": 3713,
+          "emp": 3827,
+          "modelBytes": 32232,
+          "empBytes": 32215,
+          "capBytes": 32215,
+          "fixedBytes": 32215
+        },
+        {
+          "k": 6,
+          "screenedBytes": 32047,
+          "loss": 0,
+          "counts": [
+            4111,
+            3226,
+            538,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 3931,
+          "modelBytes": 32047,
+          "empBytes": 32055,
+          "capBytes": 32047,
+          "fixedBytes": 32047
+        },
+        {
+          "k": 7,
+          "screenedBytes": 31948,
+          "loss": 18,
+          "counts": [
+            4139,
+            3208,
+            361,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 4052,
+          "modelBytes": 31948,
+          "empBytes": 31930,
+          "capBytes": 31930,
+          "fixedBytes": 31930
+        },
+        {
+          "k": 8,
+          "screenedBytes": 31854,
+          "loss": 0,
+          "counts": [
+            4140,
+            3158,
+            228,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 31854,
+          "empBytes": 31854,
+          "capBytes": 31854,
+          "fixedBytes": 31854
+        }
+      ]
+    },
+    {
+      "id": "X04_02",
+      "split": "transfer",
+      "M": 2.154284927367378,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 75869,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 75869,
+          "empBytes": 75869,
+          "capBytes": 75869,
+          "fixedBytes": 75869
+        },
+        {
+          "k": 2,
+          "screenedBytes": 53596,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "win": 1598,
+          "emp": 1598,
+          "modelBytes": 53596,
+          "empBytes": 53596,
+          "capBytes": 53596,
+          "fixedBytes": 53596
+        },
+        {
+          "k": 3,
+          "screenedBytes": 40812,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            1094,
+            1094,
+            1094
+          ],
+          "win": 2201,
+          "emp": 2815,
+          "modelBytes": 40812,
+          "empBytes": 40812,
+          "capBytes": 40812,
+          "fixedBytes": 40812
+        },
+        {
+          "k": 4,
+          "screenedBytes": 31545,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            2795,
+            1351,
+            1171
+          ],
+          "win": 2999,
+          "emp": 2999,
+          "modelBytes": 31545,
+          "empBytes": 31545,
+          "capBytes": 31545,
+          "fixedBytes": 31545
+        },
+        {
+          "k": 5,
+          "screenedBytes": 24376,
+          "loss": 0,
+          "counts": [
+            3845,
+            3845,
+            3827,
+            227,
+            168
+          ],
+          "win": 3713,
+          "emp": 3855,
+          "modelBytes": 24376,
+          "empBytes": 24382,
+          "capBytes": 24376,
+          "fixedBytes": 24376
+        },
+        {
+          "k": 6,
+          "screenedBytes": 19234,
+          "loss": 0,
+          "counts": [
+            4111,
+            4111,
+            4016,
+            24,
+            19
+          ],
+          "win": 4082,
+          "emp": 4082,
+          "modelBytes": 19234,
+          "empBytes": 19234,
+          "capBytes": 19234,
+          "fixedBytes": 19234
+        },
+        {
+          "k": 7,
+          "screenedBytes": 14621,
+          "loss": 0,
+          "counts": [
+            4139,
+            4139,
+            3931,
+            4,
+            2
+          ],
+          "win": 4052,
+          "emp": 4052,
+          "modelBytes": 14621,
+          "empBytes": 14621,
+          "capBytes": 14621,
+          "fixedBytes": 14621
+        },
+        {
+          "k": 8,
+          "screenedBytes": 11102,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            3770,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 11102,
+          "empBytes": 11102,
+          "capBytes": 11102,
+          "fixedBytes": 11102
+        }
+      ]
+    },
+    {
+      "id": "X05_02",
+      "split": "transfer",
+      "M": 0.0731002183169418,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 13939,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 13939,
+          "empBytes": 13939,
+          "capBytes": 13939,
+          "fixedBytes": 13939
+        },
+        {
+          "k": 2,
+          "screenedBytes": 13222,
+          "loss": 0,
+          "counts": [
+            128,
+            106,
+            35,
+            10,
+            4
+          ],
+          "win": 2161,
+          "emp": 2228,
+          "modelBytes": 13227,
+          "empBytes": 13230,
+          "capBytes": 13222,
+          "fixedBytes": 13222
+        },
+        {
+          "k": 3,
+          "screenedBytes": 12825,
+          "loss": 73,
+          "counts": [
+            1094,
+            792,
+            319,
+            18,
+            13
+          ],
+          "win": 2396,
+          "emp": 3466,
+          "modelBytes": 12909,
+          "empBytes": 12752,
+          "capBytes": 12752,
+          "fixedBytes": 12752
+        },
+        {
+          "k": 4,
+          "screenedBytes": 12528,
+          "loss": 0,
+          "counts": [
+            2795,
+            2077,
+            627,
+            16,
+            11
+          ],
+          "win": 3823,
+          "emp": 3823,
+          "modelBytes": 12536,
+          "empBytes": 12536,
+          "capBytes": 12528,
+          "fixedBytes": 12528
+        },
+        {
+          "k": 5,
+          "screenedBytes": 12395,
+          "loss": 10,
+          "counts": [
+            3845,
+            2924,
+            509,
+            1,
+            1
+          ],
+          "win": 3713,
+          "emp": 3713,
+          "modelBytes": 12395,
+          "empBytes": 12395,
+          "capBytes": 12385,
+          "fixedBytes": 12385
+        },
+        {
+          "k": 6,
+          "screenedBytes": 12299,
+          "loss": 16,
+          "counts": [
+            4111,
+            3043,
+            338,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 3715,
+          "modelBytes": 12299,
+          "empBytes": 12290,
+          "capBytes": 12283,
+          "fixedBytes": 12283
+        },
+        {
+          "k": 7,
+          "screenedBytes": 12221,
+          "loss": 14,
+          "counts": [
+            4139,
+            2910,
+            191,
+            1,
+            1
+          ],
+          "win": 4134,
+          "emp": 4087,
+          "modelBytes": 12221,
+          "empBytes": 12214,
+          "capBytes": 12207,
+          "fixedBytes": 12207
+        },
+        {
+          "k": 8,
+          "screenedBytes": 12136,
+          "loss": 0,
+          "counts": [
+            4140,
+            2684,
+            82,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 12136,
+          "empBytes": 12136,
+          "capBytes": 12136,
+          "fixedBytes": 12136
+        }
+      ]
+    },
+    {
+      "id": "X06_02",
+      "split": "transfer",
+      "M": 0.03915154154610234,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 130018,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 130018,
+          "empBytes": 130018,
+          "capBytes": 130018,
+          "fixedBytes": 130018
+        },
+        {
+          "k": 2,
+          "screenedBytes": 125938,
+          "loss": 0,
+          "counts": [
+            128,
+            120,
+            30,
+            10,
+            6
+          ],
+          "win": 1598,
+          "emp": 2161,
+          "modelBytes": 126024,
+          "empBytes": 125938,
+          "capBytes": 125938,
+          "fixedBytes": 125938
+        },
+        {
+          "k": 3,
+          "screenedBytes": 123518,
+          "loss": 48,
+          "counts": [
+            1094,
+            849,
+            155,
+            22,
+            20
+          ],
+          "win": 2815,
+          "emp": 3113,
+          "modelBytes": 123518,
+          "empBytes": 123470,
+          "capBytes": 123470,
+          "fixedBytes": 123470
+        },
+        {
+          "k": 4,
+          "screenedBytes": 121750,
+          "loss": 372,
+          "counts": [
+            2795,
+            1779,
+            198,
+            1,
+            1
+          ],
+          "win": 2999,
+          "emp": 3823,
+          "modelBytes": 121750,
+          "empBytes": 121378,
+          "capBytes": 121378,
+          "fixedBytes": 121378
+        },
+        {
+          "k": 5,
+          "screenedBytes": 119960,
+          "loss": 0,
+          "counts": [
+            3845,
+            2007,
+            191,
+            1,
+            1
+          ],
+          "win": 3855,
+          "emp": 3855,
+          "modelBytes": 119960,
+          "empBytes": 119960,
+          "capBytes": 119960,
+          "fixedBytes": 119960
+        },
+        {
+          "k": 6,
+          "screenedBytes": 119038,
+          "loss": 0,
+          "counts": [
+            4111,
+            1593,
+            132,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 4082,
+          "modelBytes": 119038,
+          "empBytes": 119038,
+          "capBytes": 119038,
+          "fixedBytes": 119038
+        },
+        {
+          "k": 7,
+          "screenedBytes": 118239,
+          "loss": 0,
+          "counts": [
+            4139,
+            1081,
+            58,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 4087,
+          "modelBytes": 118239,
+          "empBytes": 118239,
+          "capBytes": 118239,
+          "fixedBytes": 118239
+        },
+        {
+          "k": 8,
+          "screenedBytes": 117450,
+          "loss": 0,
+          "counts": [
+            4140,
+            646,
+            13,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 117450,
+          "empBytes": 117450,
+          "capBytes": 117450,
+          "fixedBytes": 117450
+        }
+      ]
+    },
+    {
+      "id": "X07_02",
+      "split": "transfer",
+      "M": 0.9686654765170291,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 21550,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 21550,
+          "empBytes": 21550,
+          "capBytes": 21550,
+          "fixedBytes": 21550
+        },
+        {
+          "k": 2,
+          "screenedBytes": 17258,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            128,
+            108,
+            104
+          ],
+          "win": 2161,
+          "emp": 1598,
+          "modelBytes": 17290,
+          "empBytes": 17258,
+          "capBytes": 17258,
+          "fixedBytes": 17258
+        },
+        {
+          "k": 3,
+          "screenedBytes": 14989,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            895,
+            528,
+            361
+          ],
+          "win": 3124,
+          "emp": 2369,
+          "modelBytes": 15189,
+          "empBytes": 14989,
+          "capBytes": 14989,
+          "fixedBytes": 14989
+        },
+        {
+          "k": 4,
+          "screenedBytes": 13294,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            2154,
+            234,
+            107
+          ],
+          "win": 3823,
+          "emp": 3823,
+          "modelBytes": 13299,
+          "empBytes": 13299,
+          "capBytes": 13294,
+          "fixedBytes": 13294
+        },
+        {
+          "k": 5,
+          "screenedBytes": 12314,
+          "loss": 29,
+          "counts": [
+            3845,
+            3845,
+            2949,
+            18,
+            12
+          ],
+          "win": 3855,
+          "emp": 3855,
+          "modelBytes": 12314,
+          "empBytes": 12314,
+          "capBytes": 12285,
+          "fixedBytes": 12285
+        },
+        {
+          "k": 6,
+          "screenedBytes": 11691,
+          "loss": 23,
+          "counts": [
+            4111,
+            4111,
+            3079,
+            8,
+            1
+          ],
+          "win": 4082,
+          "emp": 3715,
+          "modelBytes": 11691,
+          "empBytes": 11668,
+          "capBytes": 11668,
+          "fixedBytes": 11668
+        },
+        {
+          "k": 7,
+          "screenedBytes": 11189,
+          "loss": 23,
+          "counts": [
+            4139,
+            4139,
+            2964,
+            3,
+            1
+          ],
+          "win": 4087,
+          "emp": 3730,
+          "modelBytes": 11189,
+          "empBytes": 11166,
+          "capBytes": 11166,
+          "fixedBytes": 11166
+        },
+        {
+          "k": 8,
+          "screenedBytes": 10687,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            2727,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 10687,
+          "empBytes": 10687,
+          "capBytes": 10687,
+          "fixedBytes": 10687
+        }
+      ]
+    },
+    {
+      "id": "X08_02",
+      "split": "transfer",
+      "M": 0.5480043434803883,
+      "stats": [
+        {
+          "k": 1,
+          "screenedBytes": 15810,
+          "loss": 0,
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "win": 0,
+          "emp": 0,
+          "modelBytes": 15810,
+          "empBytes": 15810,
+          "capBytes": 15810,
+          "fixedBytes": 15810
+        },
+        {
+          "k": 2,
+          "screenedBytes": 13230,
+          "loss": 0,
+          "counts": [
+            128,
+            128,
+            77,
+            63,
+            56
+          ],
+          "win": 2161,
+          "emp": 2161,
+          "modelBytes": 13230,
+          "empBytes": 13230,
+          "capBytes": 13230,
+          "fixedBytes": 13230
+        },
+        {
+          "k": 3,
+          "screenedBytes": 11963,
+          "loss": 0,
+          "counts": [
+            1094,
+            1094,
+            722,
+            289,
+            194
+          ],
+          "win": 2201,
+          "emp": 3466,
+          "modelBytes": 12305,
+          "empBytes": 11963,
+          "capBytes": 11963,
+          "fixedBytes": 11963
+        },
+        {
+          "k": 4,
+          "screenedBytes": 11281,
+          "loss": 0,
+          "counts": [
+            2795,
+            2795,
+            1972,
+            61,
+            34
+          ],
+          "win": 3851,
+          "emp": 3823,
+          "modelBytes": 11452,
+          "empBytes": 11293,
+          "capBytes": 11281,
+          "fixedBytes": 11281
+        },
+        {
+          "k": 5,
+          "screenedBytes": 10946,
+          "loss": 0,
+          "counts": [
+            3845,
+            3845,
+            2530,
+            4,
+            1
+          ],
+          "win": 3713,
+          "emp": 3713,
+          "modelBytes": 10946,
+          "empBytes": 10946,
+          "capBytes": 10946,
+          "fixedBytes": 10946
+        },
+        {
+          "k": 6,
+          "screenedBytes": 10712,
+          "loss": 10,
+          "counts": [
+            4111,
+            4111,
+            2377,
+            1,
+            1
+          ],
+          "win": 4082,
+          "emp": 4023,
+          "modelBytes": 10712,
+          "empBytes": 10702,
+          "capBytes": 10702,
+          "fixedBytes": 10702
+        },
+        {
+          "k": 7,
+          "screenedBytes": 10502,
+          "loss": 10,
+          "counts": [
+            4139,
+            4139,
+            1991,
+            1,
+            1
+          ],
+          "win": 4087,
+          "emp": 4025,
+          "modelBytes": 10502,
+          "empBytes": 10492,
+          "capBytes": 10492,
+          "fixedBytes": 10492
+        },
+        {
+          "k": 8,
+          "screenedBytes": 10301,
+          "loss": 0,
+          "counts": [
+            4140,
+            4140,
+            1550,
+            1,
+            1
+          ],
+          "win": 4139,
+          "emp": 4139,
+          "modelBytes": 10301,
+          "empBytes": 10301,
+          "capBytes": 10301,
+          "fixedBytes": 10301
+        }
+      ]
+    }
+  ]
+}

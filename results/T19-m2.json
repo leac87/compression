@@ -1,0 +1,36 @@
+{
+  "id": "T19",
+  "split": "test",
+  "mode": 2,
+  "model": "229d751e5e4ecd20cf21602c1071be0c494e456d0a7f14d3a8113715e918c7d3",
+  "sha": "0ad58f7f5d8bf381d7b084b03ff6a07153bc97ac07b78190c715c3b2e2f36bdd",
+  "oldSHA": "1551379d01bac883cf60b1f4938939eb1c4fa293cd206f396819c97a5f2ea595",
+  "original": 5186474,
+  "independent": 3965546,
+  "prior": 3965698,
+  "now": 3951828,
+  "gain": 13870,
+  "enc": 5311,
+  "dec": 2744,
+  "verified": true,
+  "info": [
+    {
+      "name": "T19_01.jpg",
+      "sha": "28b3fce365e8f5dc8de2b0e3bf08043a8a5635b6008883f80385957ce18bfbb1",
+      "ref": 65535,
+      "map": 0,
+      "was": 1973935,
+      "now": 1966812,
+      "gain": 7123
+    },
+    {
+      "name": "T19_02.jpg",
+      "sha": "9130cc2a664f5425dfe8902307d3c0bd0fdefeef2cebea089b7266b3fcb6dde0",
+      "ref": 65535,
+      "map": 0,
+      "was": 1991611,
+      "now": 1984864,
+      "gain": 6747
+    }
+  ]
+}

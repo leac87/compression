@@ -1,0 +1,191 @@
+{
+  "retrievedUTC": "2026-12-14T00:09:46.994Z",
+  "files": [
+    {
+      "group": "relation",
+      "path": "README.md",
+      "bytes": 7652,
+      "sha256": "a7aeaea8151fa59d097496c29661a177fbc1cf25f31803af765ec24f599c6dc6"
+    },
+    {
+      "group": "relation",
+      "path": "notes/Method.md",
+      "bytes": 6972,
+      "sha256": "5022ef4dc65ecb1f0629ef7f9bd2a402f0e5eb266987bda6e16b8732860ba3c6"
+    },
+    {
+      "group": "relation",
+      "path": "notes/Design.md",
+      "bytes": 1977,
+      "sha256": "2ebc79d2218ae6d9342cd34cdf934fe6f43e46022d3fcae6e07c6af3a56bcfb2"
+    },
+    {
+      "group": "relation",
+      "path": "notes/Matched.md",
+      "bytes": 1031,
+      "sha256": "a075c6610539a35190349861f4240744923ed43a0c37da15a9185aa5dcf46049"
+    },
+    {
+      "group": "relation",
+      "path": "notes/Lock.md",
+      "bytes": 1175,
+      "sha256": "278715883a3a756294382cd456996ffe91f553152c3da8aa4c5f4466d5723658"
+    },
+    {
+      "group": "relation",
+      "path": "notes/Update.md",
+      "bytes": 2237,
+      "sha256": "91c8d607f48e4d93f6a8b9d938013f15ec81d13fb93c0ad8503a6adbdcdea57a"
+    },
+    {
+      "group": "relation",
+      "path": "src/relation.h",
+      "bytes": 4124,
+      "sha256": "172c2ab19b12d3e922f6554a74c3d7df986b0f005b576b1e19e2f342415e82d7"
+    },
+    {
+      "group": "relation",
+      "path": "src/spatial.h",
+      "bytes": 2004,
+      "sha256": "b26e532b3cc7f7e7b6adb4f454990209b14f5352e2b2d469b70a87402d5d843a"
+    },
+    {
+      "group": "relation",
+      "path": "src/signed-v1.h",
+      "bytes": 3956,
+      "sha256": "c366f1c0df23170d803ef2956735f674d541c9aa37e15d8fe02891f9db056eee"
+    },
+    {
+      "group": "relation",
+      "path": "src/basis.h",
+      "bytes": 58717,
+      "sha256": "aa0307a365c2595b4f45f9abb8db7454de2232c12d064b081fc49b3cfb40dc5c"
+    },
+    {
+      "group": "relation",
+      "path": "src/conditional.h",
+      "bytes": 5596,
+      "sha256": "e673bf31abfedf2a91fa69096922fdf25351162e00a490a800d073c31d59578d"
+    },
+    {
+      "group": "relation",
+      "path": "scripts/adapt.mjs",
+      "bytes": 2206,
+      "sha256": "3fcd86b516a927ef2b5ef9cf6c2970b0ecf5f6322f0588bf447570b5b5c4db22"
+    },
+    {
+      "group": "relation",
+      "path": "scripts/basis.mjs",
+      "bytes": 695,
+      "sha256": "0cd6e425caaf39a4e6d0734b59c26130a3a13b1e2c67f057435063d316720090"
+    },
+    {
+      "group": "relation",
+      "path": "scripts/build.ps1",
+      "bytes": 1499,
+      "sha256": "d236953a47536067341522838316de77b31af998c93b5d8808b6da4f3f59a530"
+    },
+    {
+      "group": "relation",
+      "path": "scripts/match.mjs",
+      "bytes": 760,
+      "sha256": "1c42d4f8932720668fb85bc39d26375b7e688a7da212aa3ad64a3a32e362f2fc"
+    },
+    {
+      "group": "relation",
+      "path": "scripts/upstream.mjs",
+      "bytes": 5692,
+      "sha256": "8b2692bf4226e87801bec31e8745436338c94dd3d35f5039103c33156fd06fb8"
+    },
+    {
+      "group": "relation",
+      "path": "scripts/pja.ps1",
+      "bytes": 2880,
+      "sha256": "4f17304812efa8052184b1b32697ce7118e21672f980e870b426271f82b8d68e"
+    },
+    {
+      "group": "relation",
+      "path": "tools/pja-src.zip",
+      "bytes": 1857619,
+      "sha256": "e8067c89e73aa040397ba0de3b9d04f40b76512cfcccd67c42e0314eb71a9826"
+    },
+    {
+      "group": "relation",
+      "path": "tools/pja/pas/pjav7c_loop.h",
+      "bytes": 32056,
+      "sha256": "4d4c3cfcedc75dd3af9246876dda7947b77cf6e2a1b0c44331ee53ac931dd09f"
+    },
+    {
+      "group": "relation",
+      "path": "tools/pja/pas/pjamodel.pas",
+      "bytes": 94502,
+      "sha256": "9026b9989aa9879e3b2bb7ee1291a0e209d3391b3502c5847c0cfd2e2cba4383"
+    },
+    {
+      "group": "relation",
+      "path": "tools/pja/pas/pjajpeg.pas",
+      "bytes": 108280,
+      "sha256": "f78ca652d48816b6744cc5f7babebc27582c48d854c6f47ad83e97dcafb8c161"
+    },
+    {
+      "group": "optimizer",
+      "path": "src/relation.h",
+      "bytes": 6114,
+      "sha256": "1d0f4dac7d430e82f71b99b51ca43794028f95ae58710989bd04262bb98f6f09"
+    },
+    {
+      "group": "optimizer",
+      "path": "src/spatial.h",
+      "bytes": 3282,
+      "sha256": "d0ae3c9c39571b3352c64cbcf7ba614f3c6c68b89e6c8b10527d8010c03a4367"
+    },
+    {
+      "group": "optimizer",
+      "path": "src/signal.h",
+      "bytes": 9008,
+      "sha256": "3cdf5c89b4895e7ad27ae7fcc492a01fa09ece5b128057a3fe4bcf96d0614fbc"
+    },
+    {
+      "group": "optimizer",
+      "path": "scripts/adapt.mjs",
+      "bytes": 4832,
+      "sha256": "428ae1f1d35271424033ce45460b98ea4cc93f72864bc935f73ad8f59818bf6e"
+    },
+    {
+      "group": "optimizer",
+      "path": "scripts/build.ps1",
+      "bytes": 1608,
+      "sha256": "215cdd15f3364c7135f36a0a8c8dc50b1b80450118e78016d6b93b0eac8a837e"
+    },
+    {
+      "group": "optimizer",
+      "path": "scripts/match.mjs",
+      "bytes": 777,
+      "sha256": "b873677abf1e8811c99dbde179f0f4e970eeae04a11e837089fc0724ab9b0deb"
+    },
+    {
+      "group": "earlier",
+      "path": "notes/Priority.md",
+      "bytes": 11949,
+      "sha256": "5a7316ccfd44c7c43ed4891a2bb800776d86850c03463812d5c748c973d1feaa"
+    },
+    {
+      "group": "earlier",
+      "path": "notes/Statement.md",
+      "bytes": 1995,
+      "sha256": "da1b222a1c4515765cec2bd764edcccb895e81c14002b3f0bca318c309c9f319"
+    },
+    {
+      "group": "earlier",
+      "path": "budget-lab/notes/Priority.md",
+      "bytes": 6886,
+      "sha256": "fe85b71449dda0a3c486453156d4cd44a32626e9d7595c0edcdd287c877fa647"
+    },
+    {
+      "group": "earlier",
+      "path": "budget-lab/notes/Engineering.md",
+      "bytes": 12856,
+      "sha256": "ba82ae347b64c726645bc93073c0e8fe42e0fc3f594a75637db53ac7fd814cfa"
+    }
+  ]
+}

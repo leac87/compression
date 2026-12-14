@@ -1,0 +1,753 @@
+[
+ {
+  "key": "M1",
+  "lane": "web",
+  "queries": [
+   "\"binary symmetric\" \"minimum output entropy\" fixed marginals binary vector extremal dependence BSC unequal biases thinned entropy",
+   "\"binary symmetric\" \"repetition code\" minimizing output entropy fixed marginal Shannon entropy correlated binary inputs unconditional marginals minimized bias"
+  ],
+  "found": 18
+ },
+ {
+  "key": "M2",
+  "lane": "web",
+  "queries": [
+   "minimum mutual information couplings multiple binary symmetric channels fixed marginals most redundant Blackwell garbling union information redundancy BROJA",
+   "\"minimum\" mutual information coupling channels independent outputs given inputs input marginals redundancy variational entropy submodularity Boolean hypercube repetition"
+  ],
+  "found": 24
+ },
+ {
+  "key": "M3",
+  "lane": "web",
+  "queries": [
+   "output entropy \"Mrs Gerber\" binary information MMS conditional variance \"chain rule\" repeated noisy copies arbitrary priors binary vector entropy lower bound innovation binary channel 2026",
+   "arxiv sharp binary noisy cube 2026 entropy variance level-1 nonuniform inputs sharp expansion relative entropy error bound conditional entropy explained variance channel noisy"
+  ],
+  "found": 24
+ },
+ {
+  "key": "M4",
+  "lane": "web",
+  "queries": [
+   "\"Boolean\" \"first-level\" \"mutual information\" 2026 multibit optimal quantization canonical correlation error arxiv",
+   "most informative Boolean function extensions converse entropy deficit prescribed level one Fourier weight nonuniform biased correlated input cube through December 2026"
+  ],
+  "found": 20
+ },
+ {
+  "key": "M5",
+  "lane": "web",
+  "queries": [
+   "\"Jensen-Shannon\" \"squared\" difference channel output input mean difference optimal divergence binary mutual information variance information bounds extremal distributions",
+   "\"binary symmetric\" \"mutual information\" posterior variance \"convex envelope\" binary input contraction estimates variance upper entropy gap strong data processing MMSE"
+  ],
+  "found": 25
+ },
+ {
+  "key": "M6",
+  "lane": "research index",
+  "queries": [
+   "\"binary symmetric\" \"repetition\" \"minimum\" entropy information combining correlated marginals entropy vector dependent source Mrs Gerber binary symmetric channel linear lower bound Hamming weights rank function"
+  ],
+  "found": 7
+ },
+ {
+  "key": "M7",
+  "lane": "research index",
+  "queries": [
+   "\"entropy\" \"minimum\" channel output variance binary symmetric input distribution fixed means convex envelopes mutual information minimum output entropy arbitrary marginals binary random vector"
+  ],
+  "found": 12
+ },
+ {
+  "key": "M8",
+  "lane": "research index",
+  "queries": [
+   "correlated Bernoulli vector minimum mutual information binary symmetric observation conditional independent tests posterior mean explained variance 2026 maximal correlation high noise arbitrary distribution extremal coupling"
+  ],
+  "found": 11
+ },
+ {
+  "key": "M9",
+  "lane": "research index",
+  "queries": [
+   "upper bound error high noise entropy boolean cube level one Fourier weight Mrs Gerber input distribution entropy deficiency submodularity 2026 Courtade Kumar"
+  ],
+  "found": 6
+ },
+ {
+  "key": "M10",
+  "lane": "research index",
+  "queries": [
+   "multibit quantization binary symmetric channel fixed features output alphabet mutual information explained variance sharp error Dobrushin posterior sum of squares Jensen gap rate distortion marton"
+  ],
+  "found": 11
+ },
+ {
+  "key": "M11",
+  "lane": "research index",
+  "queries": [
+   "binary symmetric channels general source \"Jensen-Shannon divergence\" energy discrepancy moment matching optimal symmetric inputs distinguishability noisy parity information binary alphabet"
+  ],
+  "found": 6
+ },
+ {
+  "key": "E1",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"lower bound\" early termination pruning exact rate distortion selection trial encoding bit costs",
+   "\"arithmetic coding\" \"branch and bound\" lower bound bitrate adaptive context model cost probabilities exact candidate coding entropy coder bit estimation lossless coding"
+  ],
+  "found": 13
+ },
+ {
+  "key": "E2",
+  "lane": "web",
+  "queries": [
+   "upper bound finite precision \"arithmetic coding\" overhead Witten rounding frequency adaptive count harmonic rate quantization minimum interval excess bits Terriberry Moffat",
+   "redundancy finite-precision arithmetic coding per symbol bounds roundoff minimum frequency Langdon Howard Vitter overhead termination"
+  ],
+  "found": 15
+ },
+ {
+  "key": "E3",
+  "lane": "web",
+  "queries": [
+   "\"Krichevsky\" context clustering partition entropy coding model selection arithmetic coder quantization context merging optimal arrangement partition adaptive exact coding model cost",
+   "\"context quantization\" universal coding clustering contexts KT optimal partition context grouping universal source coding minimum description length lossless image compression exact"
+  ],
+  "found": 18
+ },
+ {
+  "key": "E4",
+  "lane": "web",
+  "queries": [
+   "2018..2026 \"lossless\" recompression JPEG photo collection inter image prediction DCT coefficients registration correlation recompress lossless photo albums storage bit exact JPEG coefficients",
+   "lossless JPEG recompression similar image sets DCT motion compensation homography JPEG compression cloud incremental data deduplication open source code github"
+  ],
+  "found": 25
+ },
+ {
+  "key": "E5",
+  "lane": "web",
+  "queries": [
+   "site:patents.google.com bit cost estimation arithmetic coding candidate mode prune rate lower bound probability model context coding arithmetic CABAC early termination",
+   "site:patents.google.com arithmetic coding finite precision rounding exact length compressed bit counts estimation without encoding candidate lower limit KT"
+  ],
+  "found": 12
+ },
+ {
+  "key": "E6",
+  "lane": "web",
+  "queries": [
+   "\"context quantization\" \"adaptive code length\" optimal contexts nonbinary \"partitioning\" exact branch bound compressed size Forchhammer",
+   "\"context quantization\" \"Krichevsky\" image compression quantization algorithm \"adaptive\" context cost encoding jpg xl histogram clustering bit rate minimum code length group"
+  ],
+  "found": 11
+ },
+ {
+  "key": "E7",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"without encoding\" accurately estimating length bit count adaptive entropy encoding candidates simulation exact rounding compressed data length counts estimator",
+   "\"compressed size\" \"without\" arithmetic coder predicting exact code length range precision trial adaptive image lossless minimum real bit count lower bound compression pruning"
+  ],
+  "found": 18
+ },
+ {
+  "key": "E8",
+  "lane": "web",
+  "queries": [
+   "site:patents.google.com optimal context merging clustering lossless entropy coding arithmetic context modeling histograms merge minimal bits contexts context quantization JPEG XL coding cost histogram combinations",
+   "site:patents.google.com arithmetic coder \"without encoding\" estimate code length bit number \"candidate\" trial compression arithmetic probability table estimation"
+  ],
+  "found": 12
+ },
+ {
+  "key": "E9",
+  "lane": "web",
+  "queries": [
+   "\"lossless\" \"image sets\" JPEG delta compression registration inter-image prediction motion compensation imDedup++ Lepton coefficients relative recompression exact reconstruction independent photo set Nearest SIFT 2026",
+   "DCT sign prediction \"JPEG\" recompression encoding signs clusters context prediction group coefficient signs lossless compression of JPEG compressed images sign prediction entropy"
+  ],
+  "found": 30
+ },
+ {
+  "key": "E10",
+  "lane": "web",
+  "queries": [
+   "\"compression\" \"sign prediction\" DCT coefficients sign triplets multivariate lossless context modelling transform residuals sign bits jointly encoding prediction grouped sign encoding",
+   "site:patents.google.com compression DCT sign prediction jointly coded sign bits multiple signs coefficient joint entropy contexts"
+  ],
+  "found": 20
+ },
+ {
+  "key": "E11",
+  "lane": "web",
+  "queries": [
+   "LazySP best path expensive edge evaluation lazy shortest path planning lower bounds branch and bound exact minimum summed cost subset partition expensive evaluations lazy shortest path algorithms",
+   "min cost set partitioning expensive edge costs lower bound lazy algorithm DP exact best expensive objective evaluation"
+  ],
+  "found": 25
+ },
+ {
+  "key": "E12",
+  "lane": "web",
+  "queries": [
+   "optimal context quantization \"Forchhammer\" \"minimum adaptive code length\" binary source counterexample proof optimum binarization partition context adaptive quantization problem algorithms query",
+   "\"optimal context quantization\" clustering multinomial dynamic programming nonscalar non-binary partitioning minimum adaptive arithmetic length context states"
+  ],
+  "found": 17
+ },
+ {
+  "key": "E13",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"lower bound\" \"finite precision\" Gallager redundancy Witten R+1 rounding bound probability adaptive Krichevsky universal overflow implementation ideal subinterval overhead loss worst-case bounds",
+   "\"arithmetic coding\" finite precision upper bound empirical entropy \"redundancy\" Rubin Rissanen interval true codelength roundoff logarithmic per string counts"
+  ],
+  "found": 19
+ },
+ {
+  "key": "E14",
+  "lane": "web",
+  "queries": [
+   "\"recompression\" JPEG \"image sets\" \"lossless\" prediction homography relative motion 2026 delta JPEG albums lossless bitwise Deduplication LEPTON similar photos cloud storage camera files site:usenix.org",
+   "image sets recompression lossless similar JPEG burst photography joint image compression conditional differential RAW burst registration JPEG lossy lossless deduplication 2026 \"homography\""
+  ],
+  "found": 18
+ },
+ {
+  "key": "E15",
+  "lane": "web",
+  "queries": [
+   "\"least\" \"rate estimation\" entropy coding \"lower bound\" rate distortion optimization methods accurate early pruning CABAC per symbol pruning stops video mode decisions upper lower bounds no loss",
+   "site:patents.google.com \"rate-distortion\" \"lower bound\" CABAC rate early termination context candidate encoder bits bounds elimination sufficient condition costs mode"
+  ],
+  "found": 17
+ },
+ {
+  "key": "H1",
+  "lane": "web",
+  "queries": [
+   "\"The Multibit Most Informative Function Problem at High Noise\" sharp estimates fixed number of outputs high noise discrete cube binary conditional centroids 2026",
+   "2026 multibit most informative function MMSE variance high noise approximation explained variance quantizer binary source arxiv December"
+  ],
+  "found": 22
+ },
+ {
+  "key": "H2",
+  "lane": "web",
+  "queries": [
+   "\"Context Quantization Under the Minimum Increment\" adaptive code length model selection \"Context quantization\" 2007 counterexample dynamic programming optimal corrected context quantization",
+   "\"Context Quantization by Minimum Adaptive Code Length\" proof counterexample algorithm 2007 finite integer"
+  ],
+  "found": 17
+ },
+ {
+  "key": "H3",
+  "lane": "web",
+  "queries": [
+   "\"Lossless JPEG Recompression for Similar Images\" \"block matching\" pdf scalable similar JPEG lossless delta 2024 2025 2026 sign coding",
+   "\"similar\" lossless JPEG recompression similar images frequency domain prediction coefficients clustering inter-image matching motion registration arxiv 2025 2026 incremental encoding"
+  ],
+  "found": 22
+ },
+ {
+  "key": "H4",
+  "lane": "web",
+  "queries": [
+   "site:patents.google.com \"lossless\" JPEG similar images recompression block motion entropy prediction previous reference image DCT set JPEG collection compression similar photos transform compressed domain",
+   "site:patents.google.com \"context quantization\" adaptive code length context partition clustering image compression coding"
+  ],
+  "found": 12
+ },
+ {
+  "key": "H5",
+  "lane": "web",
+  "queries": [
+   "arithmetic coding actual code length close to ideal finite precision rounding floor upper lower bounds KT Witten Neal Cleary renormalization redundancy exact length bounds interval overhead termination theory probability counts arithmetic coding sayood"
+  ],
+  "found": 26
+ },
+ {
+  "key": "H6",
+  "lane": "web",
+  "queries": [
+   "information maximization multibit non uniform binary noise entropy binary quantization F-X-Y high noise variance hypercube input X biased \"nonuniform\" most informative Boolean functions 2026",
+   "\"non-uniform\" \"most informative Boolean\" sharp inequalities cube product measure extremizers high-noise variance asymmetric"
+  ],
+  "found": 15
+ },
+ {
+  "key": "P1",
+  "lane": "web",
+  "queries": [
+   "27071170 \"JPEG\" lossless correlated image compression photograph collections compressed sets prediction reference motion compensation pdf",
+   "lossless recompression correlated images collection JPEG bit-exact photo sets correlation images cloud compressed DCT intra inter 2016 2019 2024 2026 transformation prediction"
+  ],
+  "found": 29
+ },
+ {
+  "key": "P2",
+  "lane": "web",
+  "queries": [
+   "\"Compression of signs of DCT coefficients\" additional JPEG authors independence adjacent correlation DCT block JPEG entropy compression residual signs lossless",
+   "\"context\" \"signs\" \"lossless recompression\" JPEG image coefficients prediction Lepton inter image sign template"
+  ],
+  "found": 19
+ },
+ {
+  "key": "P3",
+  "lane": "web",
+  "queries": [
+   "\"imDedup\" \"similar images\" DCT exact JPEG resemblance deduplication Odess 2026 source code storage \"lossless\" block representation photo albums Priori 2026 pdf"
+  ],
+  "found": 12
+ },
+ {
+  "key": "P4",
+  "lane": "web",
+  "queries": [
+   "site:patents.google.com/patent/ \"prior image context\" prediction coefficient entropy coding multiple images JPEG probability prediction previous related images DCT",
+   "site:patents.google.com \"arithmetic\" \"context clustering\" merging contexts ideal entropy adaptive lossy large alphabet cost bit histogram context classifier merge partitions table count minimum cost"
+  ],
+  "found": 12
+ },
+ {
+  "key": "P5",
+  "lane": "web",
+  "queries": [
+   "\"context quantization\" optimal alphabet binary proof conjecture 2013 adaptive length \"minimum increment\" Forchhammer counterexample 2007 random variable context clustering adaptive length VLSI"
+  ],
+  "found": 13
+ },
+ {
+  "key": "P6",
+  "lane": "web",
+  "queries": [
+   "\"overhead\" \"rounding\" arithmetic coding finite precision ideal code length roundoff exact \"counts\" adaptive encoder redundancy bound compression length two bits Witten Neal Cleary Moffat 1998 adaptive renormalization"
+  ],
+  "found": 18
+ },
+ {
+  "key": "P7",
+  "lane": "web",
+  "queries": [
+   "quantization context compression ideal arithmetic code length vs actual byte lengths \"minimum adaptive code length\" encoder order rounding implementation exact number of bits ideal entropy overhead context clusters Rice KT"
+  ],
+  "found": 17
+ },
+ {
+  "key": "C1",
+  "lane": "web",
+  "queries": [
+   "\"contraction coefficients of product symmetric channels\" repetition antipodal input mutual information distribution capacity product BSC 2025 sharp proof",
+   "\"product binary symmetric\" \"antipodal\" optimal repetition prior extremal strong data processing coefficient mutual information relative entropy inhomogeneous binary channels"
+  ],
+  "found": 16
+ },
+ {
+  "key": "C2",
+  "lane": "web",
+  "queries": [
+   "\"relative entropy under ordered\" sharp bounds chi-squared constraints inversion binary restrictions mutual information 2026",
+   "conditional entropy posterior means prior fixed binary sign chi square information Jensen Shannon bounds squared distance total variation two mixtures entropy variational Jensen-Shannon homogeneous"
+  ],
+  "found": 26
+ },
+ {
+  "key": "C3",
+  "lane": "web",
+  "queries": [
+   "\"binary symmetric\" \"non-uniform\" \"strong data-processing\" maximal input binary noise product distribution correlated repetition 2026 Csiszar symmetry proof",
+   "\"most informative\" \"non-uniform\" Boolean functions dependent uniform constraints noise high level Fourier cardinality quantizers 2026 December algebra"
+  ],
+  "found": 17
+ },
+ {
+  "key": "C4",
+  "lane": "web",
+  "queries": [
+   "\"optimal quantizer structure\" mutual information under constraints 2021 quantizers average distortion partitions Jensen divergence bounds conditional entropy",
+   "2026 \"information bottleneck\" \"cardinality\" auxiliary entropy optimization BISO binary posterior variance binary symmetric quantified variable finite labels approximation dimension"
+  ],
+  "found": 23
+ },
+ {
+  "key": "C5",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"rounding\" inverse frequency redundancy theorem arithmetic coding errors Dirichlet harmonic series universal source coding upper bound \"lower bound\" interval precision",
+   "\"Krichevsky\" \"finite precision\" arithmetic coding redundancy overhead log bounded symbol renormalization worst case ideal length accuracy coding in practice compression additive coding exact"
+  ],
+  "found": 11
+ },
+ {
+  "key": "S1",
+  "lane": "web",
+  "queries": [
+   "\"total correlation\" maximal under noise binary symmetric channel correlated inputs entropy n noisy copies maximum total correlation BSC repeated common bit entropy minimum",
+   "maximizing multiinformation Boolean channels independent local binary symmetric noise maximum mutual information between noisy copies correlation maximizers joint source entropy dependent marginals"
+  ],
+  "found": 27
+ },
+ {
+  "key": "S2",
+  "lane": "web",
+  "queries": [
+   "\"perfect sample privacy\" parity n-1 bits binary disclosure synergistic entropy full data conditional mean privacy against individual coordinate equal parity mechanisms M-ary outcomes",
+   "mean independence privacy disclosure posterior means mutual information binary source sample privacy extreme supports parity data synergy antipodal partition"
+  ],
+  "found": 23
+ },
+ {
+  "key": "S3",
+  "lane": "web",
+  "queries": [
+   "\"binary symmetric\" \"fixed marginals\" minimization output entropy biased coupling minimal entropy channel independent noise comonotonic entropy channel rearrangements inequality noise binary product sums entropy extremum"
+  ],
+  "found": 15
+ },
+ {
+  "key": "S4",
+  "lane": "web",
+  "queries": [
+   "\"repetition\" \"Mr. Gerber\" minimum entropy BSC fixed covariance entropy lower bound output dependent deterministic joint probabilities majorization most informative Boolean fixed channels contraction binary channel probability radius entropy"
+  ],
+  "found": 13
+ },
+ {
+  "key": "S5",
+  "lane": "web",
+  "queries": [
+   "\"minimum entropy coupling\" \"binary symmetric channel\" noisy marginals Markov kernels sharp entropy minima common random bit maximal coupling optimization garbling hypercube"
+  ],
+  "found": 13
+ },
+ {
+  "key": "S6",
+  "lane": "web",
+  "queries": [
+   "\"information bottleneck\" \"mean squared\" \"posterior variance\" optimal binary feature selection covariance squared correlation privacy information utility entropy MSE convex envelope BSC bit extraction mutual information data distortion binary labeled variables bottleneck",
+   "convex envelope \"posterior mean\" quadratic information cost entropy binary experiment channel Shannon mutual information uniformly posterior accuracy concavification"
+  ],
+  "found": 18
+ },
+ {
+  "key": "S7",
+  "lane": "web",
+  "queries": [
+   "\"0.102853598\" OR \"0.134218410\" OR \"0.9538334862\" OR \"0.131149267\" binary entropy channel mutual information Jensen Shannon signs optimization"
+  ],
+  "found": 0
+ },
+ {
+  "key": "S8",
+  "lane": "web",
+  "queries": [
+   "\"three-bit\" \"binary symmetric channel\" \"mutual information\" upper bound optimal one bit extremal arbitrary distribution bias noisy triples optimal saturation entropy three observations parity 1/4"
+  ],
+  "found": 14
+ },
+ {
+  "key": "S9",
+  "lane": "web",
+  "queries": [
+   "variational \"conditional variance\" \"entropy\" BSC optimal source linear combination input variances correlation product channels noisy entropy binary Legendre minimum broadcast Geng Nair envelope mutual information entropy channel \"binary\" extremal"
+  ],
+  "found": 19
+ },
+ {
+  "key": "S10",
+  "lane": "web",
+  "queries": [
+   "site:arxiv.org 2026 \"entropy\" \"repetition\" discrete cube repeated independent noise entropy extremal input uniform antipodal binary channel source squared posterior mean binary symmetric product \"information combining\" priors",
+   "site:arxiv.org 2612 mutual information \"Boolean\" noisy cube sharp entropic inequalities biased posterior first moment repeated noise uniform cube fixed information 2026"
+  ],
+  "found": 6
+ },
+ {
+  "key": "S11",
+  "lane": "web",
+  "queries": [
+   "site:patents.google.com \"context quantization\" code length minimization context grouping classification image compression coding probability model entropy arithmetic histogram clustering candidate contexts bitstream rounding cost bound adaptive encoder decision actual rate estimation without coding",
+   "site:patents.google.com \"arithmetic coding\" \"lower bound\" cost comparisons contexts coding rate estimation bitstream elimination encoder CABAC upper bound number of bits pruning candidate probability coding"
+  ],
+  "found": 12
+ },
+ {
+  "key": "S12",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"cost\" \"early termination\" exact selection lossless encoder \"pruning\" context modeling adaptive length model selection finite precision arithmetic coding histogram bounds compression minimum entropy coding segmentation actual code length postencoder coder precision estimates Zstandard JPEG XL Brotli Zopfli"
+  ],
+  "found": 12
+ },
+ {
+  "key": "T1",
+  "lane": "web",
+  "queries": [
+   "\"joint\" \"binary\" mutual information \"explained variance\" entropy vector upper approximation binary noise conditional mean orthogonal expansions Brier score log loss gap sharp entropy squared bias Jensen residual"
+  ],
+  "found": 16
+ },
+ {
+  "key": "T2",
+  "lane": "web",
+  "queries": [
+   "\"excess\" log loss Brier scores Jensen binary entropy squared \"calibration\" mixability Bayes risk binary experiment Shannon posterior variance divergence capacity difference quadratic mutual information log score joint marginals"
+  ],
+  "found": 18
+ },
+ {
+  "key": "T3",
+  "lane": "web",
+  "queries": [
+   "\"maximal\" \"mutual information\" \"variances\" \"entropy\" output binary symmetrical channels reliability repeated bit BSC maximal redundancy independent channels fixed noise chi-squared power contraction constants product dependence inequality"
+  ],
+  "found": 18
+ },
+ {
+  "key": "T4",
+  "lane": "web",
+  "queries": [
+   "product channel minimum output entropy with constraints fixed input distributions \"most informative\" convex envelope correlated inputs entropy binary Blackwell repeated symbol prior conditional entropy supermodularity cardinality rank function lower bound Mori Tanaka polar codes"
+  ],
+  "found": 18
+ },
+ {
+  "key": "T5",
+  "lane": "web",
+  "queries": [
+   "\"strong data processing\" \"repetition code\" product binary symmetric channels conjecture repetition information coupling SDPI product channel information-combining repetition input distribution 2026 arxiv Lee Makur",
+   "\"binary symmetric channel\" \"product channel\" antipodal maximizing distributions binary repetition contraction information coefficient input copy 2026 Potts"
+  ],
+  "found": 17
+ },
+ {
+  "key": "T6",
+  "lane": "web",
+  "queries": [
+   "\"optimal repeated\" noisy binary observations maximizes mutual information correlated reliability independent signals Blackwell order repetition code optimal mutual information maximum binary hypothesis fixed channel rows memoryless product channel nonadaptive queries 2026"
+  ],
+  "found": 18
+ },
+ {
+  "key": "A1",
+  "lane": "web",
+  "queries": [
+   "site:github.com/libjxl/libjxl context histogram clustering cost Entropy histogram merging enc_cluster lossless measured entropy context modeling histogram costs",
+   "site:github.com/google/brotli cluster histogram bit_cost context cost entropy histogram merge context map encode"
+  ],
+  "found": 13
+ },
+ {
+  "key": "A2",
+  "lane": "web",
+  "queries": [
+   "site:github.com compression \"prune\" \"arithmetic coder\" lower bound cost encoding approximate size KP entropy intervals early termination lossless context selection actual bit count KT image encoding",
+   "site:github.com \"estimated size\" \"arithmetic coding\" compressed size lossless using frequency sum over bytes trial encoder entropy actual CABAC approximate code lengths"
+  ],
+  "found": 12
+ },
+ {
+  "key": "A3",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"lower and upper bounds\" number of bits code length renormalization n-bit fixed precision counting bits termination exact arithmetic code length Witten Neal Cleary Rissanen floor codelength"
+  ],
+  "found": 20
+ },
+ {
+  "key": "A4",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"symbol order\" \"same\" frequency counts \"order\" compressed length KT arithmetic encoder precision overhead code sequence two strings frequency differing lengths order dependent finite precision"
+  ],
+  "found": 18
+ },
+ {
+  "key": "A5",
+  "lane": "web",
+  "queries": [
+   "\"arithmetic coding\" \"same histogram\" bitstream length differ finite precision adaptive order KT coders probability same histogram output length differing order arithmetic lossless length examples termination order invariance coding exchangeable"
+  ],
+  "found": 15
+ },
+ {
+  "key": "A6",
+  "lane": "web",
+  "queries": [
+   "\"quantization\" \"actual code length\" \"adaptive code length\" Forchhammer context cost non binary M-ary minimum adaptive codelength lower bound code length ceiling histogram Wu 2006 2015 exact quantization compressed lengths",
+   "\"optimizing\" \"actual code length\" arithmetic coding clustering context code length byte integer approximation adaptive coding context overhead termination bit exact rounded candidate pruning optimal faster"
+  ],
+  "found": 17
+ },
+ {
+  "key": "A7",
+  "lane": "web",
+  "queries": [
+   "\"binary memoryless symmetric\" BMS \"minimum entropy\" repeated-bit observations varying reliabilities conditionally independent repeated input entropy inequality marginal constraints BMS mixture symmetrized noise variance channel collective extremal"
+  ],
+  "found": 13
+ },
+ {
+  "key": "B1",
+  "lane": "web",
+  "queries": [
+   "\"context quantization\" \"adaptive code length\" compresión de imágenes longitud de código adaptativo cuantización contexto aritmética minimización secuencias algoritmo minimización real byte exacto"
+  ],
+  "found": 17
+ },
+ {
+  "key": "B2",
+  "lane": "web",
+  "queries": [
+   "图像压缩 上下文量化 最小自适应码长 上下文 聚类 算术编码 码长 量化 优化 码长估计 误差 边界 适应性编码",
+   "算术编码 码长 精确估计 上界 下界 失真 码率 优化 整数运算 上下文量化 模式选择 每比特 联合概率"
+  ],
+  "found": 15
+ },
+ {
+  "key": "B3",
+  "lane": "web",
+  "queries": [
+   "\"相似图像\" JPEG 无损重压缩 块匹配 频域 运动补偿 符号位 上下文 算术编码 JPEG 无损 相册 差异",
+   "算术编码 编码长度 估计 码长 下界 熵编码 自适应 选择 压缩 参数 预估 实际 舍入 误差 编码效率 量化"
+  ],
+  "found": 18
+ },
+ {
+  "key": "B4",
+  "lane": "web",
+  "queries": [
+   "最优 布尔函数 互信息 二元对称信道 最大 相关输入 熵不等式 后验 方差 定长量化 最有信息量 2026 带噪声 最优化 重复码"
+  ],
+  "found": 9
+ },
+ {
+  "key": "B5",
+  "lane": "web",
+  "queries": [
+   "\"binary symmetric channel\" \"most informative\" site:openreview.net \"input distribution\" high noise proof multibit privacy loss functions arxiv",
+   "\"fixed alphabet\" \"strong data processing\" \"binary symmetric channel\" product independent noise entropy contraction sharp total correlation bound entropy variance arbitrary source distributions optimized binary cube 2026"
+  ],
+  "found": 12
+ },
+ {
+  "key": "B6",
+  "lane": "web",
+  "queries": [
+   "\"context\" \"quantization\" site:patents.google.com image coding \"adaptive code length\" quantization joint grouping entropy lossless encoding relative rate method minimum rate length code estimation actual lower bound coding context compression"
+  ],
+  "found": 12
+ },
+ {
+  "key": "F1",
+  "lane": "web",
+  "queries": [
+   "\"perfect sample privacy\" \"binary symmetric\" noisy observations parity binary information disclosure \"noisy\" optimal synergistic disclosure records Xn latent feature independently noisy copies prior binary source randomized response"
+  ],
+  "found": 7
+ },
+ {
+  "key": "F2",
+  "lane": "web",
+  "queries": [
+   "\"perfect sample privacy\" \"noisy\" optimal mechanism maximize mutual information noisy dataset parity private messages binary variables conditional independence data disclosure XOR i.i.d. noise BSC optimal synergy per record perfect data release"
+  ],
+  "found": 13
+ },
+ {
+  "key": "F3",
+  "lane": "web",
+  "queries": [
+   "\"synergistic disclosure\" \"binary symmetric\" noisy targets data privacy synergy access class XOR disclosure noisy observations upper bound information independent of individual coordinates symmetric channel"
+  ],
+  "found": 12
+ },
+ {
+  "key": "F4",
+  "lane": "web",
+  "queries": [
+   "\"correlation immune\" most informative Boolean function mutual information BSC noise independent every input first-order correlation immune vectorial functions noise stability privacy max information cosets parity",
+   "privacy perfect secrecy each bit weakly secure codes mutual information eavesdropper vector parity noisy channel noiseless inverse BSC wiretap individual secrecy leakage one time pad noisy repeated observation coding"
+  ],
+  "found": 26
+ },
+ {
+  "key": "F5",
+  "lane": "web",
+  "queries": [
+   "noisy \"perfect sample privacy\" Rassouli information disclosure Gaussian binary optimal posterior privacy constraints uniform parity data release \"noisy\" experiments additive channel maximal synergistic disclosure given observables 2026"
+  ],
+  "found": 13
+ },
+ {
+  "key": "F6",
+  "lane": "web",
+  "queries": [
+   "\"perfect sample privacy\" \"channel\" \"mutual information\" latent tasks Y data X iid binary noise \"synergistic\" privacy maximum nonlinear conditioning product uniform BMS Rassouli Rosas code entropy disclosure arxiv"
+  ],
+  "found": 13
+ },
+ {
+  "key": "F7",
+  "lane": "web",
+  "queries": [
+   "most informative Boolean \"resilient functions\" level 1 vanish \"mutual information\" parity optimal Boolean symmetric noise mutual information with parity constraints linear codes minimum output entropy additive noise"
+  ],
+  "found": 18
+ },
+ {
+  "key": "L1",
+  "lane": "web",
+  "queries": [
+   "\"synergistic disclosure\" \"binary symmetric channel\" XOR independent noisy inputs operational information decomposition privacy entropy closed form target max synergy noisily copied bits arxiv",
+   "\"synergistic information\" \"binary symmetric channels\" noise parity XOR optimal disclosure BSC Rosas sample privacy n bits 2026 product distribution"
+  ],
+  "found": 12
+ },
+ {
+  "key": "L2",
+  "lane": "web",
+  "queries": [
+   "\"data disclosure under perfect sample privacy\" \"binary symmetric channel\" optimal information extraction latent hidden noisy bits general correlated observation posterior solution closed form \"synergy\" 2026"
+  ],
+  "found": 2
+ },
+ {
+  "key": "L3",
+  "lane": "web",
+  "queries": [
+   "\"repetition\" \"entropy\" \"binary symmetric channels\" secret sharing information combining extremal information combining identical copies uniform input repeated prior marginal moment fixed loss LDPC"
+  ],
+  "found": 17
+ },
+ {
+  "key": "L4",
+  "lane": "web",
+  "queries": [
+   "\"Contraction Coefficients of Product Symmetric Channels\" Makur Lee contraction extreme binary channels proof order 2024 2026 full pdf github entropy Dobrushin binary additive symmetric channel"
+  ],
+  "found": 16
+ },
+ {
+  "key": "L5",
+  "lane": "web",
+  "queries": [
+   "\"bound\" \"arithmetic coding revisited\" rounding overhead probability interval Rissanen worst case redundancy bits tail code length approximate representation finite precision frequency increments entropy error KT"
+  ],
+  "found": 18
+ },
+ {
+  "key": "L6",
+  "lane": "web",
+  "queries": [
+   "\"Context Quantization\" \"I-Ary\" code length multi-symbol contexts clustering arithmetic compression \"lossless\" Wu quantization nonbinary symbol multilevel optimization minimum code length lossless large alphabet"
+  ],
+  "found": 12
+ }
+]
