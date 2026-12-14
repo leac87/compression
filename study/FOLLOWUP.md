@@ -1,0 +1,10 @@
+# Additional test of sign bias
+
+This is an extension of [the primary protocol](PLAN.md). The primary predictor remains mode 9 and its results will be reported regardless of this extension.
+
+The three-context ADCTC adaptation did unexpectedly well on the 128-file subset. Adding that intercept table to mode 9 as mode 36 saved 391,346 bytes on the subset and only 382 bytes on the four public development pairs. These results motivate the question of whether a systematic imbalance in negative and positive signs explains the extra gain. The spatial geometry is invariant under a particular set of sign transformations. The sign distribution in a real JPEG need not have those symmetries.
+
+1. For this exploratory follow-up, modes 36 and 37 have already been used on the public pilots. Mode 36 has been evaluated on the 128-file native subset. Mode 37 is running there. Neither will be treated as giving independent confirmation on those files.
+2. Compare the first 32 files of that same subset, still in SHA-256 order, using the original mode 9, the 27 contexts (36), the collinear triples (37), an intercept (38), magnitude- and frequency-conditioned biases (39), and the bias terms plus 27 contexts (40). Each model codes complete JPEGs independently. The primary model is unchanged.
+3. Select the smallest total among modes 36 to 40 on these 32 files, breaking ties by smaller mode ID. Evaluate it once against mode 9 on the remaining 480 files outside the 128-file subset. These files have already been used for earlier baselines. They have not been used for the new comparisons or choosing among the five variants. Record the actual prior exposure, failed trials, day-resampled interval, number of wins, total bytes and any additional software cost.
+4. Report this as a secondary test from the same library, separate from the locked study. This is a conditional bias correction experiment. It cannot establish the cause of a particular camera's sign imbalance. Reuse the public evaluation groups with fixed geometry to check transfer of the selected variant.
