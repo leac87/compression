@@ -44,6 +44,17 @@ with TemporaryDirectory() as d:
         run('node',cli,'pack',root/'node.rpa',a,b)
         assert digest(root/'node.rpa')==locked
         run(exe,'verify',root/'node.rpa')
+    alt=root/'bias.rpa';best=root/'best.rpa'
+    run(exe,'--bias','pack',alt,a,b)
+    assert alt.read_bytes()[:8]==b'RPJA0040'
+    run(exe,'--best','pack',best,a,b)
+    assert best.read_bytes()==min([arc.read_bytes(),alt.read_bytes()],key=len)
+    run(exe,'verify',alt);run(exe,'verify',best)
+    run(exe,'unpack',alt,root/'alternate')
+    assert [digest(root/'alternate'/i.name) for i in (a,b)]==before
+    if '--node' in sys.argv:
+        run('node',cli,'unpack',alt,root/'separate')
+        assert [digest(root/'separate'/i.name) for i in (a,b)]==before
     if '--album' in sys.argv:
         for op in ('album','search'):
             m=root/(op+'.rpa')
@@ -55,5 +66,11 @@ with TemporaryDirectory() as d:
             if '--node' in sys.argv:
                 run('node',cli,'unpack',m,root/('read-'+op))
                 assert [digest(root/('read-'+op)/i.name) for i in (a,b)]==before
+        ba=root/'bias-album.rpa';sel=root/'select-album.rpa'
+        run(exe,'--bias','album',ba,a,b)
+        run(exe,'--best','album',sel,a,b)
+        run(exe,'verify',sel)
+        run(exe,'verify',ba)
+        assert sel.stat().st_size<=min(ba.stat().st_size,(root/'album.rpa').stat().st_size)
     assert [digest(i) for i in (a,b)]==before
     print('Exact baseline and progressive JPEG recovery, names, overwrite protection and corruption checks passed')

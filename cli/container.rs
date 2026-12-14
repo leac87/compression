@@ -1,9 +1,10 @@
-//! The reader accepts only this release's stream version.
+//! The native reader accepts only the two documented model IDs.
 use crate::{Error, Result, ensure, sha};
 use std::collections::HashSet;
 pub const LIMIT: usize = 512 * 1024 * 1024;
 pub const MAX_FILE: usize = 128 * 1024 * 1024;
 pub const MAGIC: &[u8; 8] = b"RPJA0009";
+pub const BIASED: &[u8; 8] = b"RPJA0040";
 pub fn name_ok(s: &str) -> bool {
     if s.len() > 230
         || s.starts_with(['.', ' '])
@@ -68,8 +69,8 @@ fn u32le(d: &[u8]) -> usize {
 }
 pub fn parse(b: &[u8]) -> Result<Vec<Member<'_>>> {
     ensure(
-        b.len() >= 44 && b.len() <= LIMIT && &b[..8] == MAGIC,
-        "expected an RPJA0009 archive",
+        b.len() >= 44 && b.len() <= LIMIT && (&b[..8] == MAGIC || &b[..8] == BIASED),
+        "expected an RPJA0009 or RPJA0040 archive",
     )?;
     let (body, footer) = b.split_at(b.len() - 32);
     ensure(sha(body)? == footer, "archive checksum mismatch")?;

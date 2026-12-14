@@ -2,7 +2,7 @@
 //! All temporary inputs use ASCII filenames. Public names live only in the index.
 mod container;
 mod platform;
-use container::{Encoded, Input, LIMIT, MAGIC, MAX_FILE, append, name_ok, parse, plan};
+use container::{BIASED, Encoded, Input, LIMIT, MAGIC, MAX_FILE, append, name_ok, parse, plan};
 use platform::sha;
 use std::collections::HashSet;
 use std::os::windows::process::CommandExt;
@@ -12,14 +12,14 @@ use std::{
     path::{Path, PathBuf},
     process::{Command, Stdio},
 };
-const HELP: &str = "RPJA 0.9.0 | Leandro Cota | JPEG research codec
+const HELP: &str = "RPJA 0.9.1 | Leandro Cota | JPEG research codec
   rpja pack NEW.rpa IMAGE.jpg [MORE.jpg ...]
   rpja album NEW.rpa IMAGE.jpg OTHER.jpg [MORE.jpg ...]
   rpja search NEW.rpa IMAGE.jpg OTHER.jpg [MORE.jpg ...]
   rpja list FILE.rpa
   rpja verify FILE.rpa
   rpja unpack FILE.rpa NEW_DIRECTORY
-Pack 1-100 JPEGs independently, or fit reference fields for 2-6 with album.
+Optional before pack, album or search: --bias uses model 40. --best tries both.\nPack 1-100 JPEGs independently, or fit reference fields for 2-6 with album.
 Search tries three grids. Album and search require scripts/vision.ps1.
 Keep originals and this reader. Use only trusted inputs and archives.";
 fn ensure(b: bool, s: &str) -> Result<()> {
@@ -47,6 +47,7 @@ fn read(p: &Path, max: usize) -> Result<Vec<u8>> {
 struct Work {
     dir: PathBuf,
     home: PathBuf,
+    biased: bool,
 }
 impl Drop for Work {
     fn drop(&mut self) {
@@ -56,14 +57,14 @@ impl Drop for Work {
     }
 }
 impl Work {
-    fn new() -> Result<Work> {
+    fn new(biased: bool) -> Result<Work> {
         let home = env::current_exe()?
             .parent()
             .ok_or_else(|| Error::other("program directory"))?
             .to_owned();
         let dir = env::temp_dir().join(platform::unique()?);
         fs::create_dir(&dir)?;
-        Ok(Work { dir, home })
+        Ok(Work { dir, home, biased })
     }
     fn read(&self, file: &str) -> Result<Vec<u8>> {
         read(&self.dir.join(file), LIMIT)
@@ -101,7 +102,15 @@ impl Work {
         Ok(())
     }
     fn codec(&self, args: &[&str], projected: bool) -> Result<()> {
-        self.exec(&self.home.join("tools/model9.exe"), args, projected)
+        self.exec(
+            &self.home.join(if self.biased {
+                "tools/model40.exe"
+            } else {
+                "tools/model9.exe"
+            }),
+            args,
+            projected,
+        )
     }
     fn project(&self, field: &[u8], base: &str) -> Result<()> {
         fs::write(self.dir.join("side.bin"), field)?;
@@ -179,7 +188,7 @@ impl Work {
         }
         Ok(())
     }
-    fn pack(&self, out: &Path, paths: &[PathBuf], op: &str) -> Result<()> {
+    fn candidate(&self, paths: &[PathBuf], op: &str) -> Result<Vec<u8>> {
         let n = paths.len();
         let independent = op == "pack";
         ensure(
@@ -190,7 +199,7 @@ impl Work {
             },
             HELP,
         )?;
-        ensure(!out.try_exists()?, "output exists")?;
+
         let python = env::var_os("RPJA_PYTHON")
             .map(PathBuf::from)
             .unwrap_or_else(|| self.home.join("tools/py/python.exe"));
@@ -277,7 +286,7 @@ impl Work {
             }
             plan(&inputs, &edges)
         };
-        let mut data = MAGIC.to_vec();
+        let mut data = if self.biased { BIASED } else { MAGIC }.to_vec();
         data.extend((n as u32).to_le_bytes());
         let mut count = 0;
         for (i, par) in &order {
@@ -292,37 +301,76 @@ impl Work {
         data.extend(sha(&data)?);
         eprintln!("Restoring and checking every byte before saving");
         self.restore(&data, Some(&inputs), None)?;
-        save(out, &data)?;
-        ensure(
-            read(out, LIMIT)? == data,
-            "archive write verification failed",
-        )?;
+
         println!(
             "Verified {n} JPEGs with {count} references. {total} -> {} bytes ({:.3}% saved)",
             data.len(),
             100. * (1. - data.len() as f64 / total as f64)
         );
-        Ok(())
+        Ok(data)
     }
+}
+fn pack(out: &Path, paths: &[PathBuf], op: &str, option: &str) -> Result<()> {
+    ensure(!out.try_exists()?, "output exists")?;
+    let mut winner = Work::new(option == "--bias")?.candidate(paths, op)?;
+    if option == "--best" {
+        let alternate = Work::new(true)?.candidate(paths, op)?;
+        let one = parse(&winner)?;
+        let two = parse(&alternate)?;
+        ensure(
+            one.len() == two.len()
+                && one.iter().all(|x| {
+                    two.iter()
+                        .any(|y| x.name == y.name && x.digest == y.digest && x.size == y.size)
+                }),
+            "source files changed while comparing models",
+        )?;
+        if alternate.len() < winner.len() {
+            winner = alternate;
+        }
+    }
+    save(out, &winner)?;
+    ensure(
+        read(out, LIMIT)? == winner,
+        "archive write verification failed",
+    )?;
+    println!(
+        "Saved {} bytes with model {}",
+        winner.len(),
+        if &winner[..8] == BIASED { 40 } else { 9 }
+    );
+    Ok(())
 }
 fn run() -> Result<()> {
     let args: Vec<_> = env::args_os().skip(1).collect();
+    let option = match args.first().and_then(|v| v.to_str()) {
+        Some("--bias") => "--bias",
+        Some("--best") => "--best",
+        _ => "",
+    };
+    let args = &args[usize::from(!option.is_empty())..];
     let op = args.first().and_then(|v| v.to_str()).unwrap_or("--help");
     if ["--help", "-h", "help", "--version"].contains(&op) {
         println!("{HELP}");
         return Ok(());
     }
-    ensure(args.len() >= 2, HELP)?;
+    ensure(
+        args.len() >= 2 && (option.is_empty() || ["pack", "album", "search"].contains(&op)),
+        HELP,
+    )?;
     let path = Path::new(&args[1]);
     match op {
-        "pack" | "album" | "search" => Work::new()?.pack(
+        "pack" | "album" | "search" => pack(
             path,
             &args[2..].iter().map(PathBuf::from).collect::<Vec<_>>(),
             op,
+            option,
         ),
         "list" if args.len() == 2 => {
             let data = read(path, LIMIT)?;
-            for (i, m) in parse(&data)?.iter().enumerate() {
+            let entries = parse(&data)?;
+            println!("Model {}", if data.starts_with(BIASED) { 40 } else { 9 });
+            for (i, m) in entries.iter().enumerate() {
                 println!(
                     "{}  {}  {} bytes  {} stored  parent {}",
                     i + 1,
@@ -340,7 +388,7 @@ fn run() -> Result<()> {
             if let Some(d) = dest {
                 ensure(!d.try_exists()?, "choose a new output directory")?;
             }
-            Work::new()?.restore(&data, None, dest)?;
+            Work::new(data.starts_with(BIASED))?.restore(&data, None, dest)?;
             println!("All decoded JPEG sizes and SHA-256 digests match.");
             Ok(())
         }

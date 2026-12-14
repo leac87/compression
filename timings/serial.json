@@ -1,0 +1,144 @@
+{
+  "group": "T01",
+  "inputBytes": 6049096,
+  "repeats": 4,
+  "orders": [
+    [
+      "pja",
+      "5",
+      "9",
+      "40"
+    ],
+    [
+      "9",
+      "40",
+      "pja",
+      "5"
+    ],
+    [
+      "5",
+      "9",
+      "40",
+      "pja"
+    ],
+    [
+      "40",
+      "pja",
+      "5",
+      "9"
+    ]
+  ],
+  "scope": "One PJA thread, two independent files, launches and codec I/O included. No field fitting, projection or wrapper.",
+  "median": {
+    "pja": {
+      "encodeSec": 2.49983015,
+      "decodeSec": 1.30359895,
+      "bytes": 4674649.0
+    },
+    "5": {
+      "encodeSec": 7.5813903,
+      "decodeSec": 3.80831595,
+      "bytes": 4629567.0
+    },
+    "9": {
+      "encodeSec": 12.02950815,
+      "decodeSec": 5.9515051,
+      "bytes": 4573490.0
+    },
+    "40": {
+      "encodeSec": 12.307454,
+      "decodeSec": 6.07725515,
+      "bytes": 4573081.0
+    }
+  },
+  "trials": {
+    "pja": [
+      {
+        "bytes": 4674649,
+        "encodeSec": 2.5420555,
+        "decodeSec": 1.3179854
+      },
+      {
+        "bytes": 4674649,
+        "encodeSec": 2.4903274,
+        "decodeSec": 1.3022119
+      },
+      {
+        "bytes": 4674649,
+        "encodeSec": 2.5028106,
+        "decodeSec": 1.3046708
+      },
+      {
+        "bytes": 4674649,
+        "encodeSec": 2.4968497,
+        "decodeSec": 1.3025271
+      }
+    ],
+    "5": [
+      {
+        "bytes": 4629567,
+        "encodeSec": 7.5970283,
+        "decodeSec": 3.8703336
+      },
+      {
+        "bytes": 4629567,
+        "encodeSec": 7.6742227,
+        "decodeSec": 3.7996957
+      },
+      {
+        "bytes": 4629567,
+        "encodeSec": 7.5244553,
+        "decodeSec": 3.8154407
+      },
+      {
+        "bytes": 4629567,
+        "encodeSec": 7.5657523,
+        "decodeSec": 3.8011912
+      }
+    ],
+    "9": [
+      {
+        "bytes": 4573490,
+        "encodeSec": 12.0757897,
+        "decodeSec": 6.0145823
+      },
+      {
+        "bytes": 4573490,
+        "encodeSec": 12.008054,
+        "decodeSec": 5.9413222
+      },
+      {
+        "bytes": 4573490,
+        "encodeSec": 12.0012847,
+        "decodeSec": 5.9450215
+      },
+      {
+        "bytes": 4573490,
+        "encodeSec": 12.0509623,
+        "decodeSec": 5.9579887
+      }
+    ],
+    "40": [
+      {
+        "bytes": 4573081,
+        "encodeSec": 12.3764839,
+        "decodeSec": 6.0994148
+      },
+      {
+        "bytes": 4573081,
+        "encodeSec": 12.303352,
+        "decodeSec": 6.0550955
+      },
+      {
+        "bytes": 4573081,
+        "encodeSec": 12.3104816,
+        "decodeSec": 6.0326472
+      },
+      {
+        "bytes": 4573081,
+        "encodeSec": 12.3044264,
+        "decodeSec": 6.2907005
+      }
+    ]
+  }
+}

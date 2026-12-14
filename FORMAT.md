@@ -1,10 +1,10 @@
-# RPJA0009 container
+# RPJA0009 and RPJA0040 containers
 
 An experimental, version-specific format for small archives of trusted JPEGs. All multibyte integers are unsigned, little endian, except the signed residuals in a compressed registration grid. All sizes are measured in bytes. The format preserves JPEG file contents and basenames. SHA-256 detects accidental changes. Anyone can recompute an unkeyed digest.
 
 | Offset | Length | Item |
 | ---: | ---: | --- |
-| 0 | 8 | ASCII RPJA0009 |
+| 0 | 8 | ASCII RPJA0009 or RPJA0040 |
 | 8 | 4 | Member count |
 | 12 | variable | Consecutive member records in decode order |
 | end minus 32 | 32 | SHA-256 of all preceding bytes |
@@ -27,6 +27,8 @@ For type 22, a four-byte byte count precedes the projector field. The projector 
 Each restore regenerates the reference projection from the parent JPEG and the transmitted field. The parent must precede its child. A child can become a parent. In album mode, a dynamic program enumerates decoded subsets and appends the cheapest available representation of each candidate. For a fixed order, each member can choose its own least expensive eligible parent since future costs only depend on the exact reconstructed originals. Minimizing over orders therefore finds the smallest total within the generated alternatives. Ties prefer independent storage locally. The algorithm imposes no bound on the quality of an untried field.
 
 ## Entropy payload
+
+RPJA0040 selects the experimental bias correction, including the 27-context intercept and seven shared or conditional bias updates. The parser checks the model ID explicitly. Both alternatives preserve the same member framing. The --best option compares both complete archives, prefers RPJA0009 on ties and charges no separate selection bit. The identifier is always present.
 
 The name RPJA0009 pins model 9, the [PJA version and toolchain](scripts/pja.ps1), the [conditioning hooks](scripts/upstream.mjs), [sign hooks](scripts/adapt.mjs) and [integer parameters](src/relation.h). Encoder and decoder use one codec thread and canonical temporary names with the suffix .jpg. PJA includes the extension inside its payload. The outer index restores the original basename and letter case. The research build tests extra model IDs that have different entropy streams. Use those only with the matching experimental reader.
 

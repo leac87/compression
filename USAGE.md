@@ -1,4 +1,4 @@
-# RPJA 0.9.0 for Windows x64
+# RPJA 0.9.1 for Windows x64
 
 This is a research archiver for preserving **all original JPEG bytes**, including metadata. It is intended for trusted local images and trusted archives. Use it on copies and keep every original. Retain this reader with the archives. It is unsigned experimental software and the format is version-specific.
 
@@ -16,6 +16,17 @@ Extract the entire ZIP into a new directory. Open PowerShell in that directory. 
 Paths may be quoted and contain spaces. All output files and extraction directories must be new. The input files keep their basenames. Choose unique JPEG names, ignoring case, up to 230 UTF-8 bytes. Paths, file dates, alternate data streams and permissions are outside the archive. The client stores and restores the contents of the files themselves.
 
 The independent command accepts 1 to 100 JPEGs. A member can be at most 128 MiB. Total raw data and total archive size are each capped at 512 MiB. Allow extra free disk space in your temporary directory. Keep private inputs and temporary files on a trusted machine. A crash can leave temporary copies. There is no encryption. The outer digest detects accidental corruption and cannot authenticate the sender.
+
+## Choosing the sign model
+
+The default is the locked research model 9. Add **--best** before the packing command to encode and verify two complete archives and save the smaller one. This takes extra time. It can be useful for JPEG files from a camera that consistently favors one sign over the other. Forcing **--bias** uses model 40 alone. It may be worse on other images. Decoding selects the required model automatically.
+
+```powershell
+.\rpja.exe --best pack selected.rpa first.jpg second.jpg
+.\rpja.exe verify selected.rpa
+```
+
+The same options work before album or search. The program chooses one entropy model for the entire archive. Select a new output path each time.
 
 ## Related photographs
 
@@ -42,6 +53,6 @@ For an optional test with Python 3.10 or newer, run the following command. It us
 python tests/smoke.py
 ```
 
-The reader accepts only the RPJA0009 research format. Stock JPEG tools cannot view the compressed archive directly. Restore the JPEGs before opening them in a photo application. There is no HEIC, video, motion-photo or general-purpose file encoder. Photographs that are unsupported by the underlying codec may fail. Compression ratios depend on the files and some outputs may grow.
+The reader accepts the RPJA0009 and RPJA0040 research formats. Stock JPEG tools cannot view the compressed archive directly. Restore the JPEGs before opening them in a photo application. There is no HEIC, video, motion-photo or general-purpose file encoder. Photographs that are unsupported by the underlying codec may fail. Compression ratios depend on the files and some outputs may grow.
 
 Project and source code are at [github.com/leac87/compression](https://github.com/leac87/compression). The initiator is Leandro Cota. OpenAI Codex assisted in the research and development. Contributions are available under MIT with [third-party terms](THIRD_PARTY.md).

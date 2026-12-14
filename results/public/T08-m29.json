@@ -1,0 +1,12 @@
+{
+  "id": "T08",
+  "mode": 29,
+  "model": "ebd8947e16353d0192529490d474637dc5189e3274af88459b7476b90be3a835",
+  "sha": "2608ce8fac18beb731b0f5d06e9f50651f1decfbffb36ba7207fbabb44e4d120",
+  "bytes": 4710686,
+  "payloads": [
+    2355071,
+    2351595
+  ],
+  "verified": true
+}

@@ -142,3 +142,15 @@ fn global_selection() {
         assert_eq!(cost, best);
     }
 }
+#[test]
+fn model_identifiers() {
+    let mut b = archive();
+    b.truncate(b.len() - 32);
+    b[..8].copy_from_slice(BIASED);
+    b.extend(sha(&b).unwrap());
+    assert_eq!(parse(&b).unwrap().len(), 2);
+    b.truncate(b.len() - 32);
+    b[..8].copy_from_slice(b"RPJA0042");
+    b.extend(sha(&b).unwrap());
+    assert!(parse(&b).is_err());
+}

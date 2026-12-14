@@ -45,9 +45,28 @@ The script reads the integer initializer and compares the entire regenerated Vot
 * For fixed amplitudes, the bin addresses computed from absolute strengths are invariant to the three input signs. The theorem compares features at fixed keys and fixed weights. The header's online updates, arithmetic coder, other predictors and prior selection are outside this formalization. In particular, the transformed spatial vote can equal a product even in a mode with the explicit product disabled. Its adaptive weight need not match that of the explicit product.
 * The generator ../scripts/basis.mjs uses cosine samples or first differences along each axis. For a cosine axis the reflection is $i\mapsto7-i$. For a difference axis it is $i\mapsto(6-i)\bmod8$, with the zero endpoint at 7 fixed. The executable table check uses only the resulting integers and tests these identities directly. It makes no assumption about bit-exact evaluation of transcendental functions on other hosts.
 
+## Full catalogue of odd-span rectangles
+
+The [generator and checker](catalogue.py) reads the [shipped integer table](../src/basis.h) and enumerates the 12 ordered endpoint choices with increasing coordinates and odd span on each axis. The target is the upper endpoint on both axes in frequency coordinates. Each of the 144 rectangles has four instantiations. After building VoteAudit, run this from the proofs directory with Python 3.12.
+
+```sh
+lake env python catalogue.py
+```
+
+The command regenerates the sources in a temporary directory, checks byte identity with the distributed Lean modules, invokes Lean 4.36.0 on each and checks every declaration's axioms against the [record](catalogue/record.json). For developers changing the table, the --write flag replaces these generated files. Each module is independently readable in a Lake environment.
+
+* [Mixed differences](catalogue/Plane0.lean)
+* [Horizontal differences](catalogue/Plane1.lean)
+* [Vertical differences](catalogue/Plane2.lean)
+* [Cosine synthesis](catalogue/Plane3.lean)
+
+Each column is a natural number with 64 eleven-bit digits, least significant first. Subtracting 512 from a digit gives its signed integer value. The generator checks that decoding returns the input column exactly. For each set of four columns, Lean checks both reflection identities and sign coherence at all 64 cells by kernel reduction. The generic rectangle theorem then proves both activation rules for every choice of nonnegative integer amplitudes and every assignment of the three signs. The 576 instance names give the plane and four frequency endpoints. These declarations have a separate Lean kernel check. The six replay records for the core proof do not include this later catalogue.
+
+The full catalogue and the direct [C differential test](../tests/rectangle.c) have complementary scopes. Lean proves statements about integer literals, while the C harness runs the released accumulator and vote functions on finitely many inputs. Neither verifies the parser that connects the C source with the literals.
+
 ## Verification boundary
 
-The finite geometry on the four embedded slices is kernel checked. The broader result for 144 interior rectangles per plane follows by applying the conditional Lean theorem to separately checked integer hypotheses. The connection to source files and the audit of the full table use ordinary code inspection and Node.js. Neither full C equivalence nor C undefined behavior is formalized.
+The core development checks the four concrete slices used in the sign-event study. The catalogue additionally checks all 144 odd-span rectangles in each plane. Reading the table and establishing enumeration coverage use Python and an independent Node.js pass. Neither full C equivalence nor C undefined behavior is formalized.
 
 On a three-term prefix with absolute magnitudes at most 16,383, a single contribution is at most $16{,}383\cdot512=8{,}388{,}096$. A candidate field entry has magnitude at most four times that quantity. The running unhalved margin is bounded by $2\cdot64\cdot8{,}388{,}096=1{,}073{,}676{,}288$, using the scalar half-difference bound. The derivative accumulator has magnitude at most $64\cdot512=32{,}768$. These estimates fit signed 32-bit integers for those operations. The source's scaled numerator uses 64-bit arithmetic. This is a manual range check for the stated slice. It does not certify memory layout, casts, input validation, normalization tables or all codec executions.
 

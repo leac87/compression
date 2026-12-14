@@ -1,0 +1,12 @@
+{
+  "id": "T20",
+  "mode": 40,
+  "model": "50f7457f60137dc29f082641a657b56ba300be3958cf84426c6690506e4b6283",
+  "sha": "42110a3dd87201a9ab2c0cc8f1895d78b1bb5bc25b0e95a58e9d36df08a66e58",
+  "bytes": 4878227,
+  "payloads": [
+    2466233,
+    2411842
+  ],
+  "verified": true
+}

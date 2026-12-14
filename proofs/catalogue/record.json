@@ -1,0 +1,30 @@
+{
+  "lean": "4.36.0",
+  "tableSHA256": "aa0307a365c2595b4f45f9abb8db7454de2232c12d064b081fc49b3cfb40dc5c",
+  "planes": [
+    {
+      "plane": 0,
+      "verified": 144,
+      "sourceSHA256": "4df6ee38145db9ff62e6a7a29fb0553d602b38f1d234ccc1968f344d1c44ef28",
+      "declarationsSHA256": "b36b61c9d6c079bfd0d942ac0b43ed548753d7375ba7c15eb440589cf9a003e6"
+    },
+    {
+      "plane": 1,
+      "verified": 144,
+      "sourceSHA256": "fa6a42fd1d6ce6547264bb90a3cf5b55b298bbeff586a38efce32a0b7ee936b9",
+      "declarationsSHA256": "b97a62db6a4a422faf9d38c934c9f6ac4af7d08afa96ab7a9be1ad1797b70edb"
+    },
+    {
+      "plane": 2,
+      "verified": 144,
+      "sourceSHA256": "ca57bef2a7d4b6c547f91050f4691e4d3e02436547d0aa9a37e55c15a92585ea",
+      "declarationsSHA256": "d21ed6dfe6a6e9424530a19f3263d0321b28d55943c788a86abff727efd8c759"
+    },
+    {
+      "plane": 3,
+      "verified": 144,
+      "sourceSHA256": "368491e1a4d8441e866016de9cfc4cdfb5407ceab8f72b6a1490745bde93bbaf",
+      "declarationsSHA256": "e9dfab778fd5d1f3e03ba6876a6e3ecca112ccdd5fd016d64ca1fd4bae027d49"
+    }
+  ]
+}

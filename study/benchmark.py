@@ -63,6 +63,7 @@ if __name__=='__main__':
     maps=base/'maps';maps.mkdir(exist_ok=True)
     logs=base/'rates';logs.mkdir(exist_ok=True)
     if direction=='solo':work=[(i,None) for i in info]
+    elif direction=='confirmation':work=[(i,None) for i in list(info)[128:]]
     elif direction=='subset':work=[(i,None) for i in list(info)[:int(sys.argv[7])]]
     elif direction=='both':work=[(x,y) for a,b in pairs for x,y in [(a,b),(b,a)]]
     elif direction=='forward':work=[(b,a) for a,b in pairs]

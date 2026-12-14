@@ -1,0 +1,12 @@
+{
+  "id": "C01",
+  "mode": 29,
+  "model": "ebd8947e16353d0192529490d474637dc5189e3274af88459b7476b90be3a835",
+  "sha": "9a315c25254fa1d011f5f30fae84eecc79614ce80fcae0a1cc221630f92770b5",
+  "bytes": 5135725,
+  "payloads": [
+    3072745,
+    2062828
+  ],
+  "verified": true
+}

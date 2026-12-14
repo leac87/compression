@@ -9,6 +9,7 @@ Use Windows x64, PowerShell 7, Python 3.12 and Node.js 22 or newer. The tests us
 ```powershell
 ./scripts/install.ps1 -Experiments
 python scripts/verify_download.py downloads
+python scripts/verify_results.py
 python tests/smoke.py --node
 node proofs/basis-check.mjs src/basis.h
 node literature/verify.mjs
@@ -22,25 +23,50 @@ python theory/src/tight.py
 
 The synthetic fixture has a baseline and a progressive JPEG with a comment segment. Both readers must restore all bytes, preserve Unicode basenames and reject a changed archive. With [the registration packages](scripts/vision.ps1) installed, add --album to the smoke command. The compiler-level tests cover the reference graph optimizer, container truncation, invalid references, names and a known SHA-256 vector.
 
+The results check recomputes the public tables from individual public ledgers. It also checks accounting across the private aggregate, sign totals, secondary splits, pair and archive counts, timing medians and proof records. It cannot recreate a confidence interval without its private day records. See [the formal replay instructions](proofs/README.md) to recheck the 56 core declarations and [576 additional instances](proofs/README.md#full-catalogue-of-odd-span-rectangles).
+
+## Test the released spatial functions separately
+
+The [standalone C harness](tests/rectangle.c) includes the production spatial header and substitutes a small state and feature sink. It invokes the actual accumulator and voting functions. It compares the emitted directions and abstentions against the geometric inequalities for 144 odd-span rectangles, 64 amplitude tuples including clipping extremes, all eight sign assignments, four planes and both scores. On x86-64 it also exercises the AVX2 path when the processor supports it. Our run gave 589,824 checks per path, including 231,232 active margins and 184,664 active slopes. This finite test checks values before the learned combination. It does not verify entropy coding.
+
+```powershell
+gcc -std=c11 -O2 -Wall -Wextra -Werror -fsanitize=undefined -fsanitize-undefined-trap-on-error tests/rectangle.c -o check-rectangle.exe
+./check-rectangle.exe
+```
+
 ## Reproduce a public album
 
 The [manifest](results/sources.json) lists 46 public JPEGs with author, license, page, URL, source SHA-256, order and saved side data. The [credits](notes/Credits.md) describe the derivatives. This example requests two public files and checks their bytes. The optional downloader deliberately spaces requests, stops on service errors and never replaces an existing file. If the current Wikimedia revision has changed, consult the linked file history and use the recorded bytes.
 
 ```powershell
 python scripts/fetch_public.py public-photos --group T01 --download
-node scripts/public.mjs 5,9,29,31 T01 public-photos
+node scripts/public.mjs 5,9,29,31,40 T01 public-photos
 ```
 
 For all groups, fetch with --group all, then run the next commands. Registration is unnecessary for recorded-field replay. The dynamic fields used by the new album search can differ across OpenCV builds. The experiment below fixes the earlier choices. Each replay compares the full archive digest with its recorded value and checks decoded JPEG bytes. The experiment checks hashes of the archived **stream** even when a locally rebuilt executable has a different hash. For strict executable matching on one group, use the last command.
 
 ```powershell
-node scripts/public.mjs 5,9,29,31 all public-photos
+node scripts/public.mjs 5,9,29,31,40 all public-photos
 node scripts/public.mjs 34,35,36,37 pilot public-photos
 node scripts/calibration.mjs public-photos
 node scripts/rerun.mjs T01 9 public-photos
 ```
 
 The historical ledgers in results/ record modes up to 8. Their lock files describe the original studies, including old filenames, rather than the final source tree. The current publication records are in results/public/. Historical split names predate model development. Always count T01, T04, T07 and T09 as pilots. The 28 other related files were used in earlier experiments. C01 and C02 are unrelated pairs. The six F groups are independent public phone files. Public-source geometry and per-image digests are published only for these prior public inputs.
+
+To repeat the one-thread timing experiment, run `python scripts/speed.py public-photos` on a quiet machine with the two T01 files. The four orders place each model once in each position. Compare your medians with [the recorded trials](timings/serial.json). Exact elapsed times will differ.
+
+## Build the manuscript
+
+From the repository root use a separate Python 3.12 environment with the [typesetting dependencies](paper/requirements.txt). The Matplotlib wheel supplies STIX and DejaVu fonts. The build reads the published numbers locally. It regenerates both the PDF and the Markdown reading edition in paper/. The document timestamp is fixed for reproducible builds. For a separate syntax and extraction check install pypdf 6.21.4. Poppler can render pages for inspection.
+
+```powershell
+python -m pip install -r paper/requirements.txt
+python scripts/verify_results.py
+python -B paper/write.py
+python -m pip install pypdf==6.21.4
+python scripts/verify_paper.py
+```
 
 ## Model map
 
@@ -65,7 +91,9 @@ The historical ledgers in results/ record modes up to 8. Their lock files descri
 | 36 | Mode 9 with the same 27-context contribution as mode 31 |
 | 37 | Mode 9 with matched middle-sign and product votes on collinear triples |
 
-Modes 36 and 37 are follow-ups prompted by a result on the native subset. Mode 31 is an adaptation of an older model to PJA. No claim is made of replicating the entire ADCTC codec. Modes 34 and 35 use [the quadrilateral expression](src/rectangle.h) for evaluating an isolated rectangle within a longer prefix. Additional terms can make the full spatial field behave differently. The flat-basis control evaluates the same length expression. These interventions distinguish the rectangular restriction, spatial weighting and changing the rest of the learner.
+Modes 36 and 37 are follow-ups prompted by a result on the native subset. Mode 31 is an adaptation of an older model to PJA. No claim is made of replicating the entire ADCTC codec. Modes 34 and 35 use [the quadrilateral expression](src/rectangle.h) for evaluating an isolated rectangle within a longer prefix. Additional terms can make the full spatial field behave differently. Zero-valued scores select the zero bin and the sign product still supplies the direction. The flat-basis control evaluates the same length expression. These interventions distinguish the rectangular restriction, spatial weighting and changing the rest of the learner.
+
+The [secondary protocol](study/FOLLOWUP.md) adds the following comparisons. M38 adds one global intercept to the earlier M9 learner. M39 adds both that global term and six conditional biases by position, magnitude, frequency or density. M40 adds the full 27-way table as well. These sign-independent updates can represent a preference for one sign even when all active odd votes average to zero. The choice was made on the first 32 of the 128 exploratory native files. Do not combine those results with the 480-file confirmation. The end-user --best command runs both M9 and M40 and chooses by measured size for that archive. The paper reports these models separately.
 
 ## Build from source
 

@@ -1,0 +1,37 @@
+{
+  "archives": 39,
+  "restored": 78,
+  "allExact": true,
+  "attemptedFields": 468,
+  "skippedFields": 0,
+  "model": {
+    "9": 0,
+    "40": 39
+  },
+  "step": {
+    "0": 0,
+    "40": 2,
+    "64": 8,
+    "96": 29
+  },
+  "vsFixed": {
+    "count": 39,
+    "clusters": 32,
+    "baseline": 102225643,
+    "actual": 101735202,
+    "saved": 490441,
+    "percent": 0.479763,
+    "win": 39,
+    "tie": 0,
+    "loss": 0,
+    "p10MedianP90": [
+      0.309591,
+      0.480703,
+      0.76467
+    ],
+    "day95": [
+      0.421147,
+      0.561063
+    ]
+  }
+}

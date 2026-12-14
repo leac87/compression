@@ -62,6 +62,15 @@ def summary(f):
           ('8','2'),('30','2'),('32','2'),('31','2'),('5','31'),('31','9'),('29','9'),('2','34'),('2','35'),('35','34'),
           ('9','36'),('9','37')]:
             report(a,b,ids[:128],out['subset'])
+        arms=['36','37','38','39','40']
+        if all(ready(k,ids[:32]) for k in ['9']+arms):
+            size={k:sum(n(k,i) for i in ids[:32]) for k in ['9']+arms}
+            winner=min(arms,key=lambda k:(size[k],int(k)))
+            out['secondary']=dict(nPilot=32,selection=size,winner=winner)
+            if ready(winner,ids[128:]) and ready('9',ids[128:]):
+                out['secondary']['vs9']=compare('9',winner,ids[128:])
+                out['secondary']['vsPJA']=compare('pja',winner,ids[128:])
+                out['secondary']['vsJPEG']=compare('jpeg',winner,ids[128:])
     selected=[i for p in pairs for i in p]
     for m in ['0','9']:
         solo='pja' if m=='0' else m
@@ -98,7 +107,7 @@ if __name__=='__main__':
         for f,t in out.items():
             assert all(v['errors']==0 for v in t['trials'].values())
             assert 'old_new' in t['paired'] and '5_9' in t['solo']
-        assert len(out['native']['subset'])>=17
+        assert len(out['native']['subset'])>=19 and 'vs9' in out['native']['secondary']
     if '--write' in sys.argv:
         Path('aggregate.json').write_text(json.dumps(out,indent=2)+'\n',encoding='utf8')
     for f,t in out.items():

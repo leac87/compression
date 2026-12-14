@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite this software and its accompanying research preprint when building on this work."
+type: software
+title: "RPJA — reversible JPEG recompression"
+authors:
+  - family-names: "Cota"
+    given-names: "Leandro"
+    website: "https://github.com/leac87"
+version: "0.9.1"
+date-released: "2026-12-13"
+repository-code: "https://github.com/leac87/compression"
+url: "https://github.com/leac87/compression"
+license: MIT
+abstract: "A byte-exact experimental JPEG archiver with online sign prediction, optional aligned reference images, a Windows reader, Lean proofs, and a replication study. Leandro Cota initiated the project with research and implementation assistance from OpenAI Codex."
+keywords:
+  - "JPEG recompression"
+  - "transform coding"
+  - "sign prediction"
+  - "Lean"
+preferred-citation:
+  type: report
+  title: "When JPEG sign predictors agree"
+  authors:
+    - family-names: "Cota"
+      given-names: "Leandro"
+  year: 2026
+  month: 12
+  version: "0.9.1"
+  url: "https://github.com/leac87/compression/blob/v0.9.1/paper/when-jpeg-sign-predictors-agree.pdf"
+  institution:
+    name: "Independent research"

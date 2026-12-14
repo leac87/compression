@@ -1,0 +1,12 @@
+{
+  "id": "X08",
+  "mode": 9,
+  "model": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+  "sha": "4338bda59dff48e6c529f2f59a4972668006f5236ee6e769ede1287689b602e4",
+  "bytes": 4850149,
+  "payloads": [
+    2445576,
+    2401514
+  ],
+  "verified": true
+}

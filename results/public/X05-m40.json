@@ -1,0 +1,12 @@
+{
+  "id": "X05",
+  "mode": 40,
+  "model": "50f7457f60137dc29f082641a657b56ba300be3958cf84426c6690506e4b6283",
+  "sha": "81d6a0bc608be4ea4d8bc410408ca9791aab6302ad733a3cd1e00bb988027a76",
+  "bytes": 6588422,
+  "payloads": [
+    3027106,
+    3553984
+  ],
+  "verified": true
+}

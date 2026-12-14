@@ -1,0 +1,14 @@
+{
+  "id": "T12",
+  "mode": 9,
+  "model": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+  "sha": "cfce4e5314efbeaaa953b623bc8d21ab2c791c20d137456c6db57f22d4bc5da2",
+  "bytes": 13055797,
+  "payloads": [
+    3068800,
+    3323369,
+    3387651,
+    3264950
+  ],
+  "verified": true
+}

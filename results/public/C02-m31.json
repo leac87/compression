@@ -1,0 +1,12 @@
+{
+  "id": "C02",
+  "mode": 31,
+  "model": "2d0bf80a80048cf76aeee4488a10485c0c22ddec2c9bfcffee27c6750d47c39a",
+  "sha": "72c1ae369941e8dd83e3fa408337e643f247dd930c8652225c4411164cb7e9c3",
+  "bytes": 4424549,
+  "payloads": [
+    2855515,
+    1568882
+  ],
+  "verified": true
+}

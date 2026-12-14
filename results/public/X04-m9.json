@@ -1,0 +1,12 @@
+{
+  "id": "X04",
+  "mode": 9,
+  "model": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+  "sha": "8969b4b996e90d24e22675cd1ada4e6e8d3847422c6d7a529664fbeadcb2cc1a",
+  "bytes": 8750255,
+  "payloads": [
+    4861200,
+    3875892
+  ],
+  "verified": true
+}

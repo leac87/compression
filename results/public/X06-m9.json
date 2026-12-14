@@ -1,0 +1,12 @@
+{
+  "id": "X06",
+  "mode": 9,
+  "model": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+  "sha": "91e44618f786a615b9f9b9c085c3c30d6c313acbe7dbfd325240ce7089a2cd8e",
+  "bytes": 12126245,
+  "payloads": [
+    6763151,
+    5339270
+  ],
+  "verified": true
+}

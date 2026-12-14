@@ -4,7 +4,7 @@ param([switch]$Experiments)
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $kind=if($Experiments){'experiments'}else{'client'}
-$name="rpja-0.9.0-$kind-win64"
+$name="rpja-0.9.1-$kind-win64"
 $file=Join-Path $root "downloads/$name.zip"
 $line=Get-Content -LiteralPath "$root/downloads/SHA256SUMS" | Where-Object { $_.EndsWith("  $name.zip") }
 if(!$line -or (Get-FileHash -LiteralPath $file).Hash -ne $line.Split(' ')[0]){throw 'ZIP checksum did not match'}

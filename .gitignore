@@ -43,3 +43,6 @@
 /study/*.json
 !/study/aggregate.json
 !/study/audit.json
+!/study/signs.json
+!/study/search.json
+/study/search-private/

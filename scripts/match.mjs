@@ -1,7 +1,7 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 const mode=Number(process.argv[2]);
-assert([0,1,2,3,4,5,6,7,8,9,25,26,27,28,29,30,31,32,34,35,36,37].includes(mode));
+assert([0,1,2,3,4,5,6,7,8,9,25,26,27,28,29,30,31,32,34,35,36,37,38,39,40].includes(mode));
 let src=await readFile(new URL(mode<=3||[8,30,31,32,34,35].includes(mode)?'../src/signed-v1.h':'../src/relation.h',import.meta.url),'utf8');
 src=src.replace('int l,int a,int hasRef,int ref){','int l,int a,int hasRef,int ref,int amp){');
 if(mode===8) {
@@ -16,7 +16,7 @@ if(mode===8) {
 // Mode 32 matches the other 17 terms' masks and capacity using first signs.
 if(mode===30)src=src.replace('i<18;i++','i<1;i++');
 if(mode===32)src=src.replace('int t=trip(b,c,f);','int t=i==0?trip(b,c,f):((b&&c&&f)?nzsign(b):0);');
-if(mode===31||mode===36){
+if(mode===31||mode===36||mode===40){
  // Adapt all three definitions. Missing coefficients use a third state.
  // Fit a learned intercept for each of the 27 contexts on top of mode 1 or mode 9.
  const b=src.indexOf('    int z0=');
@@ -32,6 +32,24 @@ if(mode===31||mode===36){
         feature(s,${mode===31?2200:54000}+9*k1+3*k2+k3,1);
     }
 `+src.slice(b);
+}
+// Follow-up bias controls. The earlier odd predictor can have nonzero
+// residuals in its even part. One global bias and three common classes
+// of magnitude/frequency conditioning probe that component directly.
+if([38,39,40].includes(mode)){
+ const at=src.indexOf('    int z0=');assert(at>0);
+ let extra='    feature(s,57000,1);\n';
+ if(mode!==38)extra+=`    {
+        int size=clip(x-1,7);
+        feature(s,57064+pos,1);
+        feature(s,57128+size,1);
+        feature(s,57144+8*freq+size,1);
+        feature(s,57176+8*dens+size,1);
+        feature(s,57208+8*pos+size,1);
+        feature(s,57720+4*pos+dens,1);
+    }
+`;
+ src=src.slice(0,at)+extra+src.slice(at);
 }
 if(mode===37){
  src=src.replace("loc[320], val[320]","loc[384], val[384]");

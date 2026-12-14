@@ -1,0 +1,12 @@
+{
+  "id": "T09",
+  "mode": 9,
+  "model": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+  "sha": "83b06ccad34e2b268a8ec39eb112dc3bc9ec772a5cb9f871f7b49e4fb1921419",
+  "bytes": 6705403,
+  "payloads": [
+    3573113,
+    3117539
+  ],
+  "verified": true
+}

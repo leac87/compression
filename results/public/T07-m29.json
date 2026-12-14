@@ -1,0 +1,12 @@
+{
+  "id": "T07",
+  "mode": 29,
+  "model": "ebd8947e16353d0192529490d474637dc5189e3274af88459b7476b90be3a835",
+  "sha": "836db0564abbd3fa815d1d0d26ce7c1e054ec885de603268c2bde037c7ff73b8",
+  "bytes": 2989019,
+  "payloads": [
+    1484022,
+    1504845
+  ],
+  "verified": true
+}

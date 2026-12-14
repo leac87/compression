@@ -1,0 +1,12 @@
+{
+  "id": "T05",
+  "mode": 9,
+  "model": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+  "sha": "c17693be45917d06a1077f04d09c2011b9b37ae32f35cfd03e44ab1a586cb5d5",
+  "bytes": 4121372,
+  "payloads": [
+    1798892,
+    2322328
+  ],
+  "verified": true
+}

@@ -17,10 +17,10 @@ def safe(path,data):
 def make(kind):
     items=['LICENSE','THIRD_PARTY.md','PJA-LICENSE','PJA-NOTICE','Lepton-LICENSE.txt','Lepton-NOTICE.txt',
         'USAGE.md','scripts/vision.ps1','scripts/fit.py','scripts/align.py','tests/vectors.json','tests/smoke.py',
-        'projector/CHANGES.md','rpja.exe','tools/model9.exe','tools/projector.exe']
+        'projector/CHANGES.md','rpja.exe','tools/model9.exe','tools/model40.exe','tools/projector.exe']
     items+=['licenses/'+k for k in ['Cargo.txt','FreePascal-RTL.txt','MinGW-w64.txt','Rust-COPYRIGHT.txt','Rust-LICENSE-APACHE.txt','Rust-LICENSE-MIT.txt']]
     if kind=='experiments':
-        items+=['tools/pja.exe']+['tools/model%d.exe'%k for k in (0,1,2,3,4,5,6,8,25,28,29,30,31,32,33,34,35,36,37)]
+        items+=['tools/pja.exe']+['tools/model%d.exe'%k for k in (0,1,2,3,4,5,6,8,25,28,29,30,31,32,33,34,35,36,37,38,39)]
     data={}
     for i in sorted(items):
         p=cfg.projector if i=='tools/projector.exe' else root/i
@@ -29,7 +29,7 @@ def make(kind):
         if not i.endswith('.exe'):data[i]=data[i].replace(b'\r\n',b'\n')
         safe(i,data[i])
     data['SHA256SUMS']=''.join(sha(v)+'  '+k+'\n' for k,v in data.items()).encode()
-    folder='rpja-0.9.0-'+kind+'-win64'
+    folder='rpja-0.9.1-'+kind+'-win64'
     dst=cfg.out/(folder+'.zip')
     with zipfile.ZipFile(dst,'w') as z:
         for file,bytes_ in data.items():

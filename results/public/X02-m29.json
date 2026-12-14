@@ -1,0 +1,12 @@
+{
+  "id": "X02",
+  "mode": 29,
+  "model": "ebd8947e16353d0192529490d474637dc5189e3274af88459b7476b90be3a835",
+  "sha": "3e25457ea1d119f52b5e174e8e83c01f3238bc2c352c53db688e03702cd84b7a",
+  "bytes": 4702331,
+  "payloads": [
+    2246206,
+    2444831
+  ],
+  "verified": true
+}

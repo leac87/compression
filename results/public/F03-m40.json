@@ -1,0 +1,11 @@
+{
+  "id": "F03",
+  "mode": 40,
+  "model": "50f7457f60137dc29f082641a657b56ba300be3958cf84426c6690506e4b6283",
+  "sha": "ba89da99d8808eeab705131a3e6a16418c4696a2fa8b1628cc7561be256f42ff",
+  "bytes": 2193438,
+  "payloads": [
+    2193343
+  ],
+  "verified": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "T19",
+  "mode": 9,
+  "model": "5dcdef2d3e8c720123297305290aed6527128bd91e5ee1ae9e6cf0e4876c247b",
+  "sha": "57d219ff0eedbf02c02fbc53abcfc8d93ed989cc07347c6e3e4119dcc4463aea",
+  "bytes": 3896401,
+  "payloads": [
+    1938233,
+    1958016
+  ],
+  "verified": true
+}

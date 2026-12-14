@@ -57,7 +57,7 @@ For natural row-major frequencies $9,10,17$ predicting $18$, the corresponding l
 
 On the mixed-difference plane, amplitudes $(1,1,1,2)$ give only the derivative vote. Amplitudes $(1,1,4,1)$ give only the margin vote. Neither activation test subsumes the other.
 
-The general proof assumes two signed reflection permutations and a nonnegative column product. Lean verifies these hypotheses on all four displayed integer slices and proves the result there for **all integer amplitudes** that are nonnegative. A separate executable check verifies the hypotheses on all 144 odd-span interior rectangles in each plane of the supplied basis table. The C program calls the sign model after learning a nonzero magnitude and skips a plane of zero norm. Claims about actual feature emission presume the usual positive target amplitude and positive norm.
+The general proof assumes two signed reflection permutations and a nonnegative column product. Lean verifies these hypotheses on all four displayed integer slices and proves the result there for **all integer amplitudes** that are nonnegative. The [extended catalogue](README.md#full-catalogue-of-odd-span-rectangles) instantiates the same Lean theorem for all 144 odd-span interior rectangles in each of the four planes. A separate Node.js check verifies the numerical hypotheses directly on the supplied basis table. The C program calls the sign model after learning a nonzero magnitude and skips a plane of zero norm. Claims about actual feature emission presume the usual positive target amplitude and positive norm.
 
 ## What one extra vote can predict
 

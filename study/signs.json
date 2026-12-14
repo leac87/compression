@@ -1,0 +1,83 @@
+{
+  "jpeglib": "1.0.2",
+  "libjpeg": "6b",
+  "native": {
+    "codec": {
+      "images": 32,
+      "events": 32098446,
+      "negative": 19105757,
+      "sumForecast": 1055131738288,
+      "observed": 0.5952237376226874,
+      "forecast": 0.5015829310766492,
+      "excessNegativeFiles": 31,
+      "pooledHindsightBits": 817269.1189536955,
+      "imageHindsightBits": 907365.5349678036,
+      "imageBiasBits": 938248.2109052018
+    },
+    "primary": {
+      "files": 32,
+      "events": 32078100,
+      "negative": 19095294,
+      "excessNegativeFiles": 31,
+      "byMagnitude": [
+        [
+          7950360,
+          13169105
+        ],
+        [
+          2117294,
+          2699452
+        ],
+        [
+          2915152,
+          3226737
+        ]
+      ],
+      "pooledBiasBits": 845338.9494668273,
+      "frequencyBiasBits": 1143359.3829343924,
+      "frequencyMagnitudeBiasBits": 1228594.5555542149
+    },
+    "auxiliary": {
+      "filesWithParts": 2,
+      "uniquePartsPerHostSummed": 2,
+      "events": 20346,
+      "negative": 10463
+    }
+  },
+  "public": {
+    "codec": {
+      "events": 121739538,
+      "negative": 60488716,
+      "sumForecast": 3989125181152
+    },
+    "primary": {
+      "files": 46,
+      "events": 119429519,
+      "negative": 59335299,
+      "excessNegativeFiles": 7,
+      "byMagnitude": [
+        [
+          34320040,
+          33732714
+        ],
+        [
+          9787711,
+          9686964
+        ],
+        [
+          15986469,
+          15915621
+        ]
+      ],
+      "pooledBiasBits": 3478.7956916874973,
+      "frequencyBiasBits": 16322.924481249007,
+      "frequencyMagnitudeBiasBits": 18957.97069227764
+    },
+    "auxiliary": {
+      "filesWithParts": 44,
+      "uniquePartsPerHostSummed": 72,
+      "events": 2310019,
+      "negative": 1153417
+    }
+  }
+}
