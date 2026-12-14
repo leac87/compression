@@ -1,8 +1,10 @@
 # RPJA · Reversible JPEG recompression
 
+Read [**When JPEG sign predictors agree** (PDF on Google Drive)](https://drive.google.com/file/d/1epUKCPnfUpGWA16gOMnI6XqexXQkqSae/view?usp=drivesdk) for the mathematics and compression results behind RPJA.
+
 **Initiated by [Leandro Cota](https://github.com/leac87)** · Research release 0.9.1 · 13 December 2026
 
-[Read the paper (PDF)](paper/when-jpeg-sign-predictors-agree.pdf) · [Reading edition](paper/README.md) · [Download for Windows x64](https://github.com/leac87/compression/raw/refs/tags/v0.9.1/downloads/rpja-0.9.1-client-win64.zip) · [Instructions](USAGE.md) · [Lean proofs](proofs/README.md) · [Replication](REPRODUCING.md)
+[PDF on GitHub](paper/when-jpeg-sign-predictors-agree.pdf) · [LaTeX source](paper/when-jpeg-sign-predictors-agree.tex) · [Reading edition](paper/README.md) · [Download for Windows x64](https://github.com/leac87/compression/raw/refs/tags/v0.9.1/downloads/rpja-0.9.1-client-win64.zip) · [Instructions](USAGE.md) · [Lean proofs](proofs/README.md) · [Replication](REPRODUCING.md)
 
 RPJA compresses existing JPEG files and verifies that they restore **byte for byte**, including their metadata. It builds on [PJA 0.9.16](https://github.com/YadeWira/PJA/tree/f73091dd138ad446ab3b0b1d9b14e93975505d6e). It learns to predict the signs of transform coefficients from the part of the image the decoder already knows. On related photographs it can also use another decoded member, when the savings pay for alignment and the extra data.
 

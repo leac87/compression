@@ -1,0 +1,898 @@
+% Independent research preprint. See ../REPRODUCING.md for a full rebuild.
+% From this directory, the checked-in tables and figures suffice for
+%     pdflatex when-jpeg-sign-predictors-agree.tex   (three runs)
+\documentclass[10pt,letterpaper,twocolumn]{article}
+\usepackage[letterpaper,left=.77in,right=.77in,top=.83in,bottom=.84in,footskip=27pt]{geometry}
+\usepackage{amsmath,amsthm,booktabs,graphicx,caption}
+\usepackage{newtxtext,newtxmath}
+\renewcommand{\ttdefault}{cmtt}
+\usepackage{microtype,balance,titlesec,needspace}
+\ifdefined\pdftrailerid
+  \pdftrailerid{}
+  \pdfsuppressptexinfo=15
+\fi
+\usepackage[hidelinks,unicode,pdfencoding=auto,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={When JPEG sign predictors agree},pdfauthor={Leandro Cota},
+ pdfsubject={A geometric criterion and a test in lossless recompression},
+ pdfkeywords={JPEG, lossless recompression, DCT, sign prediction, Lean}}
+\input{generated/results}
+\setlength{\columnsep}{18pt}
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{1em}
+\setlength{\textfloatsep}{12pt plus 3pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\bottomfraction}{.65}
+\renewcommand{\textfraction}{.10}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\titleformat{\section}{\large\bfseries}{\thesection.}{.48em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.48em}{}
+\titlespacing*{\section}{0pt}{11pt plus 2pt minus 1pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 1pt}{3pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=4pt,justification=justified,singlelinecheck=false}
+\captionsetup[table]{position=above}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\tablefont}{\fontsize{8.3}{9.85}\selectfont\setlength{\tabcolsep}{1pt}\renewcommand{\arraystretch}{1.08}}
+\newcommand{\tabstart}[1]{\par\centering\tablefont\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule}
+\newcommand{\tabend}{\bottomrule\end{tabular*}\par}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\bits}{\{-1,1\}}
+\newcommand{\dataset}{\href{https://github.com/leac87/compression}{\texttt{github.com/leac87/compression}}}
+\hyphenation{re-com-pres-sion co-ef-fi-cient co-ef-fi-cients pre-dic-tors}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\begin{document}
+\twocolumn[{
+\begin{center}
+{\fontsize{23}{26}\selectfont\bfseries When JPEG sign predictors agree\par}
+\vspace{4pt}
+{\fontsize{14.5}{17}\selectfont A geometric criterion and a test in lossless recompression\par}
+\vspace{13pt}
+{\large\bfseries Leandro Cota\par}
+\vspace{2pt}
+Independent researcher \quad\textperiodcentered\quad
+\href{https://github.com/leac87}{\texttt{@leac87}}\par
+\vspace{3pt}
+{\small Preprint, 13 December 2026\par}
+\end{center}
+\vspace{3pt}
+\begin{center}
+\begin{minipage}{.915\textwidth}
+\small
+\noindent\textbf{Abstract.}\enspace
+Two predictors for the sign of a JPEG coefficient may encode the same
+information. One multiplies three known signs. The other compares
+absolute spatial costs for the two possible signs. We prove that when
+the only three nonzero prior terms form an odd-span frequency rectangle
+with the target, each of four rounded spatial predictors either abstains
+or returns the stored sign product. A strict quadrilateral inequality
+determines when the cost comparison is active. Its symmetric slope
+obeys a nonstrict triangle inequality. We formalize both statements in
+Lean and check all 576 rectangle and plane combinations. On 46 public
+JPEGs, all 5,516,167 active votes on the tested configuration agreed
+with the product, which predicted the true sign only 51.46\% of the time.
+We evaluate the predictors in RPJA, a byte-exact JPEG recompressor.
+On 608 camera-tagged files, the primary model reduced total bytes by
+1.693\% relative to PJA 0.9.16 and by 26.659\% relative to the original
+JPEGs. Optional references saved a further 0.696\% on 39 pairs from
+this sample. A direct test of the geometric weighting favored a simpler
+control, limiting how much of the measured gain can be attributed to
+the theorem.
+\par\medskip
+\noindent\textit{Keywords:} JPEG recompression, discrete cosine transform,
+sign prediction, entropy coding, formal verification.
+\end{minipage}
+\end{center}
+\vspace{8pt}
+}]
+
+\section{Introduction}\label{sec:intro}
+A JPEG coefficient with known nonzero magnitude still requires a sign.
+How much of that bit can the decoder predict? We study this question
+under a strict recovery requirement. Decoding must reproduce the input
+file byte for byte, including its metadata and entropy coding choices.
+A reversible recompressor can recover the quantized coefficients, model
+their dependencies, and retain the information needed to reconstruct
+the original stream~\cite{pja,lepton}.
+
+Consider two ways to predict a sign. A \emph{spectral} rule multiplies
+the signs of three neighboring coefficients. A \emph{spatial} rule
+partially reconstructs the block with each candidate sign and chooses
+the lower absolute cost. It is tempting to treat the two as independent
+sources of evidence. If a spatial predictor already encodes the same
+product, removing the explicit product from a model leaves some of
+its information available.
+
+We identify a class of prefixes for which this redundancy is exact.
+Here a prefix consists of the coefficients already processed by the
+decoder. For a fixed rectangle of frequencies, magnitudes determine
+whether either spatial test votes. The three signs determine the
+direction of every active vote. The distinction leads to a controlled
+comparison of products, their availability conditions and their
+spatial weights.
+
+We make three contributions. First, we prove a noncancellation and
+activation criterion for integer cosine and difference fields
+(Section~\ref{sec:geometry}). Second, we characterize when one such
+vote can improve a fixed sequence of probability forecasts and check
+the identity in real JPEGs (Section~\ref{sec:loss}). Third, we integrate
+the predictors into a reversible coder and measure independent
+compression, reference selection and sign bias separately
+(Sections~\ref{sec:coder}--\ref{sec:bias}). The experiment distinguishes
+agreement between two predictors from accuracy against the true sign
+and from the cost of a complete archive.
+
+\section{Related work}\label{sec:related}
+\textbf{Sign contexts.}
+In 2008, Ponomarenko et al.~\cite[Fig.~4]{adctc} used the other three
+corners of a frequency square to classify the fourth sign. Reading
+\texttt{IN [1,3]} as membership in $\{1,3\}$, their first context
+records the parity of the number of positive signs, with a third state
+when an operand is zero. Up to relabeling, this is the adjacent sign
+product. The other two contexts act on horizontal and vertical triples.
+With three nonzero signs $A,B,C$, their signed output equals $B$ when
+$A=C$ and zero otherwise, or $(B+ABC)/2$. We adapt the entire
+27-state index as a control.
+
+PJA and PAQ8PX provide relevant implementations~\cite{pja,paq}.
+Miroshnichenko et al.~\cite{signs} combine reference-specific sign
+probabilities by logistic mixing and allow the locations to vary by
+image. Learned JPEG recompressors model dependencies across frequencies
+and channels~\cite{guo}. Published rates on different sources and under
+different recovery requirements do not determine a common ranking.
+
+\textbf{Spatial prediction.}
+Previous work compares transform sign hypotheses in the spatial
+domain~\cite{filippov}. Lainema~\cite{nokia} evaluates a positive or
+negative coefficient against prior reconstructed values, and Shingala
+et al.~\cite{dolby} describe absolute residual costs within a transform
+unit. Lepton uses evidence near block boundaries~\cite{lepton}.
+PAQ8PX also computes partial row and column projections~\cite{paq}.
+
+\textbf{Geometry and information.}
+The scalar interval in our proof occurs in quadrilateral
+geometry~\cite{hausmann,mandini}. An equivalent alternating sum appears
+in a polygon volume formula~\cite{khoi}. The particular step here is to
+combine that identity with signed reflections of a rounded basis and
+show that the cell contributions cannot cancel. Joint compression of
+related JPEGs also has precedents~\cite{wu}. Recent analyses of noisy
+Boolean observations~\cite{openai,bit} motivate the separate
+fixed-feature question in Section~\ref{sec:marginal}.
+
+\section{Geometry of a spatial sign vote}\label{sec:geometry}
+Index an $8\times8$ frequency block by $k=u+8v$. The interior positions
+satisfy $1\leq u,v\leq 7$. At the sign decision, the magnitude of the
+current coefficient and the earlier interior coefficients are known.
+For features we multiply each absolute quantized value by its
+quantizer and clip to 16,383. This operation leaves the coded values
+unchanged. The stored sign is $+1$ for a negative physical coefficient
+because the modeled bit is the negative flag.
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=\linewidth]{generated/rectangle.pdf}
+\caption{Left, the three earlier nonzero frequencies and target 18.
+Other preceding interior coefficients must vanish for this example.
+Right, sides $(2,4)$ and $(3,4)$ permit a common diagonal in $[2,6]$,
+an interval of length four.}
+\label{fig:square}
+\end{figure}
+
+\subsection{Two scores}
+Let $A_i$ be the partial field at spatial cell $i$, let $g_i$ be the
+target basis entry and let $d>0$ be the candidate magnitude. With
+$\sgn(0)=0$, define the margin $M$ and slope $S$ by
+\begin{equation}\label{eq:scores}
+\begin{aligned}
+ f_D(u)&=\tfrac12(|u+D|-|u-D|),\\
+ M&=\sum_i f_{d g_i}(A_i),\qquad
+ S=\sum_i g_i\,\sgn(A_i).
+\end{aligned}
+\end{equation}
+A positive margin favors a negative physical coefficient. A zero score
+abstains. A subsequent probability model can learn to reverse a vote.
+
+We use the cosine synthesis, its two scaled axial first differences
+and its scaled mixed first difference. Each plane multiplies one of
+the following factors along each axis, then scales the product by 512
+and rounds to the nearest integer.
+\begin{equation}\label{eq:basis}
+\begin{aligned}
+ C_j(r)&=\cos\!\left(\frac{\pi(2r+1)j}{16}\right),\\
+ D_j(r)&=\sin\!\left(\frac{\pi(r+1)j}{8}\right)
+          \sin\!\left(\frac{\pi j}{16}\right).
+\end{aligned}
+\end{equation}
+For $0\leq r<7$, $D_j(r)=(C_j(r)-C_j(r+1))/2$, and the
+last difference is zero. Our proofs concern the resulting integers.
+
+\Needspace{8\baselineskip}
+\subsection{Activation and direction}
+\begin{theorem}[Rectangle criterion]\label{thm:rect}
+Suppose the only three nonzero terms in the partial field, together
+with the target, form an axis-aligned frequency rectangle whose
+horizontal and vertical spans are odd. Fix positive integer magnitudes
+and write $x,y,z\in\bits$ for the three physical signs. In each of the
+four planes, each of $\sgn M$ and $\sgn S$ is either identically zero
+or identically $-xyz$ over the eight sign assignments.
+
+Let $a_i,b_i,c_i$ be the absolute values of the three prior contributions
+at cell $i$. The margin is active exactly when, at some cell, all four
+lengths $a_i,b_i,c_i,d|g_i|$ are positive and each is strictly smaller
+than the sum of the other three. The slope is active exactly when some
+cell has $g_i\ne0$ and three positive lengths $a_i,b_i,c_i$ satisfying
+the nonstrict triangle inequalities.
+\end{theorem}
+
+\begin{proof}
+Reflect $r$ to $7-r$ for a cosine factor and to $6-r$ modulo eight
+for a difference factor. The latter reflection fixes the zero endpoint.
+A reflected factor gains a sign determined by frequency parity, with
+an extra common minus sign for differences. We check these identities
+on the actual rounded arrays.
+
+Order the prior columns according to where their parities differ
+from the target, first on both axes, then only vertically, then only
+horizontally. Up to a common sign, the reflections act on the four
+columns by $(-,+,-,+)$ and $(-,-,+,+)$. A common reversal leaves
+both scores unchanged. Reversing just the three prior signs negates
+both scores. These operations generate each individual prior reversal.
+Thus either score equals $xyz$ times its value for three positive
+physical signs.
+
+At one cell, temporarily denote the signed contributions at positive
+inputs by $a,b,c,D$. Sum its margin over the identity, both reflections
+and their composition, counting fixed cells with multiplicity. The
+result is
+\begin{equation}\label{eq:orbit}
+\begin{aligned}
+ &f_D(a+b+c)+f_D(a-b-c)\\[-2pt]
+ &\quad{}-f_D(a+b-c)-f_D(a-b+c).
+\end{aligned}
+\end{equation}
+This expression is odd in each argument separately. Around a rectangle
+each one-dimensional factor occurs twice. Rounding can preserve its
+sign or give zero, so the product $abcD$ is
+nonnegative. Replacing all four arguments by their absolute values
+therefore preserves~\eqref{eq:orbit}. Below, $a,b,c,D$ are lengths.
+
+Clipping $t+c$ and $t-c$ to $[-D,D]$ and subtracting gives
+\begin{equation}\label{eq:band}
+\begin{aligned}
+ &f_D(t+c)-f_D(t-c)\\
+ &\quad=\max\{0,\min(2\min(c,D),c+D-|t|)\}.
+\end{aligned}
+\end{equation}
+Evaluate~\eqref{eq:band} at $a+b$ and subtract its value at $a-b$.
+The result is the negative length of the intersection of the intervals
+$[|a-b|,a+b]$ and $[|c-D|,c+D]$~\cite{hausmann,mandini,khoi}.
+Writing $m$ and $L$ for the shortest and longest of the four lengths
+and $T$ for their sum, this length is
+\begin{equation}\label{eq:room}
+ R(a,b,c,D)=\max\{0,\min(2m,T-2L)\}.
+\end{equation}
+It follows by subtracting the larger lower endpoint from the smaller
+upper endpoint and clipping at zero.
+
+For integer $u$, $f_1(u)=\sgn(u)$. Summing the four copies of each
+score yields
+\begin{equation}\label{eq:sum}
+\begin{aligned}
+4M_{+++}&=-\sum_i R(a_i,b_i,c_i,d|g_i|),\\
+4S_{+++}&=-\sum_i |g_i|R(a_i,b_i,c_i,1).
+\end{aligned}
+\end{equation}
+No terms on either right-hand side can cancel. Positivity of
+$R$ is the strict quadrilateral condition. With positive integers
+and fourth side one, each of the other three must be at most the sum
+of the remaining two. This proves the slope criterion. Every active
+vote has direction $-xyz$, the product of the stored signs.
+\end{proof}
+
+Additional terms can change the result. The two activity tests also
+differ even on a single rectangle. For the mixed-difference plane in
+Figure~\ref{fig:square}, amplitudes $(1,1,1,2)$ activate only the slope,
+while $(1,1,4,1)$ activate only the margin. Both examples are checked
+in the formal development.
+
+\section{Sign information and log loss}\label{sec:loss}
+\subsection{A marginal statistic can miss a bit}\label{sec:marginal}
+Let $X$ be a vector of signs, $F$ a feature with at most $K$ values,
+and $Y$ the result of independent sign flips with probabilities
+$\epsilon_i$ and reliabilities $r_i=1-2\epsilon_i$. Assume the Markov
+chain $F$--$X$--$Y$. For any input law, define
+\begin{equation}\label{eq:feature}
+\begin{aligned}
+ B&=\sum_i r_i^2\Var(\E[X_i\mid F]),\\
+ E&=2I(F;Y)-B ,
+\end{aligned}
+\end{equation}
+with mutual information measured in nats. If $X$ consists of three
+independent fair signs, the channel is noiseless, and $F=X_1X_2X_3$,
+then every conditional coordinate mean vanishes. Thus $B=0$, although
+$F$ carries one bit. This motivates a direct test of odd interactions.
+
+The \href{https://github.com/leac87/compression/blob/v0.9.1/theory/notes/Checks.md}{mathematical supplement}
+studies the supremum of $|E|/(2\log 2)$ over source laws and restricted
+features. For three signs, flip probabilities $1/4$ and a binary
+feature, the maximum absolute errors are approximately 0.094604 bits
+per triple for deterministic features and 0.096818 for randomized
+features. Ordinary arguments and rational certificates support these
+special cases. The general intermediate budgets remain open. This
+calculation supplies no estimate of a camera image's compressed size.
+
+\Needspace{15\baselineskip}
+\subsection{A certificate for one additional vote}
+\begin{proposition}[Frozen forecasts]\label{prop:loss}
+Consider events with weights $w_i\geq0$, fixed probabilities
+$p_i\in(0,1)$, outcomes or target probabilities $q_i\in[0,1]$, and
+votes $s_i\in\{-1,0,1\}$. A change of $t s_i$ to the log odds gains
+the following number of nats in binary log loss.
+\begin{equation}\label{eq:gain}
+G(t)=\sum_i w_i(q_i t s_i-\log(1-p_i+p_i e^{t s_i})).
+\end{equation}
+Discard abstentions. When $s_i=-1$, complement $p_i$ and $q_i$
+together. Write $D$ for the remaining total weight and $P,Q$ for the
+aligned weighted means of the forecasts and targets. If $D>0$ and
+$0<Q<1$, the step $t_*=\log(Q(1-P)/(P(1-Q)))$ satisfies
+\begin{equation}\label{eq:bound}
+ G(t_*)\geq D\left[Q\log\frac QP+(1-Q)\log\frac{1-Q}{1-P}\right].
+\end{equation}
+\end{proposition}
+\begin{proof}
+After alignment put $z_i=1-p_i+p_i e^t$. Concavity of the logarithm
+bounds the weighted mean of $\log z_i$ by the logarithm of the weighted
+mean $\bar z$. Substitution yields~\eqref{eq:bound}. Equality requires
+a zero step or constant aligned forecasts on positive-weight events.
+The right side recovers the common-normalizer binary-feature
+gain~\cite{pietra}, while here normalizers may vary.
+\end{proof}
+
+The slack equals $\sum_i w_i(r_i'-1-\log r_i')$ over the retained
+events, with $r_i'=z_i/\bar z$. The loss is 1-Lipschitz in log odds,
+so rounding costs at most the weighted sum of absolute log-odds errors.
+By concavity a strictly improving finite step exists precisely when
+$G'(0)=\sum_i w_i(q_i-p_i)s_i\ne0$, including either endpoint of $Q$.
+If no active vote has positive weight the gain is zero. Estimating
+$t_*$ on the scored events uses hindsight. A decoder would have to
+receive the parameter or learn it causally.
+
+\subsection{Residual symmetry}
+For each three-sign pattern $u$, let $e(u)$ be the sum of
+$w_i(q_i-p_i)$ over that cell and let $c(u)$ be its sign product.
+Suppose the three single-coordinate moments
+$\sum_u e(u)u_j$ vanish. Expanding the odd part of $e$ in the four
+odd Walsh characters on $\bits^3$ leaves just the product,
+\begin{equation}\label{eq:walsh}
+\begin{aligned}
+4(e(u)-e(-u))&=\gamma c(u),\\
+\gamma&=\sum_{u\in\bits^3}e(u)c(u).
+\end{aligned}
+\end{equation}
+Fix the rectangle and magnitudes. By Theorem~\ref{thm:rect}, an
+active spatial vote then admits a strictly improving real log-odds
+step exactly when some residual differs from its reversed partner.
+A purely even residual can be nonzero yet remain invisible to every
+odd vote. We make no assumption that measured JPEG residuals have
+the required zero moments.
+
+\begin{table}[b]
+\caption{Active votes on the 730,147 qualifying squares. The eight
+tests share events. Disagreement is measured against the sign product.}
+\label{tab:votes}
+\tabstart{lrrr}
+Plane & Margin & Slope & Disagreements\\ \midrule
+\VotesRows
+\tabend
+\end{table}
+
+\subsection{Observed sign events}
+We instrumented the single-sign model (M1) to accumulate counts, hits
+and Q16 probability sums for interior luma signs in 46 public JPEGs,
+including embedded images. Each file was independently encoded and
+verified with the ordinary M1 decoder. Of 121,739,538 signs, 6,303,090
+were at position 18. The configuration in Figure~\ref{fig:square}
+occurred 730,147 times, or 0.600\% of eligible signs. The probe
+recomputed the eight votes from the coefficient prefix and integer table
+independently of the production code for model M9.
+
+All 5,516,167 active votes agreed with the product
+(Table~\ref{tab:votes}). These are deterministic comparisons. The
+product agreed with the \emph{observed sign} only 51.460\% of the time,
+against an aligned forecast mean of 49.978\%. Equation~\eqref{eq:bound}
+gives 462.96 bits after conversion from nats.
+
+Across all 31,457,448 active adjacent squares, allowing additional
+terms in the prefix, the hit rate was 55.437\% against a forecast mean
+of 49.892\%. The bound was 279,618 bits. Substitution of the first
+sign on the same events gave 54 bits. These are in-sample lower bounds
+on ideal gains from separate constant refits. The rectangle identity
+need not hold on this larger set.
+
+\subsection{Scope of verification}
+Six kernel replays accepted the core Lean 4.36 development, including
+the conditional identities and frozen log-loss results. The interior
+grid admits 12 increasing odd-span endpoint pairs on each axis. The
+catalogue checks all $12^2=144$ rectangles on each of four planes for
+arbitrary nonnegative integer amplitudes. A separate test of the C
+functions matched both criteria in 589,824 checks on each of the
+scalar and AVX2 paths. Reading the C table, enumerating cases, compiling
+the codec and selecting images remain outside the formal proof.
+
+\section{Reversible JPEG coding}\label{sec:coder}
+\subsection{Within-block predictors}
+RPJA modifies the version 7 coefficient loop in PJA
+0.9.16~\cite{pja}. The loop visits interior positions before the two
+axes and DC. It preserves the quantized values, stream order and side
+information needed to recover the original JPEG. For an independently
+coded interior luma sign the baseline probability is one half.
+With a reference we start from the earlier conditional mixture.
+
+Let $s(k)$ denote the stored sign at position $k$, with zero for an
+absent or unavailable sign. We use individual signs, signs at
+corresponding positions in earlier blocks, and products at spectral
+displacements $d,e$,
+\begin{equation}\label{eq:product}
+V_{d,e}(k)=s(k-d)s(k-e)s(k-d-e).
+\end{equation}
+Of 18 declared pairs, 15 can activate under the interior zigzag scan.
+The other three always include padding or an unavailable site.
+For each of seven lags, a pooled predictor sums the agreement of
+earlier sign pairs at that displacement and multiplies the sign of
+the sum by $s(k-d)$. It excludes the target and repeated indices.
+The four spatial fields in~\eqref{eq:scores} accumulate only coded terms.
+
+\subsection{Partial boundary differences}
+Our primary model, M9, extends the within-block model M5. Consider the
+left boundary at a fixed vertical frequency. A missing term with zero
+horizontal frequency is constant along the normal. Subtracting two
+normal samples removes it. For $j=1,\ldots,7$ we use
+\begin{equation}\label{eq:edges}
+ C_j(0),\qquad C_j(0)-C_j(1),\qquad C_j(0)-C_j(3)
+\end{equation}
+and their reflected responses on the left. We round after scaling by
+256. For normal frequency zero the known neighbor has value weight
+181, the nearest integer to $256/\sqrt{2}$, and zero difference weights.
+The top boundary transposes the roles.
+
+The value approximation can miss a current axis term. A tangential
+difference across seven spatial gaps, synthesized from seven nonzero
+frequencies, eliminates the other axis and DC in the normal-difference
+channels. Future interior terms are unknown. We score candidate signs
+on these partial signals and bin normalized responses by frequency,
+magnitude and local activity. M9 also corrects axis signs and DC
+residual signs in every component using fractional boundary estimates,
+earlier signs and clipped predictions. Interior chroma coding is unchanged.
+
+Active features adjust the base log odds through integer weights.
+Probability error drives the update. An accumulated, rounded estimate
+of Bernoulli curvature decreases the learning rate, following
+second-order adaptation methods~\cite{chapelle,knoll}. Encoder and
+decoder reset weights at the same component boundaries. No fitted
+table is transmitted. The symmetry of an individual vote does not
+guarantee symmetry of the trained weights or rounded probabilities.
+
+\subsection{Reference selection}
+A reference must be decoded before its child. The encoder matches
+SIFT features, estimates a robust homography and refines a grid with
+optical flow and robust local equations. The primary experiment fixes
+the spacing at 64 luma pixels. An unsuccessful global fit can use an
+identity initialization. The encoder transmits a component mask, each
+changed quantization table in full and a compressed field of offsets
+in eighths of a luma pixel.
+
+The decoder uses an integer projector derived from a Lepton Rust
+port~\cite{rust}. It interpolates the transmitted field, resamples the
+reference and transforms the projected blocks at the target quantization
+steps. The conditional model estimates reliability from decoded data.
+Enabling a reference also changes probabilities for counts, presence,
+exponents and mantissa bits.
+
+Let $A,B$ denote independent payload sizes, $B\mid A$ the conditional
+size of $B$ given $A$, and $L_{BA}$ its side packet including its
+length field. The two-member size in bytes with neutral five-byte names
+is
+\begin{equation}\label{eq:pair}
+ 142+\min\left\{\begin{aligned}
+ &A+B,\\
+ &A+(B\mid A)+L_{BA},\\
+ &B+(A\mid B)+L_{AB}
+ \end{aligned}\right\}.
+\end{equation}
+The reference policy cannot lose against identically framed independent
+coding because the first option is always available. We therefore
+report the magnitude and frequency of wins and test a forced direction
+that can lose. Ties prefer independence, then forward capture order.
+
+For up to six members the client uses dynamic programming over subsets
+of restored originals. The cost of adding a member to a given subset
+depends only on the restored bytes in that subset. Every path to the
+subset gives identical bytes, so retaining only the minimum cost for
+each subset is exact for the candidate alignments supplied.
+
+\section{Experimental design}\label{sec:methods}
+\subsection{Public and private samples}
+We fixed M9 using eight public development JPEGs from four albums.
+The other public groups comprise 28 files in 13 previously studied
+related albums, four files in two unrelated groups and six individually
+coded phone JPEGs. All 46 public files have fixed identities, order
+and registration fields. These retrospective comparisons are separate
+from the private study.
+
+\begin{table}[htb]
+\caption{Private study populations. The pair limit is the largest
+allowed time between exposures. Paired files also enter the
+independent-file comparisons.}
+\label{tab:pop}
+\tabstart{lrrrrr}
+Sample & Files & JPEG bytes & Days & Pairs & Limit\\ \midrule
+\SampleRows
+\tabend
+\end{table}
+
+\textbf{Native JPEGs.}
+We screened 1,619 JPEG entries from a separate personal library for RGB
+images of 3 to 30 megapixels and 150,000 bytes to 128 MiB. We required
+an EXIF capture time, a camera model and a final JPEG end marker, and
+screened for embedded motion. Deduplicating 609 candidates left 608
+files (Table~\ref{tab:pop}). Three camera model strings occurred, one
+on 598 files. Metadata cannot establish that a file has never been
+edited or that a person held the camera.
+
+Within each model, dimension and orientation group, we split the time
+order at gaps exceeding 120 seconds. In each event we took the closest
+strictly positive adjacent gap up to that limit. This yielded 39
+disjoint pairs, including 12 at most ten seconds apart. We did not
+filter on visual similarity, registration quality or achieved gain.
+
+\textbf{Rapid captures.}
+To obtain more short intervals we considered single-image HEIC stills
+of 3 to 20 megapixels with model and capture time from the same library.
+With the same grouping keys we split at 60 seconds and required the
+closest positive gap to be at most three seconds. We ordered 2,631
+candidate events by a SHA-256 key of capture metadata and kept the first
+200 usable events without duplicate JPEGs. Of 400 files, 398 shared a
+camera model string.
+
+We rendered each primary still to 8-bit RGB and saved a new baseline
+JPEG at quality 92 with 4:2:0 subsampling and no optimization or
+progressive scan. Recovery is lossless for the resulting JPEG. This
+initial conversion can discard information. No HEIC size or fidelity
+comparison follows from the experiment. Video sidecars were excluded.
+
+\subsection{Byte accounting and uncertainty}
+For baseline $B$ and candidate $C$, we report $100(B-C)/B$ using sums
+of bytes. Independent results count complete codec files without RPJA
+framing. A separate single-member comparison charges 93 bytes for a
+five-byte name. Paired results include the full index and every
+transmitted registration packet. We assume an installed reader.
+
+We count wins, ties and losses on matched inputs. For percentile
+intervals we resample capture days 10,000 times with replacement,
+retaining all rows for each sampled day. A pair belongs to its earlier
+day. We recompute the ratio of totals in each replicate using a PCG64
+generator seeded with 20261213. Intervals describe variation across days
+in one library. They cannot measure variation across photographers or
+camera populations.
+
+All 5,964 private payload trials completed without error. Each used one
+codec thread, a fresh decoding process and a comparison of every
+recovered byte. Readers 0.9.0 and 0.9.1 each restored all 478 members
+of the 239 selected M9 archives. We recorded the primary plan while
+baseline experiments were running. It was not a preregistration.
+The secondary test in Section~\ref{sec:bias} followed a separate
+selection rule.
+
+\section{Compression results}\label{sec:results}
+\subsection{How much does M9 add to PJA?}
+Across the 608 native JPEGs, PJA reduced total size from
+1,000,909,727 to 746,716,049 bytes. M9 reduced this to 734,073,212
+bytes. The incremental saving was 12,642,837 bytes, or 1.693\% of
+PJA output (95\% day interval 1.614--1.771\%). M9 won on every
+file. The median file-level reduction relative to PJA was 1.450\%.
+
+\begin{table}[htb]
+\caption{Independent compression of native (N) and derived (D)
+JPEGs. Each saving uses the first method as denominator. W/T/L counts
+wins, ties and losses for the second method.}
+\label{tab:solo}
+\tabstart{lrrrr}
+Comparison & From bytes & To bytes & Saved & W/T/L\\ \midrule
+\IndependentRows
+\tabend
+\end{table}
+
+Table~\ref{tab:solo} separates this gain from the 26.659\% reduction
+relative to original JPEGs. Including a separate RPJA wrapper for
+every file changes the latter to 26.654\%. M9 also improved on M5
+in both populations (Figure~\ref{fig:ci}).
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=\linewidth]{generated/intervals.pdf}
+\caption{Total reduction for M9 versus the indicated compressor.
+Circles denote native files and squares denote derived files.
+Bars are 95\% intervals from resampling capture days.}
+\label{fig:ci}
+\end{figure}
+
+For a second external baseline we ran JPEG XL 0.13.0~\cite{jxl}
+in JPEG reconstruction mode at effort 9 on one thread. The first
+128 native files in SHA-256 order all recovered exactly. M9 saved
+8.525\% relative to JPEG XL on those files. Stock PJA already saved
+6.965\% against the same baseline (Table~\ref{tab:jxl}). The direct
+M9 gain over PJA on this subset was 1.677\%.
+
+\begin{table}[htb]
+\caption{JPEG XL (JXL) reconstruction and PJA on the same
+128 native files. Percentages have different denominators.}
+\label{tab:jxl}
+\tabstart{lrrrr}
+Comparison & From bytes & To bytes & Saved & W/T/L\\ \midrule
+\BaselineRows
+\tabend
+\end{table}
+
+\subsection{Which predictors carry the gain?}
+Table~\ref{tab:ablate} isolates changes on the 128-file subset. To
+test a product against a matched single sign, M8 uses the first sign
+in each slot where M2 uses the product. Both require the same three
+nonzero operands. The optimizer, table shape and active counts are
+the same. Products saved 113,056 bytes in total. M30 retains only
+the adjacent product above M1. M32 keeps that product and uses
+matched first signs in the remaining slots. M2 improved on both.
+
+\begin{table}[htb]
+\caption{Matched interventions on 128 files. Negative savings
+indicate larger outputs. The interval is in percent of the first
+method. Overlapping interventions cannot be added.}
+\label{tab:ablate}
+\tabstart{lrrrr}
+Contrast & Bytes saved & Saved & 95\% interval & W/T/L\\ \midrule
+\ControlRows
+\tabend
+\end{table}
+
+\textbf{Historical control.}
+M31 adds a learned intercept for each of the 27 ADCTC contexts
+to M1. It beat M2 by 250,709 bytes and M5 by 42,601 bytes. The
+advantage of products over matched first signs therefore does not
+extend to the full historical context scheme. M9 still improved on
+M31 by 1.198\%.
+
+\textbf{Boundary channels.}
+M29 removes the two normal differences in~\eqref{eq:edges} while
+retaining the value projections and earlier gradient evidence.
+Restoring the differences saved 0.126\%. On the four development
+albums removing just the farther response cost 986 bytes, with
+mixed signs across groups. Removing nonlinear tangential votes
+cost 6,888 bytes.
+
+\textbf{Testing the geometric weights.}
+M34 bins two normalized cosine-plane contrasts from~\eqref{eq:sum}
+on up to nine isolated rectangles. Each available triple still emits
+a product, including in a zero bin. M35 substitutes unit spatial
+factors. Both improved on M2. The simpler M35 saved 2,360 more bytes
+than M34, winning on 123 files. The theorem explains a redundancy
+between votes. We found no evidence here that its precise cosine
+weights improve compression over the magnitude-only control.
+
+\begin{table}[htb]
+\caption{Public archive replay at fixed order and registration.
+The last two columns give M9 savings relative to each stated
+baseline. Singles are individual phone JPEGs.}
+\label{tab:public}
+\tabstart{lrrrrr}
+Group & Files & M5 bytes & M9 bytes & vs.\ M5 & vs.\ M29\\ \midrule
+\PublicRows
+\tabend
+\end{table}
+
+On the public replay M9 improved on M5 in all 13 related evaluation
+albums, saving 1,155,197 bytes (Table~\ref{tab:public}). This includes
+the combined changes in boundary evidence and calibration.
+
+\subsection{The incremental value of a reference}
+We compared the policy in~\eqref{eq:pair} with independent M9 coding.
+Both directions use identical member names, file checksums, decoder
+and quantization conventions. On the 39 native pairs the optional
+policy saved 716,340 bytes, or 0.696\% after all side costs. It used
+a reference in 22 pairs. Forcing the later photograph to depend on
+the earlier one increased size on 20 pairs. Testing both directions
+saved a further 0.021\% over optional forward coding.
+
+\begin{table}[htb]
+\caption{M9 pair sizes in bytes and 95\% day intervals in percent.
+N and D denote native and derived pairs. Optional uses either direction.
+Forced uses the earlier file as parent. Bare gives the independent
+baseline free framing.}
+\label{tab:pairs}
+\tabstart{lrrrr}
+Policy & Baseline & Output & Saved & 95\% interval\\ \midrule
+\PairsRows
+\tabend
+\end{table}
+
+\begin{table}[htb]
+\caption{Selected directions and transmitted map bytes including
+lengths. Forward uses the earlier capture as parent, backward the later
+one. Independent pairs transmit no field.}
+\label{tab:fields}
+\tabstart{lrrrrr}
+Sample & Pairs & Forward & Backward & Indep. & Map bytes\\ \midrule
+\FieldsRows
+\tabend
+\end{table}
+
+Across the 200 rapid pairs, 170 used a reference. The reduction was
+14,030,995 bytes, or 1.612\% relative to framed independent coding
+(Tables~\ref{tab:pairs} and~\ref{tab:fields}). The full M9 archives
+were 26.369\% smaller than the derived JPEGs. Processing, resolution,
+source and scene composition also differ between the two samples.
+The larger saving cannot be attributed solely to a shorter capture
+interval.
+
+Median pair savings were 0.061\% for native pairs and 0.993\% for
+rapid pairs. The 90th percentiles were 1.147\% and 4.041\%,
+respectively. The intervals in Table~\ref{tab:pairs} resample 32 and
+125 days. The total-byte metric gives more weight to larger pairs.
+
+Against unframed stock PJA payloads, complete selected M9 archives
+saved 2.452\% and 3.305\%, respectively. These values include both
+the sign model and the reference effect. Against our earlier policy
+using PJA anchors and the original conditional model with identical
+fields, M9 saved 1.705\% and 1.565\%.
+
+\section{A secondary test of sign bias}\label{sec:bias}
+Adding the ADCTC intercept table to M9 (M36) saved 391,346 bytes
+on the native subset but only 382 bytes on the four public pilots.
+Adding explicit collinear middle signs and products instead (M37)
+saved 6,237 bytes on the native subset. The symmetry argument
+in~\eqref{eq:walsh} suggested another explanation. A constant
+intercept can detect a mean residual that odd features miss.
+
+\subsection{Independent coefficient counts}
+On the first 32 native files, M1 assigned a mean probability of
+50.158\% to a negative sign. Of 32,098,446 eligible signs, 59.522\%
+were negative. Thirty-one of these files contained more negative signs
+than positive ones. The corresponding public rate was 49.687\%.
+
+\begin{table}[htb]
+\caption{Independent luma coefficient counts using libjpeg 6b via
+jpeglib 1.0.2. PJA supplied the offsets of embedded JPEGs. Counts sum
+exactly to the diagnostic totals.}
+\label{tab:sign}
+\tabstart{lrrr}
+Input & Events & Negative & Fraction\\ \midrule
+\SignRows
+\tabend
+\end{table}
+
+The imbalance persists in the primary image alone
+(Table~\ref{tab:sign}). Directed rounding can skew AC
+coefficients~\cite{rounding}. We cannot identify the cause in these
+files or generalize the preference to other phones or encoders.
+
+\subsection{Selection and confirmation}
+M38 adds a global intercept to M9. M39 adds six more biases by
+position, magnitude, frequency and density. M40 adds the 27-way
+table to M39. The follow-up rule selected the smallest output among
+M36--M40 on the same 32 files (Table~\ref{tab:pilot}). M39 alone
+saved 195,759 of the 197,388 bytes gained by M40 over M9.
+
+\begin{table}[htb]
+\caption{Total independent bytes on 32 selection files. M9 is the
+fixed baseline. Only M40 advanced to confirmation.}
+\label{tab:pilot}
+\tabstart{lrlr}
+Model & Bytes & Model & Bytes\\ \midrule
+\PilotRows
+\tabend
+\end{table}
+
+The 480 native files outside the 128-file subset had already been
+used for baseline comparisons, but had played no role in this choice.
+M9 used 576,266,341 bytes and M40 used 573,497,633. The additional
+reduction was 0.480\% (95\% day interval 0.456--0.506\%, W/T/L
+480/0/0). M40 reduced size by 2.170\% relative to stock PJA on
+these same files. This remains a secondary result in one library.
+
+\begin{table}[htb]
+\caption{Transfer of M40 to public groups at the same registration,
+order and framing. A win is an archive smaller than M9.}
+\label{tab:transfer}
+\tabstart{lrrrrr}
+Sample & Groups & M9 bytes & M40 bytes & Saved & Wins\\ \midrule
+\TransferRows
+\tabend
+\end{table}
+
+On the 13 public related groups M40 saved only 6,313 bytes and lost
+on six (Table~\ref{tab:transfer}). A balanced sample can contain biased
+subgroups, but fitting many intercepts to limited data can cost more
+than it saves. M9 remains the default.
+
+\subsection{End-to-end search}
+An exploratory run of the released client tested 468 candidate
+fields on the 39 native pairs, covering two models, two directions
+and three registration settings. It verified both complete archives
+for each pair and kept the smaller one. All 39 chose M40 and 29
+used the coarse global fit. Total size fell to 101,735,202 bytes,
+saving 490,441 bytes (0.480\%) over the fixed M9 policy in
+Table~\ref{tab:pairs}. All 78 JPEGs restored exactly. This comparison
+reuses study files and combines model choice with field search.
+
+\section{Cost and limitations}\label{sec:cost}
+We interleaved four one-thread trials on two public T01 JPEGs,
+6,049,096 input bytes, on an Intel Core i7-13700H under Windows x64.
+Each model occupied each order position once. Encoding took about
+4.8 times as long with M9 as with stock PJA (Table~\ref{tab:time}).
+
+\begin{table}[htb]
+\caption{Independent coding of the two T01 files. Median seconds
+include launches and codec I/O. They exclude registration, projection,
+framing and model selection.}
+\label{tab:time}
+\tabstart{lrrr}
+Model & Payload bytes & Encode (s) & Decode (s)\\ \midrule
+\RuntimeRows
+\tabend
+\end{table}
+
+M9 uses 65,536 sign entries and 262,144 hashed reference entries.
+Together the sign and projection state occupy 2,659,752 bytes per
+component coding unit, excluding image buffers and PJA state. The
+Windows client ZIP with both engines and the projector occupies about
+4.5 MB. Optional vision dependencies are additional. For small archives
+the cost of keeping a decoder can outweigh the storage benefit.
+
+The measurements establish a gain over the tested baselines under
+a byte-exact recovery requirement. The camera concentration, reuse of
+public groups and limited set of competing codecs preclude a general
+ranking. An independent comparison should fix the corpus, recovery
+contract, decoder overhead and computation budget in advance.
+
+\section{Conclusion}
+On an odd-span rectangle with exactly three prior terms, the spatial
+cost and slope reduce to the same stored sign product whenever active.
+Their distinct activation rules explain how apparently different
+predictors can reuse the same evidence. Products beat a matched
+first-sign control, while the exact spatial weighting lost to a
+simpler alternative. The largest remaining signal identified in our
+secondary study was a sign imbalance specific to one population.
+Its weak transfer makes replication across camera pipelines especially
+important.
+
+\section*{Code, data and disclosure}
+The \href{https://github.com/leac87/compression/tree/v0.9.1}{RPJA 0.9.1 release}
+and the current manuscript are available at \dataset. The repository
+includes Lean proofs, source code, public image identifiers and hashes,
+aggregate private measurements, study protocols and a prior-art
+review. The private photographs are unavailable for independent replay.
+The review cannot establish priority or patent clearance.
+
+Leandro Cota initiated the project. OpenAI Codex assisted with the
+literature search, implementation, formal proofs, experiments and
+manuscript preparation. This preprint has not been peer reviewed.
+
+\begingroup
+\small
+\balance
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\setlength{\parskip}{0pt}
+\input{generated/references}
+\end{thebibliography}
+\endgroup
+\end{document}

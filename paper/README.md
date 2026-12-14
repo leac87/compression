@@ -4,7 +4,9 @@ A geometric criterion and a test in lossless recompression
 
 **Leandro Cota** · [@leac87](https://github.com/leac87) · Research preprint · 13 December 2026
 
-[Download the typeset paper](when-jpeg-sign-predictors-agree.pdf) · [Software and evidence](../README.md)
+[Typeset paper](when-jpeg-sign-predictors-agree.pdf) · [LaTeX source](when-jpeg-sign-predictors-agree.tex) · [Software and evidence](../README.md)
+
+This expanded reading edition uses its own section numbering. Equation, table and reference numbers match the preprint.
 
 **Abstract.** Two familiar ways of predicting a JPEG coefficient sign use different evidence. One multiplies nearby signs. The other tries both signs in a partially synthesized block and compares absolute costs. We show that for exactly three nonzero prior terms forming an odd-span frequency rectangle with the target, the spatial vote must abstain or equal the product in the stored-sign convention. We give distinct activation tests for the cost and its symmetric slope. A Lean development proves the identities and checks 576 instances from the rounded basis table. Across 46 public JPEGs, 5,516,167 active spatial votes at the tested slice agreed with the product. We also implement a reversible JPEG recompressor that combines these cues with partial block-boundary differences. On 608 camera-tagged JPEGs held out from model design, the locked predictor M9 saved 1.693% over PJA 0.9.16. On 200 rapid-capture pairs rendered to JPEG, reference selection saved a further 1.612% against the same model used independently. The geometry explains an overlap between predictors. The byte gains measure the complete systems.
 

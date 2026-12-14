@@ -1,7 +1,7 @@
 """Build the public preprint from checked, aggregate evidence. Python 3.12."""
 from pathlib import Path
 import json,sys
-from layout import Article,R,L,A,H,ink,quiet,teal
+from layout import Article, typeset
 from figures import rectangle,ci_plot
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/'scripts'))
@@ -290,3 +290,5 @@ refs=[
  ('S. Agarwal and H. Farid','A JPEG corner artifact from directed rounding of DCT coefficients','Dartmouth Computer Science, Technical Report TR2018-838, 2018','https://digitalcommons.dartmouth.edu/cs_tr/375/')]
 for i,rec in enumerate(refs,1):a.cite(i,*rec)
 a.save(out/'README.md')
+if not draft and '--data-only' not in sys.argv:
+    typeset(a.path)

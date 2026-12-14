@@ -58,13 +58,14 @@ To repeat the one-thread timing experiment, run `python scripts/speed.py public-
 
 ## Build the manuscript
 
-From the repository root use a separate Python 3.12 environment with the [typesetting dependencies](paper/requirements.txt). The Matplotlib wheel supplies STIX and DejaVu fonts. The build reads the published numbers locally. It regenerates both the PDF and the Markdown reading edition in paper/. The document timestamp is fixed for reproducible builds. For a separate syntax and extraction check install pypdf 6.21.4. Poppler can render pages for inspection.
+The [two-column preprint](paper/when-jpeg-sign-predictors-agree.tex) uses pdfLaTeX with TeX Live 2025. The checked-in tables, bibliography and two vector figures let you compile the source directly in the paper directory. Run pdfLaTeX three times for the cross-references. The full build below also regenerates the numerical tables, figures and expanded Markdown edition from the study records.
+
+From the repository root, use Python 3.12 with the [typesetting dependencies](paper/requirements.txt) and put pdflatex on PATH. The TeX packages include newtx, geometry, amsmath, amsthm, booktabs, graphicx, caption, microtype, balance, titlesec, needspace and hyperref. No shell escape is required. The build fixes the document timestamp. Font packages and TeX distributions can affect pagination.
 
 ```powershell
 python -m pip install -r paper/requirements.txt
 python scripts/verify_results.py
 python -B paper/write.py
-python -m pip install pypdf==6.21.4
 python scripts/verify_paper.py
 ```
 
