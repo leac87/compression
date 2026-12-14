@@ -1,0 +1,17 @@
+* -text
+*.json text eol=lf
+*.log text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.rs text eol=lf
+*.lean text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.ps1 text eol=lf
+*.h text eol=lf
+*.c text eol=lf
+*.xy binary
+*.dat binary
+*.zip binary
+*.pdf binary

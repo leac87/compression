@@ -1,0 +1,47 @@
+{
+  "exportSHA256": "B8F411942366A88EC838B1E1BD50436CB69EE123E8662D40FA94D3F2E2C5F7DC",
+  "checks": [
+    {
+      "program": "leanchecker",
+      "binarySHA256": "51F6B4098BB0D5B4A4DE5C5F8501FAC0C53D7236137B3F32D56B7E2717D05853",
+      "code": 0,
+      "seconds": 27.8,
+      "message": "Lean default kernel accepts the solution"
+    },
+    {
+      "program": "leanchecker-paranoid",
+      "binarySHA256": "982581199B1B464B227D78EABCD3FF840AA365A15B264AFC9A87448EB2B46C37",
+      "code": 0,
+      "seconds": 33.26,
+      "message": "Lean default kernel accepts the solution"
+    },
+    {
+      "program": "nanoda_bin",
+      "binarySHA256": "A76BED8BC1091842EA7F85996464687CA3945EDC6F8194237BF6963503D2D31B",
+      "code": 0,
+      "seconds": 7.53,
+      "message": ""
+    },
+    {
+      "program": "con-leche",
+      "binarySHA256": "5DC6D10F2608E217464B92FBCF823DBFF3FC82F80F2610654DA5D0B5F58E8538",
+      "code": 0,
+      "seconds": 14.32,
+      "message": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file) con-leche: accepted 15993 declarations (--verified)"
+    },
+    {
+      "program": "con-ron",
+      "binarySHA256": "D9CFDA21442DA3B5151DA9387CECF7AB64FF6A82CEDE8F6689A36AB92D204F74",
+      "code": 0,
+      "seconds": 18.88,
+      "message": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file) con-ron: accepted 15993 declarations (--verified)"
+    },
+    {
+      "program": "lean4lean",
+      "binarySHA256": "FD62CBB629B07E0B6A41D1FCA2B3FCDFEB69EE6F69055EC891BB0842396011DF",
+      "code": 0,
+      "seconds": 39.44,
+      "message": "[anonymous]:thmDecl SignBridge.Spatial.room_positive._proof_1_1: lean4lean took 1301 [anonymous]:thmDecl SignBridge.Spatial.band_formula._proof_1_2: lean4lean took 1101 [anonymous]:thmDecl SignBridge.Spatial.room_identity._proof_1_5: lean4lean took 6867 checked 15994 declarations"
+    }
+  ]
+}
